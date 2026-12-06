@@ -1,18 +1,23 @@
-# Leaving Certificate Mathematics — the SEC Formulae and Tables booklet.
+# Leaving Certificate Mathematics: formulae and results.
 #
-# One national booklet, not a board's own sheet: the State Examinations
-# Commission publishes it and the superintendent issues it to every candidate.
-# The same document serves Mathematics, Physics, Chemistry and Applied
-# Mathematics, so there is no choice of board and nothing is tier-restricted —
-# every item is `given` to every candidate at every level.
+# Ordered by the NCCA strands as this book teaches them, in chapter order: number,
+# algebra, functions and calculus, statistics and probability, geometry and
+# trigonometry. Within a section the results run from the most basic to the most
+# advanced.
 #
-# Source and fidelity notes are in `meta` below.
+# This file restates results in this book's own wording and notation. It is not a copy
+# of any examination booklet. The State Examinations Commission issues one national
+# document in the examination room, so there is no choice of board and nothing is
+# tier-restricted: every item is `given` to every candidate at every level.
+#
+# `textbook.verify` fails a record that plays an item this file does not hold, so every
+# id a problem plays must stay here.
 meta:
   title: Leaving Certificate Mathematics — formulae and tables
   year: state examinations
   note: The State Examinations Commission publishes one booklet for the state examinations, and it is
     the same for Foundation, Ordinary and Higher level. The superintendent issues it at the start of the
-    examination and collects it at the end; a candidate may not bring their own copy. Everything printed
+    examination and collects it at the end; a candidate may not bring their own copy. Everything listed
     here is therefore given to you, which is why every item is in the `given` group.
   provenance:
     sec: Foirmlí agus Táblaí / Formulae and Tables, approved for use in the state examinations. Coimisiún
@@ -28,7 +33,7 @@ meta:
       code: State Examinations Commission
   groups:
     given:
-      label: In the Formulae and Tables booklet
+      label: Supplied in the examination
       tone: accent
   tiered: false
   item_label: formulae

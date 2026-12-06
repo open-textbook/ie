@@ -2,7 +2,7 @@
  "meta": {
   "title": "Leaving Certificate Applied Mathematics — formulae and constants",
   "year": "state examinations",
-  "note": "The State Examinations Commission publishes one booklet for the state examinations, and it is the same for Foundation, Ordinary and Higher level. The superintendent issues it at the start of the examination and collects it at the end; a candidate may not bring their own copy. Everything printed here is therefore given to you, which is why every item is in the `given` group.",
+  "note": "The State Examinations Commission publishes one booklet for the state examinations, and it is the same for Foundation, Ordinary and Higher level. The superintendent issues it at the start of the examination and collects it at the end; a candidate may not bring their own copy. Everything listed here is therefore given to you, which is why every item is in the `given` group.",
   "provenance": {
    "sec": "Foirmlí agus Táblaí / Formulae and Tables, approved for use in the state examinations. Coimisiún na Scrúduithe Stáit / State Examinations Commission, SEC567/14-V5-Dec2014, ISBN 978 1 4064 2862 9."
   },
@@ -14,7 +14,7 @@
    }
   },
   "groups": {
-   "given": "Printed in the booklet issued to every candidate."
+   "given": "Supplied to every candidate in the examination."
   },
   "tiered": false,
   "item_label": "formulae",
@@ -66,7 +66,8 @@
       "projectile motion",
       "u v a t"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi><mo>=</mo><mi>u</mi><mo>+</mo><mi>a</mi><mi>t</mi></mrow><annotation encoding=\"application/x-tex\">v = u + at</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi><mo>=</mo><mi>u</mi><mo>+</mo><mi>a</mi><mi>t</mi></mrow><annotation encoding=\"application/x-tex\">v = u + at</annotation></semantics></math>",
+     "note_html": "Constant acceleration <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">a</annotation></semantics></math> for time <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>t</mi></mrow><annotation encoding=\"application/x-tex\">t</annotation></semantics></math>, starting at speed <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>u</mi></mrow><annotation encoding=\"application/x-tex\">u</annotation></semantics></math>. Displacement does not appear."
     },
     {
      "id": "linear-motion-displacement",
@@ -128,7 +129,8 @@
       "projectile",
       "average speed"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>s</mi><mo>=</mo><mfrac><mrow><mi>u</mi><mo>+</mo><mi>v</mi></mrow><mn>2</mn></mfrac><mtext> </mtext><mi>t</mi></mrow><annotation encoding=\"application/x-tex\">s = \\frac{u + v}{2}\\,t</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>s</mi><mo>=</mo><mfrac><mrow><mi>u</mi><mo>+</mo><mi>v</mi></mrow><mn>2</mn></mfrac><mtext> </mtext><mi>t</mi></mrow><annotation encoding=\"application/x-tex\">s = \\frac{u + v}{2}\\,t</annotation></semantics></math>",
+     "note_html": "Valid only when the acceleration is constant, so that the average velocity is <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo stretchy=\"false\">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\tfrac{1}{2}(u+v)</annotation></semantics></math>."
     },
     {
      "id": "acceleration-due-to-gravity",
@@ -150,7 +152,8 @@
       "g",
       "acceleration"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>g</mi><mo>=</mo><mn>9.8</mn><mtext> </mtext><msup><mtext>m s</mtext><mrow><mo>−</mo><mn>2</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">g = 9.8\\ \\text{m s}^{-2}</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>g</mi><mo>=</mo><mn>9.8</mn><mtext> </mtext><msup><mtext>m s</mtext><mrow><mo>−</mo><mn>2</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">g = 9.8\\ \\text{m s}^{-2}</annotation></semantics></math>",
+     "note_html": "For vertical motion use <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>=</mo><mo>−</mo><mi>g</mi></mrow><annotation encoding=\"application/x-tex\">a=-g</annotation></semantics></math> with upwards positive, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>=</mo><mi>g</mi></mrow><annotation encoding=\"application/x-tex\">a=g</annotation></semantics></math> with downwards positive. Do not mix the two."
     }
    ]
   },
@@ -191,7 +194,8 @@
       "relative",
       "velocity"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mover accent=\"true\"><mi>v</mi><mo>⃗</mo></mover><mrow><mi>B</mi><mi>C</mi></mrow></msub><mo>=</mo><msub><mover accent=\"true\"><mi>v</mi><mo>⃗</mo></mover><mi>B</mi></msub><mo>−</mo><msub><mover accent=\"true\"><mi>v</mi><mo>⃗</mo></mover><mi>C</mi></msub></mrow><annotation encoding=\"application/x-tex\">\\vec{v}_{BC} = \\vec{v}_{B} - \\vec{v}_{C}</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mover accent=\"true\"><mi>v</mi><mo>⃗</mo></mover><mrow><mi>B</mi><mi>C</mi></mrow></msub><mo>=</mo><msub><mover accent=\"true\"><mi>v</mi><mo>⃗</mo></mover><mi>B</mi></msub><mo>−</mo><msub><mover accent=\"true\"><mi>v</mi><mo>⃗</mo></mover><mi>C</mi></msub></mrow><annotation encoding=\"application/x-tex\">\\vec{v}_{BC} = \\vec{v}_{B} - \\vec{v}_{C}</annotation></semantics></math>",
+     "note_html": "Subtract the velocity vectors, not the speeds. Subscript order matters: <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mover accent=\"true\"><mi>v</mi><mo>⃗</mo></mover><mrow><mi>B</mi><mi>C</mi></mrow></msub></mrow><annotation encoding=\"application/x-tex\">\\vec{v}_{BC}</annotation></semantics></math> is B as seen from C."
     },
     {
      "id": "relative-acceleration",
@@ -236,7 +240,8 @@
       "lift",
       "weight"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mo>=</mo><mi>m</mi><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">F = ma</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mo>=</mo><mi>m</mi><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">F = ma</annotation></semantics></math>",
+     "note_html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi></mrow><annotation encoding=\"application/x-tex\">F</annotation></semantics></math> is the resultant force in newtons, <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">m</annotation></semantics></math> the mass in kg. Add all the forces as vectors first."
     },
     {
      "id": "weight",
@@ -253,7 +258,8 @@
       "mass",
       "density"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>W</mi><mo>=</mo><mi>m</mi><mi>g</mi><mo>=</mo><mi>V</mi><mi>ρ</mi><mi>g</mi></mrow><annotation encoding=\"application/x-tex\">W = mg = V\\rho g</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>W</mi><mo>=</mo><mi>m</mi><mi>g</mi><mo>=</mo><mi>V</mi><mi>ρ</mi><mi>g</mi></mrow><annotation encoding=\"application/x-tex\">W = mg = V\\rho g</annotation></semantics></math>",
+     "note_html": "Weight is a force, in newtons, not a mass. The second form uses volume <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi></mrow><annotation encoding=\"application/x-tex\">V</annotation></semantics></math> and density <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ρ</mi></mrow><annotation encoding=\"application/x-tex\">\\rho</annotation></semantics></math>."
     },
     {
      "id": "coefficient-of-friction",
@@ -273,7 +279,8 @@
       "coefficient",
       "normal"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>μ</mi><mo>=</mo><mfrac><mi>F</mi><mi>R</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\mu = \\frac{F}{R}</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>μ</mi><mo>=</mo><mfrac><mi>F</mi><mi>R</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\mu = \\frac{F}{R}</annotation></semantics></math>",
+     "note_html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi></mrow><annotation encoding=\"application/x-tex\">F</annotation></semantics></math> is the friction force and <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>R</mi></mrow><annotation encoding=\"application/x-tex\">R</annotation></semantics></math> the normal reaction. Friction can be at most <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>μ</mi><mi>R</mi></mrow><annotation encoding=\"application/x-tex\">\\mu R</annotation></semantics></math>, and equals it only when slipping starts or continues."
     }
    ]
   },
@@ -297,7 +304,8 @@
       "force",
       "distance"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>W</mi><mo>=</mo><mi>F</mi><mi>s</mi><mo>=</mo><mo>∫</mo><mi>F</mi><mtext> </mtext><mi>d</mi><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">W = Fs = \\int F\\,ds</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>W</mi><mo>=</mo><mi>F</mi><mi>s</mi><mo>=</mo><mo>∫</mo><mi>F</mi><mtext> </mtext><mi>d</mi><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">W = Fs = \\int F\\,ds</annotation></semantics></math>",
+     "note_html": "For a constant force along the line of motion, <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>W</mi><mo>=</mo><mi>F</mi><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">W=Fs</annotation></semantics></math>. For a varying force, integrate over the displacement."
     },
     {
      "id": "power",
@@ -316,7 +324,8 @@
       "work",
       "time"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>P</mi><mo>=</mo><mfrac><mi>W</mi><mi>t</mi></mfrac><mo>=</mo><mi>F</mi><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">P = \\frac{W}{t} = Fv</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>P</mi><mo>=</mo><mfrac><mi>W</mi><mi>t</mi></mfrac><mo>=</mo><mi>F</mi><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">P = \\frac{W}{t} = Fv</annotation></semantics></math>",
+     "note_html": "The rate of doing work. The form <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">Fv</annotation></semantics></math> uses the force along the direction of motion and the speed <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v</annotation></semantics></math>."
     },
     {
      "id": "percentage-efficiency",
@@ -358,7 +367,8 @@
       "potential energy",
       "gravitational"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>E</mi><mi>p</mi></msub><mo>=</mo><mi>m</mi><mi>g</mi><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">E_{p} = mgh</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>E</mi><mi>p</mi></msub><mo>=</mo><mi>m</mi><mi>g</mi><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">E_{p} = mgh</annotation></semantics></math>",
+     "note_html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">h</annotation></semantics></math> is the height above a chosen zero level."
     },
     {
      "id": "kinetic-energy",
@@ -437,7 +447,8 @@
       "force",
       "momentum"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>I</mi><mo>=</mo><mo>∫</mo><mi>F</mi><mtext> </mtext><mi>d</mi><mi>t</mi><mo>=</mo><mi>m</mi><mi>v</mi><mo>−</mo><mi>m</mi><mi>u</mi></mrow><annotation encoding=\"application/x-tex\">I = \\int F\\,dt = mv - mu</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>I</mi><mo>=</mo><mo>∫</mo><mi>F</mi><mtext> </mtext><mi>d</mi><mi>t</mi><mo>=</mo><mi>m</mi><mi>v</mi><mo>−</mo><mi>m</mi><mi>u</mi></mrow><annotation encoding=\"application/x-tex\">I = \\int F\\,dt = mv - mu</annotation></semantics></math>",
+     "note_html": "Equals the change in momentum. For a constant force acting for time <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>t</mi></mrow><annotation encoding=\"application/x-tex\">t</annotation></semantics></math> it is <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mi>t</mi></mrow><annotation encoding=\"application/x-tex\">Ft</annotation></semantics></math>."
     }
    ]
   },
@@ -487,7 +498,8 @@
       "e",
       "newton"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>−</mo><msub><mi>v</mi><mn>2</mn></msub><mo>=</mo><mo>−</mo><mi>e</mi><mtext> </mtext><mo stretchy=\"false\">(</mo><msub><mi>u</mi><mn>1</mn></msub><mo>−</mo><msub><mi>u</mi><mn>2</mn></msub><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">v_{1} - v_{2} = -e\\,(u_{1} - u_{2})</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>−</mo><msub><mi>v</mi><mn>2</mn></msub><mo>=</mo><mo>−</mo><mi>e</mi><mtext> </mtext><mo stretchy=\"false\">(</mo><msub><mi>u</mi><mn>1</mn></msub><mo>−</mo><msub><mi>u</mi><mn>2</mn></msub><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">v_{1} - v_{2} = -e\\,(u_{1} - u_{2})</annotation></semantics></math>",
+     "note_html": "Links the speeds of separation and approach through the coefficient of restitution <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>e</mi></mrow><annotation encoding=\"application/x-tex\">e</annotation></semantics></math>. Here <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>e</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">e=1</annotation></semantics></math> is perfectly elastic, and <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>e</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">e=0</annotation></semantics></math> means the bodies move together."
     }
    ]
   },
@@ -511,7 +523,8 @@
       "angle",
       "arc"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>θ</mi><mo>=</mo><mfrac><mi>s</mi><mi>r</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\theta = \\frac{s}{r}</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>θ</mi><mo>=</mo><mfrac><mi>s</mi><mi>r</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\theta = \\frac{s}{r}</annotation></semantics></math>",
+     "note_html": "Arc length over radius. A full turn is <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">2\\pi</annotation></semantics></math> radians."
     },
     {
      "id": "angular-velocity",
@@ -625,7 +638,8 @@
       "gravitation",
       "newton"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><mi>G</mi><msub><mi>m</mi><mn>1</mn></msub><msub><mi>m</mi><mn>2</mn></msub></mrow><msup><mi>d</mi><mn>2</mn></msup></mfrac></mrow><annotation encoding=\"application/x-tex\">F = \\frac{Gm_{1}m_{2}}{d^{2}}</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><mi>G</mi><msub><mi>m</mi><mn>1</mn></msub><msub><mi>m</mi><mn>2</mn></msub></mrow><msup><mi>d</mi><mn>2</mn></msup></mfrac></mrow><annotation encoding=\"application/x-tex\">F = \\frac{Gm_{1}m_{2}}{d^{2}}</annotation></semantics></math>",
+     "note_html": "The attractive force between two masses whose centres are <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>d</mi></mrow><annotation encoding=\"application/x-tex\">d</annotation></semantics></math> apart."
     },
     {
      "id": "gravitational-field-strength",
@@ -641,7 +655,8 @@
       "field strength",
       "gravity"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>g</mi><mo>=</mo><mfrac><mi>F</mi><mi>m</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">g = \\frac{F}{m}</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>g</mi><mo>=</mo><mfrac><mi>F</mi><mi>m</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">g = \\frac{F}{m}</annotation></semantics></math>",
+     "note_html": "Force per unit mass, in N/kg. Numerically the same as the acceleration in m/s<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mrow></mrow><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">^2</annotation></semantics></math>."
     },
     {
      "id": "acceleration-due-to-gravity-field",
@@ -660,7 +675,8 @@
       "field",
       "planet"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>g</mi><mo>=</mo><mfrac><mrow><mi>G</mi><mi>M</mi></mrow><msup><mi>d</mi><mn>2</mn></msup></mfrac></mrow><annotation encoding=\"application/x-tex\">g = \\frac{GM}{d^{2}}</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>g</mi><mo>=</mo><mfrac><mrow><mi>G</mi><mi>M</mi></mrow><msup><mi>d</mi><mn>2</mn></msup></mfrac></mrow><annotation encoding=\"application/x-tex\">g = \\frac{GM}{d^{2}}</annotation></semantics></math>",
+     "note_html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>M</mi></mrow><annotation encoding=\"application/x-tex\">M</annotation></semantics></math> is the mass of the planet and <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>d</mi></mrow><annotation encoding=\"application/x-tex\">d</annotation></semantics></math> the distance from its centre, not from its surface."
     },
     {
      "id": "satellite-period",
@@ -680,7 +696,8 @@
       "orbit",
       "kepler"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>T</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><mn>4</mn><msup><mi>π</mi><mn>2</mn></msup><msup><mi>R</mi><mn>3</mn></msup></mrow><mrow><mi>G</mi><mi>M</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">T^{2} = \\frac{4\\pi^{2}R^{3}}{GM}</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>T</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><mn>4</mn><msup><mi>π</mi><mn>2</mn></msup><msup><mi>R</mi><mn>3</mn></msup></mrow><mrow><mi>G</mi><mi>M</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">T^{2} = \\frac{4\\pi^{2}R^{3}}{GM}</annotation></semantics></math>",
+     "note_html": "For a circular orbit of radius <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>R</mi></mrow><annotation encoding=\"application/x-tex\">R</annotation></semantics></math> about a body of mass <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>M</mi></mrow><annotation encoding=\"application/x-tex\">M</annotation></semantics></math>, measured from its centre."
     }
    ]
   },
@@ -712,7 +729,8 @@
       "modulus",
       "string"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mo>=</mo><mo>−</mo><mi>k</mi><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">F = -ks</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mo>=</mo><mo>−</mo><mi>k</mi><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">F = -ks</annotation></semantics></math>",
+     "note_html": "The restoring force is proportional to the extension and opposes it. For an elastic string, <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mfrac><mrow><mi>λ</mi><mi>x</mi></mrow><mi>L</mi></mfrac></mstyle></mrow><annotation encoding=\"application/x-tex\">T=\\dfrac{\\lambda x}{L}</annotation></semantics></math> with modulus <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>λ</mi><mo>=</mo><mi>k</mi><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">\\lambda=kL</annotation></semantics></math>."
     },
     {
      "id": "shm-acceleration",
@@ -749,7 +767,8 @@
       "frequency",
       "oscillation"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>=</mo><mfrac><mn>1</mn><mi>f</mi></mfrac><mo>=</mo><mfrac><mrow><mn>2</mn><mi>π</mi></mrow><mi>ω</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">T = \\frac{1}{f} = \\frac{2\\pi}{\\omega}</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>=</mo><mfrac><mn>1</mn><mi>f</mi></mfrac><mo>=</mo><mfrac><mrow><mn>2</mn><mi>π</mi></mrow><mi>ω</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">T = \\frac{1}{f} = \\frac{2\\pi}{\\omega}</annotation></semantics></math>",
+     "note_html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ω</mi></mrow><annotation encoding=\"application/x-tex\">\\omega</annotation></semantics></math> is the angular frequency in rad/s."
     },
     {
      "id": "shm-displacement",
@@ -767,7 +786,8 @@
       "displacement",
       "amplitude"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>s</mi><mo>=</mo><mi>A</mi><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>ω</mi><mi>t</mi><mo>+</mo><mi>α</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">s = A\\sin(\\omega t + \\alpha)</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>s</mi><mo>=</mo><mi>A</mi><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>ω</mi><mi>t</mi><mo>+</mo><mi>α</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">s = A\\sin(\\omega t + \\alpha)</annotation></semantics></math>",
+     "note_html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">A</annotation></semantics></math> is the amplitude and <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>α</mi></mrow><annotation encoding=\"application/x-tex\">\\alpha</annotation></semantics></math> is the phase at <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">t=0</annotation></semantics></math>."
     },
     {
      "id": "shm-velocity",
@@ -784,7 +804,8 @@
       "shm",
       "velocity"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi><mo>=</mo><mi>ω</mi><msqrt><mrow><msup><mi>A</mi><mn>2</mn></msup><mo>−</mo><msup><mi>s</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding=\"application/x-tex\">v = \\omega\\sqrt{A^{2} - s^{2}}</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi><mo>=</mo><mi>ω</mi><msqrt><mrow><msup><mi>A</mi><mn>2</mn></msup><mo>−</mo><msup><mi>s</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding=\"application/x-tex\">v = \\omega\\sqrt{A^{2} - s^{2}}</annotation></semantics></math>",
+     "note_html": "Greatest at the centre, where it equals <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ω</mi><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">\\omega A</annotation></semantics></math>, and zero at the ends of the motion."
     }
    ]
   },
@@ -812,7 +833,8 @@
       "oscillation",
       "shm"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>=</mo><mn>2</mn><mi>π</mi><msqrt><mfrac><mi>l</mi><mi>g</mi></mfrac></msqrt></mrow><annotation encoding=\"application/x-tex\">T = 2\\pi\\sqrt{\\frac{l}{g}}</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>=</mo><mn>2</mn><mi>π</mi><msqrt><mfrac><mi>l</mi><mi>g</mi></mfrac></msqrt></mrow><annotation encoding=\"application/x-tex\">T = 2\\pi\\sqrt{\\frac{l}{g}}</annotation></semantics></math>",
+     "note_html": "For small swings only. <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>l</mi></mrow><annotation encoding=\"application/x-tex\">l</annotation></semantics></math> is the length from the pivot to the bob."
     },
     {
      "id": "compound-pendulum-period",
@@ -831,7 +853,8 @@
       "compound",
       "period"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>=</mo><mn>2</mn><mi>π</mi><msqrt><mfrac><mi>I</mi><mrow><mi>m</mi><mi>g</mi><mi>h</mi></mrow></mfrac></msqrt></mrow><annotation encoding=\"application/x-tex\">T = 2\\pi\\sqrt{\\frac{I}{mgh}}</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>=</mo><mn>2</mn><mi>π</mi><msqrt><mfrac><mi>I</mi><mrow><mi>m</mi><mi>g</mi><mi>h</mi></mrow></mfrac></msqrt></mrow><annotation encoding=\"application/x-tex\">T = 2\\pi\\sqrt{\\frac{I}{mgh}}</annotation></semantics></math>",
+     "note_html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>I</mi></mrow><annotation encoding=\"application/x-tex\">I</annotation></semantics></math> is the moment of inertia about the pivot and <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">h</annotation></semantics></math> the distance from the pivot to the centre of mass."
     }
    ]
   },
@@ -891,7 +914,8 @@
       "fluid",
       "depth"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>p</mi><mo>=</mo><mi>ρ</mi><mi>g</mi><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">p = \\rho g h</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>p</mi><mo>=</mo><mi>ρ</mi><mi>g</mi><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">p = \\rho g h</annotation></semantics></math>",
+     "note_html": "Pressure from the fluid alone at depth <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">h</annotation></semantics></math>. Add atmospheric pressure for the total."
     },
     {
      "id": "thrust-on-immersed-surface",
@@ -910,7 +934,8 @@
       "immersed",
       "pressure"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>=</mo><mi>A</mi><mtext> </mtext><msub><mi>p</mi><mi>C</mi></msub></mrow><annotation encoding=\"application/x-tex\">T = A\\,p_{C}</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>=</mo><mi>A</mi><mtext> </mtext><msub><mi>p</mi><mi>C</mi></msub></mrow><annotation encoding=\"application/x-tex\">T = A\\,p_{C}</annotation></semantics></math>",
+     "note_html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>p</mi><mi>C</mi></msub></mrow><annotation encoding=\"application/x-tex\">p_{C}</annotation></semantics></math> is the pressure at the centroid of the surface."
     },
     {
      "id": "stress",
@@ -982,7 +1007,8 @@
       "pressure",
       "volume"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>p</mi><mo>∝</mo><mfrac><mn>1</mn><mi>V</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">p \\propto \\frac{1}{V}</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>p</mi><mo>∝</mo><mfrac><mn>1</mn><mi>V</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">p \\propto \\frac{1}{V}</annotation></semantics></math>",
+     "note_html": "For a fixed mass of gas at constant temperature, <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>p</mi><mi>V</mi></mrow><annotation encoding=\"application/x-tex\">pV</annotation></semantics></math> is constant."
     }
    ]
   },

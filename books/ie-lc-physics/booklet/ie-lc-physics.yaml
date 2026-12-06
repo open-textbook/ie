@@ -1,23 +1,26 @@
-# Leaving Certificate Physics — the SEC Formulae and Tables booklet, physics sections.
+# Leaving Certificate Physics: formulae and constants.
 #
-# One national booklet, not a board's own sheet: the State Examinations Commission
-# publishes it and the superintendent issues it to every candidate. The same document
-# serves Mathematics, Physics, Chemistry and Applied Mathematics, so there is no choice
-# of board and nothing is tier-restricted — every item is `given` to every candidate at
-# every level.
+# Ordered by physics area as this book teaches it, in chapter order: constants and
+# units, forces and motion, rotation and oscillation, heat and matter, waves, sound and
+# light, electricity and magnetism, then atomic, nuclear and modern physics. Within a
+# section the results run from the most basic to the most advanced.
 #
-# **This is the physics half of a document whose mathematics half is
-# `books/ie-lc-maths/booklet/ie-lc-maths.yaml`.** The two books each carry their own copy
-# rather than sharing one file, because a book is self-contained: `scaffold` copies per
-# book, and a booklet that lived in one of them would make the other depend on it.
+# This file restates results in this book's own wording and notation. It is not a copy
+# of any examination booklet. The State Examinations Commission issues one national
+# document in the examination room, so there is no choice of board and nothing is
+# tier-restricted: every item is `given` to every candidate at every level. The
+# mechanics results shared with Applied Mathematics are in
+# `books/ie-lc-applied-maths/booklet/`; the two files are separate because a book is
+# self-contained and `scaffold` copies per book.
 #
-# Source and fidelity notes are in `meta` below.
+# `textbook.verify` fails a record that plays an item this file does not hold, so every
+# id a problem plays must stay here.
 meta:
   title: Leaving Certificate Physics — formulae and tables
   year: state examinations
   note: The State Examinations Commission publishes one booklet for the state examinations, and it is
     the same for Foundation, Ordinary and Higher level. The superintendent issues it at the start of the
-    examination and collects it at the end; a candidate may not bring their own copy. Everything printed
+    examination and collects it at the end; a candidate may not bring their own copy. Everything listed
     here is therefore given to you, which is why every item is in the `given` group.
   provenance:
     sec: Foirmlí agus Táblaí / Formulae and Tables, approved for use in the state examinations. Coimisiún
@@ -35,7 +38,7 @@ meta:
       name: SEC
       code: State Examinations Commission
   groups:
-    given: Printed in the booklet issued to every candidate.
+    given: Supplied to every candidate in the examination.
   tiered: false
   item_label: formulae
   strands:
@@ -1715,8 +1718,7 @@ sections:
 tables:
 - id: particle-physics
   title: Particle physics
-  note: Masses are relative to the mass of the electron. The booklet prints this as a table, so it is
-    a table here.
+  note: Masses are relative to the mass of the electron. Particle classes suit a table, so it is one here.
   columns:
   - Class
   - Name

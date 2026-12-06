@@ -20,7 +20,7 @@ meta:
   year: state examinations
   note: The State Examinations Commission publishes one booklet for the state examinations, and it is
     the same for Foundation, Ordinary and Higher level. The superintendent issues it at the start of the
-    examination and collects it at the end; a candidate may not bring their own copy. Everything printed
+    examination and collects it at the end; a candidate may not bring their own copy. Everything listed
     here is therefore given to you, which is why every item is in the `given` group.
   provenance:
     sec: Foirmlí agus Táblaí / Formulae and Tables, approved for use in the state examinations. Coimisiún
@@ -38,7 +38,7 @@ meta:
       name: SEC
       code: State Examinations Commission
   groups:
-    given: Printed in the booklet issued to every candidate.
+    given: Supplied to every candidate in the examination.
   tiered: false
   item_label: formulae
   strands:
