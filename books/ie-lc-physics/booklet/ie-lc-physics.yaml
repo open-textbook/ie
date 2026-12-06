@@ -1,23 +1,26 @@
-# Leaving Certificate Physics — the SEC Formulae and Tables booklet, physics sections.
+# Leaving Certificate Physics: formulae and constants.
 #
-# One national booklet, not a board's own sheet: the State Examinations Commission
-# publishes it and the superintendent issues it to every candidate. The same document
-# serves Mathematics, Physics, Chemistry and Applied Mathematics, so there is no choice
-# of board and nothing is tier-restricted — every item is `given` to every candidate at
-# every level.
+# Ordered by physics area as this book teaches it, in chapter order: constants and
+# units, forces and motion, rotation and oscillation, heat and matter, waves, sound and
+# light, electricity and magnetism, then atomic, nuclear and modern physics. Within a
+# section the results run from the most basic to the most advanced.
 #
-# **This is the physics half of a document whose mathematics half is
-# `books/ie-lc-maths/booklet/ie-lc-maths.yaml`.** The two books each carry their own copy
-# rather than sharing one file, because a book is self-contained: `scaffold` copies per
-# book, and a booklet that lived in one of them would make the other depend on it.
+# This file restates results in this book's own wording and notation. It is not a copy
+# of any examination booklet. The State Examinations Commission issues one national
+# document in the examination room, so there is no choice of board and nothing is
+# tier-restricted: every item is `given` to every candidate at every level. The
+# mechanics results shared with Applied Mathematics are in
+# `books/ie-lc-applied-maths/booklet/`; the two files are separate because a book is
+# self-contained and `scaffold` copies per book.
 #
-# Source and fidelity notes are in `meta` below.
+# `textbook.verify` fails a record that plays an item this file does not hold, so every
+# id a problem plays must stay here.
 meta:
   title: Leaving Certificate Physics — formulae and tables
   year: state examinations
   note: The State Examinations Commission publishes one booklet for the state examinations, and it is
     the same for Foundation, Ordinary and Higher level. The superintendent issues it at the start of the
-    examination and collects it at the end; a candidate may not bring their own copy. Everything printed
+    examination and collects it at the end; a candidate may not bring their own copy. Everything listed
     here is therefore given to you, which is why every item is in the `given` group.
   provenance:
     sec: Foirmlí agus Táblaí / Formulae and Tables, approved for use in the state examinations. Coimisiún
@@ -35,16 +38,64 @@ meta:
       name: SEC
       code: State Examinations Commission
   groups:
-    given: Printed in the booklet issued to every candidate.
+    given: Supplied to every candidate in the examination.
+  tiered: false
+  item_label: formulae
+  strands:
+  - id: constants
+    title: Constants and units
+  - id: forces-motion
+    title: Forces and motion
+  - id: rotation-oscillation
+    title: Rotation and oscillation
+  - id: heat-matter
+    title: Heat and matter
+  - id: waves-light
+    title: Waves, sound and light
+  - id: electricity-magnetism
+    title: Electricity and magnetism
+  - id: modern-physics
+    title: Atomic, nuclear and modern physics
 sections:
 - id: constants
   title: Physical constants
+  strand: constants
   items:
+  - id: acceleration-due-to-gravity
+    name: Gravitational acceleration near Earth
+    latex: g = 9.8\ \text{m s}^{-2}
+    symbolic: false
+    why: 'A fixed value given with its unit: a value to look up, not a relation between symbols.'
+    note: Use for weights and falling bodies close to the surface.
+    provision:
+      sec: given
+    keywords:
+    - gravity
+    - g
+    - acceleration
+    - free fall
+    - '9.8'
+    - '9.81'
+  - id: universal-gravitational-constant
+    name: Gravitational constant
+    latex: G = 6.7 \times 10^{-11}\ \text{N m}^{2}\ \text{kg}^{-2}
+    symbolic: false
+    why: 'A fixed value given with its unit: a value to look up, not a relation between symbols.'
+    note: The $G$ in Newton's law of gravitation. Not the same thing as $g$.
+    provision:
+      sec: given
+    keywords:
+    - gravitation
+    - G
+    - constant
+    - big G
+    - newton gravitation
   - id: speed-of-light
-    name: Speed of light in a vacuum
+    name: Speed of light in vacuum
     latex: c = 3.0 \times 10^{8}\ \text{m s}^{-1}
     symbolic: false
-    why: 'A constant printed with its unit: a value to look up, not a relation between symbols.'
+    why: 'A fixed value given with its unit: a value to look up, not a relation between symbols.'
+    note: Also used as the speed of all electromagnetic waves in air, to the accuracy needed here.
     provision:
       sec: given
     keywords:
@@ -52,135 +103,126 @@ sections:
     - speed
     - c
     - vacuum
-  - id: acceleration-due-to-gravity
-    name: Acceleration due to gravity
-    latex: g = 9.8\ \text{m s}^{-2}
-    symbolic: false
-    why: 'A constant printed with its unit: a value to look up, not a relation between symbols.'
-    provision:
-      sec: given
-    keywords:
-    - gravity
-    - g
-    - acceleration
-  - id: universal-gravitational-constant
-    name: Universal gravitational constant
-    latex: G = 6.7 \times 10^{-11}\ \text{N m}^{2}\ \text{kg}^{-2}
-    symbolic: false
-    why: 'A constant printed with its unit: a value to look up, not a relation between symbols.'
-    provision:
-      sec: given
-    keywords:
-    - gravitation
-    - G
-    - constant
-  - id: elementary-charge
-    name: Elementary charge
-    latex: e = 1.6 \times 10^{-19}\ \text{C}
-    symbolic: false
-    why: 'A constant printed with its unit: a value to look up, not a relation between symbols.'
-    provision:
-      sec: given
-    keywords:
-    - charge
-    - electron
-    - elementary
-  - id: electron-mass
-    name: Mass of the electron
-    latex: m_{e} = 9.1 \times 10^{-31}\ \text{kg}
-    symbolic: false
-    why: 'A constant printed with its unit: a value to look up, not a relation between symbols.'
-    provision:
-      sec: given
-    keywords:
-    - electron
-    - mass
-  - id: avogadro-constant
-    name: Avogadro constant
-    latex: N_{A} = 6.0 \times 10^{23}\ \text{mol}^{-1}
-    symbolic: false
-    why: 'A constant printed with its unit: a value to look up, not a relation between symbols.'
-    provision:
-      sec: given
-    keywords:
-    - avogadro
-    - mole
-    - constant
+    - electromagnetic
+    - 3 x 10^8
   - id: planck-constant
     name: Planck constant
     latex: h = 6.6 \times 10^{-34}\ \text{J s}
     symbolic: false
-    why: 'A constant printed with its unit: a value to look up, not a relation between symbols.'
+    why: 'A fixed value given with its unit: a value to look up, not a relation between symbols.'
+    note: Links photon energy to frequency.
     provision:
       sec: given
     keywords:
     - planck
     - quantum
     - h
+    - photon
+    - '6.6e-34'
+  - id: elementary-charge
+    name: Charge on an electron or proton
+    latex: e = 1.6 \times 10^{-19}\ \text{C}
+    symbolic: false
+    why: 'A fixed value given with its unit: a value to look up, not a relation between symbols.'
+    note: Magnitude only. The electron's charge is $-e$.
+    provision:
+      sec: given
+    keywords:
+    - charge
+    - electron
+    - elementary
+    - electron charge
+    - proton charge
+    - coulomb
+  - id: electron-mass
+    name: Electron mass
+    latex: m_{e} = 9.1 \times 10^{-31}\ \text{kg}
+    symbolic: false
+    why: 'A fixed value given with its unit: a value to look up, not a relation between symbols.'
+    provision:
+      sec: given
+    keywords:
+    - electron
+    - mass
+    - rest mass
+    - '9.1e-31'
   - id: permittivity
     name: Permittivity of free space
     latex: \varepsilon_{0} = 8.9 \times 10^{-12}\ \text{F m}^{-1}
     symbolic: false
-    why: 'A constant printed with its unit: a value to look up, not a relation between symbols.'
+    why: 'A fixed value given with its unit: a value to look up, not a relation between symbols.'
+    note: Appears in Coulomb's law and in capacitor formulae.
     provision:
       sec: given
     keywords:
     - permittivity
     - epsilon
     - coulomb
+    - epsilon 0
+    - electric constant
   - id: permeability
     name: Permeability of free space
     latex: \mu_{0} = 4\pi \times 10^{-7}\ \text{H m}^{-1}
     symbolic: false
-    why: 'A constant printed with its unit: a value to look up, not a relation between symbols.'
+    why: 'A fixed value given with its unit: a value to look up, not a relation between symbols.'
+    note: Appears in magnetic-field formulae.
     provision:
       sec: given
     keywords:
     - permeability
     - mu
     - magnetic
+    - mu 0
+    - magnetic constant
+  - id: avogadro-constant
+    name: Avogadro constant
+    latex: N_{A} = 6.0 \times 10^{23}\ \text{mol}^{-1}
+    symbolic: false
+    why: 'A fixed value given with its unit: a value to look up, not a relation between symbols.'
+    note: Particles in one mole.
+    provision:
+      sec: given
+    keywords:
+    - avogadro
+    - mole
+    - constant
+    - particles per mole
   - id: gas-constant
-    name: Universal gas constant
+    name: Molar gas constant
     latex: R = 8.3\ \text{J K}^{-1}\ \text{mol}^{-1}
     symbolic: false
-    why: 'A constant printed with its unit: a value to look up, not a relation between symbols.'
+    why: 'A fixed value given with its unit: a value to look up, not a relation between symbols.'
+    note: Used with the gas laws for amounts in moles.
     provision:
       sec: given
     keywords:
     - gas
     - constant
     - R
+    - ideal gas
   - id: atomic-mass-unit
-    name: Unified atomic mass unit
+    name: Atomic mass unit
     latex: u = 1.66 \times 10^{-27}\ \text{kg}
     symbolic: false
-    why: 'A constant printed with its unit: a value to look up, not a relation between symbols.'
+    why: 'A fixed value given with its unit: a value to look up, not a relation between symbols.'
+    note: Mass scale for atoms and nuclei. Convert to kilograms before using $E = mc^2$.
     provision:
       sec: given
     keywords:
     - atomic
     - mass
     - unit
-- id: mechanics
-  title: Mechanics
+    - amu
+    - dalton
+    - nuclear mass
+- id: straight-line-motion
+  title: Motion in a straight line
+  strand: forces-motion
   items:
-  - id: force-acceleration
-    name: Force and acceleration
-    latex: F = ma
-    provision:
-      sec: given
-    keywords:
-    - newton
-    - force
-    - mass
-    - acceleration
-    - pulley
-    - newton's second law
-    - lift
-    - weight
   - id: linear-motion-velocity
-    name: Linear motion with constant acceleration — velocity
+    name: Final velocity from time
     latex: v = u + at
+    note: Constant acceleration only. $u$ is the starting velocity and $v$ the final.
     provision:
       sec: given
     keywords:
@@ -191,9 +233,11 @@ sections:
     - projectile
     - projectile motion
     - u v a t
+    - kinematics
   - id: linear-motion-displacement
-    name: Linear motion with constant acceleration — displacement
+    name: Displacement from time
     latex: s = ut + \tfrac{1}{2}at^{2}
+    note: Constant acceleration only.
     provision:
       sec: given
     keywords:
@@ -205,9 +249,12 @@ sections:
     - projectile motion
     - height
     - range
+    - distance
+    - equation of motion
   - id: linear-motion-velocity-squared
-    name: Linear motion with constant acceleration — velocity and displacement
+    name: Final velocity from displacement
     latex: v^{2} = u^{2} + 2as
+    note: Handy when time is not given or not wanted.
     provision:
       sec: given
     keywords:
@@ -217,9 +264,12 @@ sections:
     - acceleration
     - projectile
     - projectile motion
+    - no time
+    - equation of motion
   - id: linear-motion-average-velocity
-    name: Linear motion with constant acceleration — average velocity
+    name: Displacement from average velocity
     latex: s = \frac{u + v}{2}\,t
+    note: 'Constant acceleration only: average velocity is the mean of $u$ and $v$.'
     provision:
       sec: given
     keywords:
@@ -228,55 +278,89 @@ sections:
     - displacement
     - projectile
     - average speed
+    - mean velocity
+    - equation of motion
   - id: relative-displacement
-    name: Relative displacement
+    name: Displacement of B relative to C
     latex: \vec{s}_{BC} = \vec{s}_{B} - \vec{s}_{C}
+    note: Subtract as vectors, with both measured from the same origin.
     provision:
       sec: given
     keywords:
     - relative
     - displacement
+    - relative position
+    - vector
   - id: relative-velocity
-    name: Relative velocity
+    name: Velocity of B relative to C
     latex: \vec{v}_{BC} = \vec{v}_{B} - \vec{v}_{C}
+    note: 'Subtract as vectors. Same direction: subtract speeds. Opposite: add them.'
     provision:
       sec: given
     keywords:
     - relative
     - velocity
+    - relative speed
+    - vector
+    - river boat
   - id: relative-acceleration
-    name: Relative acceleration
+    name: Acceleration of B relative to C
     latex: \vec{a}_{BC} = \vec{a}_{B} - \vec{a}_{C}
     provision:
       sec: given
     keywords:
     - relative
     - acceleration
-- id: collisions
-  title: Collisions and momentum
+    - vector
+- id: force-and-momentum
+  title: Force, momentum and collisions
+  strand: forces-motion
   items:
+  - id: force-acceleration
+    name: Newton's second law
+    latex: F = ma
+    note: $F$ is the resultant force, so add all the forces as vectors first.
+    provision:
+      sec: given
+    keywords:
+    - newton
+    - force
+    - mass
+    - acceleration
+    - pulley
+    - newton's second law
+    - lift
+    - weight
+    - resultant force
+    - net force
   - id: momentum
-    name: Momentum of a particle
+    name: Momentum
     latex: p = mv
+    note: 'A vector: direction matters. Unit: kg m s$^{-1}$.'
     provision:
       sec: given
     keywords:
     - momentum
     - mass
     - velocity
-  - id: newton-experimental-law
-    name: Newton's experimental law
-    latex: v_{1} - v_{2} = -e\,(u_{1} - u_{2})
+    - linear momentum
+  - id: impulse
+    name: Impulse
+    latex: I = \int F\,dt = mv - mu
+    note: Change in momentum, or the area under a force-time graph.
     provision:
       sec: given
     keywords:
-    - restitution
-    - collision
-    - e
-    - newton
+    - impulse
+    - force
+    - momentum
+    - force time graph
+    - change in momentum
   - id: conservation-of-momentum
-    name: Conservation of momentum
+    name: Conservation of momentum in a collision
     latex: m_{1}u_{1} + m_{2}u_{2} = m_{1}v_{1} + m_{2}v_{2}
+    note: Total momentum before equals total momentum after, if no external force acts. Choose a positive
+      direction.
     provision:
       sec: given
     keywords:
@@ -285,366 +369,51 @@ sections:
     - collision
     - restitution
     - explosion
-  - id: impulse
-    name: Impulse
-    latex: I = \int F\,dt = mv - mu
+    - recoil
+  - id: newton-experimental-law
+    name: Coefficient of restitution
+    latex: v_{1} - v_{2} = -e\,(u_{1} - u_{2})
+    note: $e$ lies between 0 and 1. $e = 1$ for a perfectly elastic collision.
     provision:
       sec: given
     keywords:
-    - impulse
-    - force
-    - momentum
-- id: circular-motion
-  title: Motion in a circle
-  items:
-  - id: angle-in-radians
-    name: Angle in radians
-    latex: \theta = \frac{s}{r}
-    provision:
-      sec: given
-    keywords:
-    - radian
-    - angle
-    - arc
-  - id: angular-velocity
-    name: Angular velocity
-    latex: \omega = \frac{\theta}{t}
-    provision:
-      sec: given
-    keywords:
-    - angular velocity
-    - omega
-    - radians
-  - id: linear-and-angular-velocity
-    name: Linear and angular velocity
-    latex: v = r\omega
-    provision:
-      sec: given
-    keywords:
-    - linear
-    - angular
-    - velocity
-    - omega
-  - id: centripetal-acceleration
-    name: Centripetal acceleration
-    latex: a = r\omega^{2} = \frac{v^{2}}{r}
-    provision:
-      sec: given
-    keywords:
-    - centripetal
-    - acceleration
-    - circular
-  - id: centripetal-force
-    name: Centripetal force
-    latex: F = mr\omega^{2} = \frac{mv^{2}}{r}
-    provision:
-      sec: given
-    keywords:
-    - centripetal
-    - force
-    - circular
-    - circular motion
-    - orbit
-    - conical pendulum
-- id: centres-of-gravity
-  title: Centres of gravity
-  items:
-  - id: hemisphere-solid-cog
-    name: Centre of gravity of a solid hemisphere, radius r
-    latex: \bar{x} = \frac{3r}{8}
-    provision:
-      sec: given
-    keywords:
-    - hemisphere
-    - centre of gravity
-    - solid
-  - id: hemisphere-shell-cog
-    name: Centre of gravity of a hemispherical shell, radius r
-    latex: \bar{x} = \frac{r}{2}
-    provision:
-      sec: given
-    keywords:
-    - hemisphere
-    - shell
-    - centre of gravity
-  - id: cone-cog
-    name: Centre of gravity of a solid right circular cone, height h
-    latex: \bar{x} = \frac{h}{4}
-    provision:
-      sec: given
-    keywords:
-    - cone
-    - centre of gravity
-    - solid
-  - id: triangular-lamina-cog
-    name: Centre of gravity of a triangular lamina
-    latex: \bar{x} = \frac{1}{3}\ (\text{from the base along the median})
-    symbolic: false
-    why: 'A value with a note in words beside it: the note is a placement for the reader, not a side.'
-    provision:
-      sec: given
-    keywords:
-    - triangle
-    - lamina
-    - centre of gravity
-  - id: cog-coordinate-form
-    name: Centre of gravity in coordinate form
-    latex: \bar{x} = \frac{x_{1}+x_{2}+x_{3}}{3}
-    provision:
-      sec: given
-    keywords:
-    - centre of gravity
-    - coordinates
-    note: The booklet prints the pair. The y-coordinate is the same formula with y in place of x.
-  - id: arc-cog
-    name: Centre of gravity of an arc, radius r, arc-angle 2θ
-    latex: \bar{x} = \frac{r\sin\theta}{\theta}
-    provision:
-      sec: given
-    keywords:
-    - arc
-    - centre of gravity
-    - sector
-  - id: sector-cog
-    name: Centre of gravity of a sector of a disc, radius r, arc-angle 2θ
-    latex: \bar{x} = \frac{2r\sin\theta}{3\theta}
-    provision:
-      sec: given
-    keywords:
-    - sector
-    - disc
-    - centre of gravity
-- id: moments-of-inertia
-  title: Moments of inertia
-  items:
-  - id: rod-centre-inertia
-    name: Moment of inertia of a uniform rod, length 2l, about a central perpendicular axis
-    latex: I = \tfrac{1}{3}ml^{2}
-    provision:
-      sec: given
-    keywords:
-    - rod
-    - inertia
-    - moment
-  - id: rod-end-inertia
-    name: Moment of inertia of a uniform rod, length 2l, about a perpendicular axis at one end
-    latex: I = \tfrac{4}{3}ml^{2}
-    provision:
-      sec: given
-    keywords:
-    - rod
-    - inertia
-    - end
-  - id: disc-inertia
-    name: Moment of inertia of a uniform disc, radius r, about a central perpendicular axis
-    latex: I = \tfrac{1}{2}mr^{2}
-    provision:
-      sec: given
-    keywords:
-    - disc
-    - inertia
-    - moment
-  - id: disc-diameter-inertia
-    name: Moment of inertia of a uniform disc about a diameter
-    latex: I = \tfrac{1}{4}mr^{2}
-    provision:
-      sec: given
-    keywords:
-    - disc
-    - inertia
-    - diameter
-  - id: hoop-inertia
-    name: Moment of inertia of a uniform hoop, radius r, about a central perpendicular axis
-    latex: I = mr^{2}
-    provision:
-      sec: given
-    keywords:
-    - hoop
-    - ring
-    - inertia
-  - id: hoop-diameter-inertia
-    name: Moment of inertia of a uniform hoop about a diameter
-    latex: I = \tfrac{1}{2}mr^{2}
-    provision:
-      sec: given
-    keywords:
-    - hoop
-    - inertia
-    - diameter
-  - id: sphere-inertia
-    name: Moment of inertia of a uniform solid sphere, radius r, about a diameter
-    latex: I = \tfrac{2}{5}mr^{2}
-    provision:
-      sec: given
-    keywords:
-    - sphere
-    - inertia
-    - moment
-  - id: parallel-axis-theorem
-    name: Parallel axis theorem
-    latex: I_{b} = I_{c} + md^{2}
-    provision:
-      sec: given
-    keywords:
-    - parallel axis
-    - theorem
-    - inertia
-  - id: perpendicular-axis-theorem
-    name: Perpendicular axis theorem
-    latex: I_{z} = I_{x} + I_{y}
-    provision:
-      sec: given
-    keywords:
-    - perpendicular axis
-    - theorem
-    - inertia
-- id: rotating-bodies
-  title: Rotating bodies
-  items:
-  - id: angular-momentum
-    name: Angular momentum
-    latex: L = I\omega = rmv
-    provision:
-      sec: given
-    keywords:
-    - angular momentum
-    - L
-    - inertia
-  - id: moment-of-a-force
-    name: Moment of a force
-    latex: M = Fd
-    provision:
-      sec: given
-    keywords:
-    - moment
-    - force
-    - torque
-  - id: torque-of-a-couple
-    name: Torque of a couple
-    latex: T = Fd
-    provision:
-      sec: given
-    keywords:
-    - torque
-    - couple
-  - id: newton-second-law-rotation
-    name: Newton's second law for rotation
-    latex: T = \frac{dL}{dt}
-    provision:
-      sec: given
-    keywords:
+    - restitution
+    - collision
+    - e
     - newton
-    - rotation
-    - torque
-  - id: rotational-kinetic-energy
-    name: Rotational kinetic energy
-    latex: E = \tfrac{1}{2}I\omega^{2}
+    - bounce
+    - elastic
+    - separation speed
+    - newton's law of restitution
+  - id: coefficient-of-friction
+    name: Coefficient of friction
+    latex: \mu = \frac{F}{R}
+    note: $F$ is the friction force and $R$ the normal reaction. Applies when sliding or about to slide.
     provision:
       sec: given
     keywords:
-    - kinetic energy
-    - rotational
-    - inertia
-- id: simple-harmonic-motion
-  title: Simple harmonic motion
-  items:
-  - id: shm-acceleration
-    name: Acceleration in simple harmonic motion
-    latex: a = -\omega^{2}s
-    provision:
-      sec: given
-    keywords:
-    - shm
-    - acceleration
-    - omega
-  - id: shm-period
-    name: Period of simple harmonic motion
-    latex: T = \frac{1}{f} = \frac{2\pi}{\omega}
-    provision:
-      sec: given
-    keywords:
-    - shm
-    - period
-    - frequency
-    - oscillation
-    - angular frequency
-  - id: shm-displacement
-    name: Displacement in simple harmonic motion
-    latex: s = A\sin(\omega t + \alpha)
-    provision:
-      sec: given
-    keywords:
-    - shm
-    - displacement
-    - amplitude
-  - id: shm-velocity
-    name: Velocity in simple harmonic motion
-    latex: v = \omega\sqrt{A^{2} - s^{2}}
-    provision:
-      sec: given
-    keywords:
-    - shm
-    - velocity
-    - amplitude
-  - id: simple-pendulum-period
-    name: Period of a simple pendulum
-    latex: T = 2\pi\sqrt{\frac{l}{g}}
-    provision:
-      sec: given
-    keywords:
-    - pendulum
-    - period
-    - simple
-    - oscillation
-    - shm
-  - id: compound-pendulum-period
-    name: Period of a compound pendulum
-    latex: T = 2\pi\sqrt{\frac{I}{mgh}}
-    provision:
-      sec: given
-    keywords:
-    - pendulum
-    - compound
-    - period
-- id: energy-and-work
-  title: Energy and work
+    - friction
+    - coefficient
+    - normal
+    - normal reaction
+    - slipping
+- id: work-energy-power
+  title: Work, energy and power
+  strand: forces-motion
   items:
   - id: work
-    name: Work
+    name: Work done by a force
     latex: W = Fs = \int F\,ds
+    note: For a constant force along the displacement use $Fs$. For a varying force, find the area under
+      the force-displacement graph.
     provision:
       sec: given
     keywords:
     - work
     - force
     - distance
-  - id: power
-    name: Power
-    latex: P = \frac{W}{t} = Fv
-    provision:
-      sec: given
-    keywords:
-    - power
-    - work
-    - time
-  - id: percentage-efficiency
-    name: Percentage efficiency
-    latex: \frac{P_{o}}{P_{i}} \times 100
-    provision:
-      sec: given
-    keywords:
-    - efficiency
-    - power
-    - percentage
-  - id: potential-energy
-    name: Gravitational potential energy
-    latex: E_{p} = mgh
-    provision:
-      sec: given
-    keywords:
-    - potential energy
-    - gravitational
-    - height
+    - work done
+    - joule
   - id: kinetic-energy
     name: Kinetic energy
     latex: E_{k} = \tfrac{1}{2}mv^{2}
@@ -654,113 +423,107 @@ sections:
     - kinetic energy
     - mass
     - velocity
+    - moving
+    - speed
+    - joule
+  - id: potential-energy
+    name: Gravitational potential energy near Earth
+    latex: E_{p} = mgh
+    note: Height $h$ is measured from your chosen zero level.
+    provision:
+      sec: given
+    keywords:
+    - potential energy
+    - gravitational
+    - height
+    - gpe
+    - joule
   - id: conservation-of-energy
-    name: Principle of conservation of energy
+    name: Energy conservation for a falling body
     latex: \Delta E_{p} + \Delta E_{k} = 0
+    note: Loss in potential energy equals gain in kinetic energy when only gravity does work.
     provision:
       sec: given
     keywords:
     - conservation
     - energy
     - mechanical
-  - id: mass-energy-equivalence
-    name: Mass-energy equivalence
-    latex: E = mc^{2}
+    - energy conservation
+    - roller coaster
+    - pendulum
+    - slide
+  - id: power
+    name: Power
+    latex: P = \frac{W}{t} = Fv
+    note: Rate of doing work. $Fv$ is the form to use for a body moving at steady speed.
     provision:
       sec: given
     keywords:
-    - mass energy
-    - einstein
-    - c squared
-- id: gravitation
-  title: Gravitation
-  items:
-  - id: newtons-law-of-gravitation
-    name: Newton's law of gravitation
-    latex: F = \frac{Gm_{1}m_{2}}{d^{2}}
+    - power
+    - work
+    - time
+    - watt
+    - rate of work
+    - engine
+  - id: percentage-efficiency
+    name: Percentage efficiency
+    latex: \frac{P_{o}}{P_{i}} \times 100
+    note: $P_o$ is useful power output and $P_i$ is power input.
     provision:
       sec: given
     keywords:
-    - gravitation
-    - newton
-    - inverse square
-  - id: weight
-    name: Weight
-    latex: W = mg = V\rho g
-    provision:
-      sec: given
-    keywords:
-    - weight
-    - mass
-    - density
-  - id: acceleration-due-to-gravity-field
-    name: Acceleration due to gravity
-    latex: g = \frac{GM}{d^{2}}
-    provision:
-      sec: given
-    keywords:
-    - gravity
-    - field
-    - planet
-  - id: gravitational-field-strength
-    name: Gravitational field strength
-    latex: g = \frac{F}{m}
-    provision:
-      sec: given
-    keywords:
-    - field strength
-    - gravity
-  - id: satellite-period
-    name: Period of a satellite
-    latex: T^{2} = \frac{4\pi^{2}R^{3}}{GM}
-    provision:
-      sec: given
-    keywords:
-    - satellite
-    - period
-    - orbit
-    - kepler
-- id: forces-and-materials
-  title: Forces and materials
+    - efficiency
+    - power
+    - percentage
+    - useful output
+    - percent
+- id: stretching-materials
+  title: Stretching and compressing
+  strand: forces-motion
   items:
   - id: hookes-law
     name: Hooke's law
     latex: F = -ks
+    note: $s$ is the extension from natural length. The minus sign says the spring's force opposes the
+      extension.
     provision:
       sec: given
     keywords:
     - hooke
     - spring
     - extension
-    # The modulus form `T = λx/L` is the same law with `λ = kL`, and λ is a property
-    # of the string measured in newtons. A reader who searches the booklet for
-    # "modulus" must find this as well as Young's modulus, because there are two and
-    # this is the one an elastic string uses.
     - elastic
     - modulus
     - lambda
     - string
+    - spring constant
   - id: stress
     name: Stress
     latex: \sigma = \frac{F}{A}
+    note: Force per unit cross-sectional area, in N m$^{-2}$ (pascal).
     provision:
       sec: given
     keywords:
     - stress
     - force
     - area
+    - tensile stress
+    - pascal
   - id: strain
     name: Strain
     latex: \varepsilon = \frac{\Delta l}{l}
+    note: Fractional change in length. It has no unit.
     provision:
       sec: given
     keywords:
     - strain
     - extension
     - length
+    - fractional change
   - id: youngs-modulus
     name: Young's modulus
     latex: E = \frac{\sigma}{\varepsilon}
+    note: 'Stiffness of a material: the gradient of the stress-strain graph in its linear region.'
     provision:
       sec: given
     keywords:
@@ -768,6 +531,615 @@ sections:
     - modulus
     - stress
     - strain
+    - stiffness
+    - elastic modulus
+    - stress strain
+- id: gravitation
+  title: Gravity and orbits
+  strand: forces-motion
+  items:
+  - id: weight
+    name: Weight
+    latex: W = mg = V\rho g
+    note: Weight is a force, in newtons. The second form gives the weight of a volume $V$ of material
+      of density $\rho$.
+    provision:
+      sec: given
+    keywords:
+    - weight
+    - mass
+    - density
+    - newton
+  - id: gravitational-field-strength
+    name: Field strength from force
+    latex: g = \frac{F}{m}
+    note: Force on each kilogram placed in the field.
+    provision:
+      sec: given
+    keywords:
+    - field strength
+    - gravity
+    - N per kg
+  - id: acceleration-due-to-gravity-field
+    name: Field strength near a mass
+    latex: g = \frac{GM}{d^{2}}
+    note: $M$ is the mass of the body producing the field and $d$ the distance from its centre.
+    provision:
+      sec: given
+    keywords:
+    - gravity
+    - field
+    - planet
+    - g on other planets
+    - inverse square
+    - surface gravity
+  - id: newtons-law-of-gravitation
+    name: Newton's law of gravitation
+    latex: F = \frac{Gm_{1}m_{2}}{d^{2}}
+    note: Inverse-square law. $d$ is the distance between the centres of the two masses.
+    provision:
+      sec: given
+    keywords:
+    - gravitation
+    - newton
+    - inverse square
+    - universal gravitation
+    - attraction between masses
+  - id: satellite-period
+    name: Orbital period of a satellite
+    latex: T^{2} = \frac{4\pi^{2}R^{3}}{GM}
+    note: $R$ is the orbit radius measured from the centre of the planet. $M$ is the planet's mass.
+    provision:
+      sec: given
+    keywords:
+    - satellite
+    - period
+    - orbit
+    - kepler
+    - geostationary
+    - period squared
+- id: circular-motion
+  title: Circular motion
+  strand: forces-motion
+  items:
+  - id: angle-in-radians
+    name: Angle in radians
+    latex: \theta = \frac{s}{r}
+    note: Arc length divided by radius. One full turn is $2\pi$ radians.
+    provision:
+      sec: given
+    keywords:
+    - radian
+    - angle
+    - arc
+    - arc length
+  - id: angular-velocity
+    name: Angular velocity
+    latex: \omega = \frac{\theta}{t}
+    note: Rate of change of angle, in rad s$^{-1}$.
+    provision:
+      sec: given
+    keywords:
+    - angular velocity
+    - omega
+    - radians
+    - angular speed
+    - rad per second
+  - id: linear-and-angular-velocity
+    name: Speed round a circle
+    latex: v = r\omega
+    note: Links speed along the circle to angular velocity. The angle must be in radians.
+    provision:
+      sec: given
+    keywords:
+    - linear
+    - angular
+    - velocity
+    - omega
+    - tangential speed
+    - v = r omega
+  - id: centripetal-acceleration
+    name: Centripetal acceleration
+    latex: a = r\omega^{2} = \frac{v^{2}}{r}
+    note: Directed towards the centre of the circle.
+    provision:
+      sec: given
+    keywords:
+    - centripetal
+    - acceleration
+    - circular
+    - towards centre
+    - radial acceleration
+  - id: centripetal-force
+    name: Centripetal force
+    latex: F = mr\omega^{2} = \frac{mv^{2}}{r}
+    note: The resultant force towards the centre. It is supplied by tension, friction, gravity or similar,
+      not an extra force.
+    provision:
+      sec: given
+    keywords:
+    - centripetal
+    - force
+    - circular
+    - circular motion
+    - orbit
+    - conical pendulum
+    - towards centre
+    - bend
+    - banked track
+    - satellite
+- id: torque-angular-momentum
+  title: Torque and angular momentum
+  strand: rotation-oscillation
+  items:
+  - id: moment-of-a-force
+    name: Moment of a force
+    latex: M = Fd
+    note: $d$ is the perpendicular distance from the pivot to the line of the force.
+    provision:
+      sec: given
+    keywords:
+    - moment
+    - force
+    - torque
+    - turning effect
+    - pivot
+    - lever
+    - balance
+  - id: torque-of-a-couple
+    name: Torque of a couple
+    latex: T = Fd
+    note: $F$ is one of the two equal and opposite forces, $d$ the perpendicular distance between them.
+    provision:
+      sec: given
+    keywords:
+    - torque
+    - couple
+    - turning effect
+    - steering wheel
+  - id: angular-momentum
+    name: Angular momentum
+    latex: L = I\omega = rmv
+    note: Use $I\omega$ for a rigid body and $rmv$ for a particle moving at right angles to $r$.
+    provision:
+      sec: given
+    keywords:
+    - angular momentum
+    - L
+    - inertia
+    - spin
+    - conservation of angular momentum
+    - ice skater
+  - id: newton-second-law-rotation
+    name: Newton's second law for rotation
+    latex: T = \frac{dL}{dt}
+    note: Torque is the rate of change of angular momentum. For constant $I$ this is $T = I\alpha$.
+    provision:
+      sec: given
+    keywords:
+    - newton
+    - rotation
+    - torque
+    - angular acceleration
+    - net torque
+  - id: rotational-kinetic-energy
+    name: Rotational kinetic energy
+    latex: E = \tfrac{1}{2}I\omega^{2}
+    note: The kinetic energy of spinning about a fixed axis.
+    provision:
+      sec: given
+    keywords:
+    - kinetic energy
+    - rotational
+    - inertia
+    - spinning
+    - flywheel
+    - rolling
+- id: moments-of-inertia
+  title: Moments of inertia
+  strand: rotation-oscillation
+  items:
+  - id: hoop-inertia
+    name: Hoop about its centre
+    latex: I = mr^{2}
+    note: Axis through the centre and perpendicular to the plane of the hoop.
+    provision:
+      sec: given
+    keywords:
+    - hoop
+    - ring
+    - inertia
+    - circular hoop
+    - axis through centre
+  - id: disc-inertia
+    name: Disc about its centre
+    latex: I = \tfrac{1}{2}mr^{2}
+    note: Axis through the centre and perpendicular to the disc.
+    provision:
+      sec: given
+    keywords:
+    - disc
+    - inertia
+    - moment
+    - cylinder
+    - circular disc
+    - flat disc
+  - id: sphere-inertia
+    name: Solid sphere about a diameter
+    latex: I = \tfrac{2}{5}mr^{2}
+    provision:
+      sec: given
+    keywords:
+    - sphere
+    - inertia
+    - moment
+    - ball
+  - id: rod-centre-inertia
+    name: Rod about its midpoint
+    latex: I = \tfrac{1}{3}ml^{2}
+    note: Rod of length $2l$, axis perpendicular to the rod.
+    provision:
+      sec: given
+    keywords:
+    - rod
+    - inertia
+    - moment
+    - bar
+    - beam
+    - uniform rod
+  - id: rod-end-inertia
+    name: Rod about one end
+    latex: I = \tfrac{4}{3}ml^{2}
+    note: Rod of length $2l$, axis perpendicular to the rod.
+    provision:
+      sec: given
+    keywords:
+    - rod
+    - inertia
+    - end
+    - bar
+    - beam
+    - uniform rod
+    - swinging rod
+  - id: disc-diameter-inertia
+    name: Disc about a diameter
+    latex: I = \tfrac{1}{4}mr^{2}
+    note: The axis lies in the plane of the disc.
+    provision:
+      sec: given
+    keywords:
+    - disc
+    - inertia
+    - diameter
+    - flat disc
+  - id: hoop-diameter-inertia
+    name: Hoop about a diameter
+    latex: I = \tfrac{1}{2}mr^{2}
+    note: The axis lies in the plane of the hoop.
+    provision:
+      sec: given
+    keywords:
+    - hoop
+    - inertia
+    - diameter
+    - ring
+  - id: parallel-axis-theorem
+    name: Parallel axis theorem
+    latex: I_{b} = I_{c} + md^{2}
+    note: $I_c$ is about the axis through the centre of mass. $d$ is the distance to the parallel axis.
+    provision:
+      sec: given
+    keywords:
+    - parallel axis
+    - theorem
+    - inertia
+    - shift axis
+    - offset axis
+  - id: perpendicular-axis-theorem
+    name: Perpendicular axis theorem
+    latex: I_{z} = I_{x} + I_{y}
+    note: Only for flat (planar) objects. $x$ and $y$ lie in the plane and $z$ is perpendicular to it.
+    provision:
+      sec: given
+    keywords:
+    - perpendicular axis
+    - theorem
+    - inertia
+    - lamina
+    - flat object
+- id: centres-of-gravity
+  title: Centres of gravity
+  strand: rotation-oscillation
+  items:
+  - id: triangular-lamina-cog
+    name: Triangular lamina
+    latex: \bar{x} = \frac{1}{3}\ (\text{from the base along the median})
+    symbolic: false
+    why: 'A value with a note in words beside it: the note places the centre for the reader, it is not
+      a side.'
+    note: A third of the way along each median from the base.
+    provision:
+      sec: given
+    keywords:
+    - triangle
+    - lamina
+    - centre of gravity
+    - centroid
+    - median
+  - id: cog-coordinate-form
+    name: Triangle from its vertex coordinates
+    latex: \bar{x} = \frac{x_{1}+x_{2}+x_{3}}{3}
+    note: Average the vertex coordinates. The $y$-coordinate works the same way.
+    provision:
+      sec: given
+    keywords:
+    - centre of gravity
+    - coordinates
+    - centroid
+    - triangle
+  - id: hemisphere-solid-cog
+    name: Solid hemisphere
+    latex: \bar{x} = \frac{3r}{8}
+    note: Distance from the flat face, along the axis of symmetry.
+    provision:
+      sec: given
+    keywords:
+    - hemisphere
+    - centre of gravity
+    - solid
+    - centre of mass
+    - half sphere
+    - dome
+  - id: hemisphere-shell-cog
+    name: Hemispherical shell
+    latex: \bar{x} = \frac{r}{2}
+    note: Distance from the flat face, along the axis of symmetry.
+    provision:
+      sec: given
+    keywords:
+    - hemisphere
+    - shell
+    - centre of gravity
+    - centre of mass
+    - bowl
+    - hollow hemisphere
+  - id: cone-cog
+    name: Solid cone
+    latex: \bar{x} = \frac{h}{4}
+    note: Distance from the base, along the axis of symmetry.
+    provision:
+      sec: given
+    keywords:
+    - cone
+    - centre of gravity
+    - solid
+    - centre of mass
+    - right circular cone
+  - id: arc-cog
+    name: Circular arc
+    latex: \bar{x} = \frac{r\sin\theta}{\theta}
+    note: Half-angle $\theta$ in radians. Measured from the centre of the circle along the axis of symmetry.
+    provision:
+      sec: given
+    keywords:
+    - arc
+    - centre of gravity
+    - sector
+    - centre of mass
+    - wire arc
+    - curve
+  - id: sector-cog
+    name: Sector of a disc
+    latex: \bar{x} = \frac{2r\sin\theta}{3\theta}
+    note: Half-angle $\theta$ in radians. Measured from the centre of the circle along the axis of symmetry.
+    provision:
+      sec: given
+    keywords:
+    - sector
+    - disc
+    - centre of gravity
+    - centre of mass
+    - pie slice
+    - wedge
+- id: simple-harmonic-motion
+  title: Simple harmonic motion
+  strand: rotation-oscillation
+  items:
+  - id: shm-period
+    name: Period and frequency
+    latex: T = \frac{1}{f} = \frac{2\pi}{\omega}
+    note: Period is the time for one oscillation. Frequency is its reciprocal.
+    provision:
+      sec: given
+    keywords:
+    - shm
+    - period
+    - frequency
+    - oscillation
+    - angular frequency
+    - cycle
+  - id: shm-acceleration
+    name: Defining condition for SHM
+    latex: a = -\omega^{2}s
+    note: Acceleration is proportional to displacement and directed towards the equilibrium position.
+    provision:
+      sec: given
+    keywords:
+    - shm
+    - acceleration
+    - omega
+    - definition
+    - restoring
+    - oscillation
+    - equilibrium
+  - id: shm-displacement
+    name: Displacement against time
+    latex: s = A\sin(\omega t + \alpha)
+    note: $A$ is the amplitude and $\alpha$ the phase at $t = 0$. Use radians on the calculator.
+    provision:
+      sec: given
+    keywords:
+    - shm
+    - displacement
+    - amplitude
+    - sine
+    - phase
+    - oscillation
+  - id: shm-velocity
+    name: Velocity at a given displacement
+    latex: v = \omega\sqrt{A^{2} - s^{2}}
+    note: Greatest at the centre ($s = 0$), zero at the ends.
+    provision:
+      sec: given
+    keywords:
+    - shm
+    - velocity
+    - amplitude
+    - maximum speed
+    - oscillation
+  - id: simple-pendulum-period
+    name: Simple pendulum period
+    latex: T = 2\pi\sqrt{\frac{l}{g}}
+    note: Small swings only. Independent of mass and amplitude.
+    provision:
+      sec: given
+    keywords:
+    - pendulum
+    - period
+    - simple
+    - oscillation
+    - shm
+    - string length
+    - timing swings
+    - measure g
+  - id: compound-pendulum-period
+    name: Compound pendulum period
+    latex: T = 2\pi\sqrt{\frac{I}{mgh}}
+    note: $I$ is about the pivot and $h$ is the distance from the pivot to the centre of gravity.
+    provision:
+      sec: given
+    keywords:
+    - pendulum
+    - compound
+    - period
+    - physical pendulum
+    - swinging body
+    - rigid body
+- id: temperature-heat
+  title: Temperature and heat
+  strand: heat-matter
+  items:
+  - id: celsius-temperature
+    name: Celsius from kelvin
+    latex: \theta/^{\circ}\text{C} = T/\text{K} - 273.15
+    note: Subtract 273.15 from the kelvin value. A change of 1 K equals a change of 1 °C.
+    provision:
+      sec: given
+    keywords:
+    - celsius
+    - kelvin
+    - temperature
+    - absolute temperature
+    - convert
+  - id: heat-capacity
+    name: Heat to change temperature
+    latex: \Delta E = mc\Delta\theta = C\Delta\theta
+    note: $c$ is specific heat capacity. $C$ is the heat capacity of the whole object.
+    provision:
+      sec: given
+    keywords:
+    - specific heat
+    - capacity
+    - temperature
+    - specific heat capacity
+    - calorimetry
+    - heating water
+    - joule
+  - id: latent-heat
+    name: Heat to change state
+    latex: \Delta E = ml = L
+    note: No temperature change while melting or boiling. $l$ is specific latent heat and $L$ the total
+      for the sample.
+    provision:
+      sec: given
+    keywords:
+    - latent heat
+    - state
+    - melting
+    - boiling
+    - specific latent heat
+    - fusion
+    - vaporisation
+- id: heat-transfer
+  title: Heat flow through materials
+  strand: heat-matter
+  items:
+  - id: thermal-conductivity
+    name: Rate of conduction
+    latex: \frac{\Delta E}{\Delta t} = kA\frac{\Delta\theta}{\Delta l}
+    note: Energy per second through a layer of area $A$ and thickness $\Delta l$.
+    provision:
+      sec: given
+    keywords:
+    - conductivity
+    - thermal
+    - heat flow
+    - conduction
+    - heat loss
+    - insulation
+    - wall
+  - id: thermal-resistivity
+    name: Thermal resistivity
+    latex: r = \frac{1}{k}
+    note: The reciprocal of conductivity. Larger means a better insulator.
+    provision:
+      sec: given
+    keywords:
+    - resistivity
+    - thermal
+    - insulation
+    - conductivity
+  - id: r-value
+    name: R-value of a layer
+    latex: R = \frac{l}{k} = lr
+    note: Thickness times resistivity. Higher means better insulation.
+    provision:
+      sec: given
+    keywords:
+    - r-value
+    - resistance
+    - thermal
+    - insulation
+    - thermal resistance
+  - id: u-value
+    name: U-value and heat loss rate
+    latex: \frac{\Delta E}{\Delta t} = AU\Delta\theta
+    note: Lower $U$ means less heat lost for the same temperature difference.
+    provision:
+      sec: given
+    keywords:
+    - u-value
+    - transmittance
+    - insulation
+    - thermal transmittance
+    - heat loss
+  - id: u-value-composite
+    name: U-value of layers in series
+    latex: U = \frac{1}{\Sigma R} = \frac{1}{\frac{1}{U_{1}} + \frac{1}{U_{2}} + \dots}
+    note: Add the R-values of the layers, then take the reciprocal.
+    provision:
+      sec: given
+    keywords:
+    - u-value
+    - composite
+    - barrier
+    - composite wall
+    - multiple layers
+    - insulation
+- id: matter-pressure-gases
+  title: Density, pressure and gases
+  strand: heat-matter
+  items:
   - id: density
     name: Density
     latex: \rho = \frac{m}{V}
@@ -777,45 +1149,50 @@ sections:
     - density
     - mass
     - volume
-  - id: coefficient-of-friction
-    name: Coefficient of friction
-    latex: \mu = \frac{F}{R}
-    provision:
-      sec: given
-    keywords:
-    - friction
-    - coefficient
-    - normal
+    - mass per volume
+    - kg per cubic metre
   - id: pressure
     name: Pressure
     latex: p = \frac{F}{A}
+    note: 'Force per unit area at right angles to a surface. Unit: pascal (Pa).'
     provision:
       sec: given
     keywords:
     - pressure
     - force
     - area
+    - pascal
+    - force per area
   - id: pressure-in-a-fluid
-    name: Pressure in a fluid
+    name: Pressure at depth in a fluid
     latex: p = \rho g h
+    note: Gauge pressure from the fluid alone. Add atmospheric pressure for the total.
     provision:
       sec: given
     keywords:
     - pressure
     - fluid
     - depth
+    - hydrostatic
+    - water pressure
   - id: thrust-on-immersed-surface
-    name: Thrust on an immersed plane surface
+    name: Force on a submerged flat surface
     latex: T = A\,p_{C}
+    note: $p_C$ is the pressure at the centre of the surface.
     provision:
       sec: given
     keywords:
     - thrust
     - immersed
     - pressure
+    - dam
+    - hydrostatic thrust
+    - water force
+    - centroid
   - id: boyles-law
     name: Boyle's law
     latex: p \propto \frac{1}{V}
+    note: 'At constant temperature, for a fixed mass of gas: $pV$ is constant.'
     provision:
       sec: given
     keywords:
@@ -823,89 +1200,17 @@ sections:
     - gas
     - pressure
     - volume
-- id: heat-and-temperature
-  title: Heat and temperature
-  items:
-  - id: celsius-temperature
-    name: Celsius temperature
-    latex: \theta/^{\circ}\text{C} = T/\text{K} - 273.15
-    provision:
-      sec: given
-    keywords:
-    - celsius
-    - kelvin
-    - temperature
-  - id: heat-capacity
-    name: Energy needed to change temperature
-    latex: \Delta E = mc\Delta\theta = C\Delta\theta
-    provision:
-      sec: given
-    keywords:
-    - specific heat
-    - capacity
-    - temperature
-  - id: latent-heat
-    name: Energy needed to change state
-    latex: \Delta E = ml = L
-    provision:
-      sec: given
-    keywords:
-    - latent heat
-    - state
-    - melting
-    - boiling
-  - id: thermal-conductivity
-    name: Thermal conductivity
-    latex: \frac{\Delta E}{\Delta t} = kA\frac{\Delta\theta}{\Delta l}
-    provision:
-      sec: given
-    keywords:
-    - conductivity
-    - thermal
-    - heat flow
-  - id: thermal-resistivity
-    name: Thermal resistivity
-    latex: r = \frac{1}{k}
-    provision:
-      sec: given
-    keywords:
-    - resistivity
-    - thermal
-    - insulation
-  - id: r-value
-    name: R-value, thermal resistance
-    latex: R = \frac{l}{k} = lr
-    provision:
-      sec: given
-    keywords:
-    - r-value
-    - resistance
-    - thermal
-    - insulation
-  - id: u-value
-    name: U-value, thermal transmittance
-    latex: \frac{\Delta E}{\Delta t} = AU\Delta\theta
-    provision:
-      sec: given
-    keywords:
-    - u-value
-    - transmittance
-    - insulation
-  - id: u-value-composite
-    name: U-value of a composite barrier
-    latex: U = \frac{1}{\Sigma R} = \frac{1}{\frac{1}{U_{1}} + \frac{1}{U_{2}} + \dots}
-    provision:
-      sec: given
-    keywords:
-    - u-value
-    - composite
-    - barrier
-- id: light-and-sound
-  title: Light and sound
+    - pressure and volume
+    - isothermal
+    - pV constant
+- id: wave-speed-sound
+  title: Waves and sound
+  strand: waves-light
   items:
   - id: wave-velocity
-    name: Velocity of a wave
+    name: Wave speed
     latex: c = f\lambda
+    note: 'Applies to every wave: sound, water and light. $f$ is frequency and $\lambda$ wavelength.'
     provision:
       sec: given
     keywords:
@@ -913,18 +1218,11 @@ sections:
     - velocity
     - frequency
     - wavelength
-  - id: doppler-effect
-    name: Doppler effect
-    latex: f' = \frac{fc}{c \pm u}
-    provision:
-      sec: given
-    keywords:
-    - doppler
-    - frequency
-    - moving source
+    - v = f lambda
   - id: stretched-string-frequency
-    name: Fundamental frequency of a stretched string
+    name: Stretched string frequency
     latex: f = \frac{1}{2l}\sqrt{\frac{T}{\mu}}
+    note: $l$ is the string length, $T$ the tension and $\mu$ the mass per unit length.
     provision:
       sec: given
     keywords:
@@ -932,48 +1230,78 @@ sections:
     - frequency
     - tension
     - fundamental
+    - guitar
+    - standing wave
+    - monochord
+    - vibrating string
+  - id: doppler-effect
+    name: Doppler shift for a moving source
+    latex: f' = \frac{fc}{c \pm u}
+    note: Use the minus sign when the source moves towards you, plus when it moves away. $c$ is the speed
+      of sound.
+    provision:
+      sec: given
+    keywords:
+    - doppler
+    - frequency
+    - moving source
+    - siren
+    - ambulance
+    - pitch change
+    - frequency shift
+- id: refraction-diffraction
+  title: Refraction and diffraction
+  strand: waves-light
+  items:
   - id: refractive-index
-    name: Refractive index
+    name: Refractive index as speed ratio
     latex: n = \frac{c_{1}}{c_{2}}
+    note: Speed in the first medium divided by speed in the second. Greater than 1 when entering a denser
+      medium.
     provision:
       sec: given
     keywords:
     - refractive index
     - light
     - speed
+    - optical density
+    - speed of light in glass
+  - id: snells-law
+    name: Snell's law and critical angle
+    latex: n = \frac{\sin i}{\sin r} = \frac{1}{\sin C}
+    note: $i$ and $r$ are measured from the normal. The critical angle $C$ applies when light meets a
+      less dense medium.
+    provision:
+      sec: given
+    keywords:
+    - snell
+    - refraction
+    - critical angle
+    - total internal reflection
+    - angle of incidence
+    - optical fibre
   - id: diffraction-grating
     name: Diffraction grating
     latex: n\lambda = d\sin\theta
+    note: $d$ is the slit spacing, $n$ the order and $\theta$ the angle from the straight-through direction.
     provision:
       sec: given
     keywords:
     - diffraction
     - grating
     - order
-  - id: photon-energy
-    name: Energy of a photon
-    latex: E = hf
-    provision:
-      sec: given
-    keywords:
-    - photon
-    - energy
-    - planck
-  - id: photoelectric-law
-    name: Einstein's photoelectric law
-    latex: hf = \Phi + \tfrac{1}{2}mv_{\max}^{2},\quad \Phi = hf_{0}
-    provision:
-      sec: given
-    keywords:
-    - photoelectric
-    - work function
-    - threshold
-- id: geometric-optics
-  title: Geometric optics
+    - interference
+    - spectrum
+    - slit spacing
+    - lines per millimetre
+- id: lenses-mirrors
+  title: Lenses and mirrors
+  strand: waves-light
   items:
   - id: mirror-lens-formula
     name: Mirror and lens formula
     latex: \frac{1}{f} = \frac{1}{u} + \frac{1}{v}
+    note: Use the real-is-positive sign convention. A negative $v$ means a virtual image.
     provision:
       sec: given
     keywords:
@@ -981,48 +1309,54 @@ sections:
     - mirror
     - focal length
     - image
+    - image distance
+    - object distance
+    - real is positive
   - id: magnification
-    name: Magnification
+    name: Linear magnification
     latex: m = \frac{v}{u}
+    note: Greater than 1 means an enlarged image. A negative value means the image is inverted.
     provision:
       sec: given
     keywords:
     - magnification
     - image
     - object
+    - image size
+    - enlarged
+    - ratio of distances
   - id: power-of-a-lens
     name: Power of a lens
     latex: P = \frac{1}{f}
+    note: Use $f$ in metres to get dioptres.
     provision:
       sec: given
     keywords:
     - power
     - lens
     - dioptre
+    - focal length
+    - spectacles
   - id: thin-lenses-in-contact
-    name: Two thin lenses in contact
+    name: Combining two thin lenses
     latex: P = P_{1} + P_{2}
+    note: Powers add when the lenses touch.
     provision:
       sec: given
     keywords:
     - lenses
     - contact
     - power
-  - id: snells-law
-    name: Refractive index from Snell's law and the critical angle
-    latex: n = \frac{\sin i}{\sin r} = \frac{1}{\sin C}
-    provision:
-      sec: given
-    keywords:
-    - snell
-    - refraction
-    - critical angle
-- id: electricity
-  title: Electricity
+    - lens combination
+    - dioptre
+- id: charge-fields
+  title: Charge and electric fields
+  strand: electricity-magnetism
   items:
   - id: coulombs-law
     name: Coulomb's law
     latex: F = \frac{1}{4\pi\varepsilon}\frac{q_{1}q_{2}}{d^{2}}
+    note: Force between two point charges, $d$ apart. Like charges repel and unlike attract.
     provision:
       sec: given
     keywords:
@@ -1030,27 +1364,42 @@ sections:
     - charge
     - force
     - inverse square
+    - electrostatic force
+    - point charges
   - id: electric-field-strength
     name: Electric field strength
     latex: E = \frac{F}{q}
+    note: 'Force on each coulomb of positive test charge. Unit: N C$^{-1}$ or V m$^{-1}$.'
     provision:
       sec: given
     keywords:
     - electric field
     - strength
     - charge
+    - field
+    - test charge
+    - newton per coulomb
   - id: potential-difference
     name: Potential difference
     latex: V = \frac{W}{q}
+    note: Energy transferred per coulomb. One volt is one joule per coulomb.
     provision:
       sec: given
     keywords:
     - potential difference
     - voltage
     - work
+    - volt
+    - energy per charge
+    - emf
+- id: circuits
+  title: Circuits, resistance and power
+  strand: electricity-magnetism
+  items:
   - id: resistance
     name: Resistance
     latex: R = \frac{V}{I}
+    note: Ohm's law only if $R$ stays constant as $V$ changes.
     provision:
       sec: given
     keywords:
@@ -1058,9 +1407,36 @@ sections:
     - ohm
     - voltage
     - current
+    - ohm's law
+    - voltage current
+  - id: resistors-in-series
+    name: Resistors in series
+    latex: R = R_{1} + R_{2}
+    note: Same current through each. The resistances add.
+    provision:
+      sec: given
+    keywords:
+    - resistors
+    - series
+    - total resistance
+    - series circuit
+  - id: resistors-in-parallel
+    name: Resistors in parallel
+    latex: \frac{1}{R} = \frac{1}{R_{1}} + \frac{1}{R_{2}}
+    note: Same potential difference across each. The total is smaller than the smallest branch.
+    provision:
+      sec: given
+    keywords:
+    - resistors
+    - parallel
+    - total resistance
+    - parallel circuit
+    - branches
   - id: resistivity
-    name: Resistivity
+    name: Resistivity of a wire
     latex: \rho = \frac{RA}{l}
+    note: 'Material property: it depends on the material, not on the wire''s size. $l$ is length and $A$
+      cross-section.'
     provision:
       sec: given
     keywords:
@@ -1068,34 +1444,41 @@ sections:
     - resistance
     - length
     - area
-  - id: resistors-in-series
-    name: Resistors in series
-    latex: R = R_{1} + R_{2}
-    provision:
-      sec: given
-    keywords:
-    - resistors
-    - series
-  - id: resistors-in-parallel
-    name: Resistors in parallel
-    latex: \frac{1}{R} = \frac{1}{R_{1}} + \frac{1}{R_{2}}
-    provision:
-      sec: given
-    keywords:
-    - resistors
-    - parallel
+    - wire
+    - conductor
+    - length and area
+    - ohm metre
   - id: wheatstone-bridge
-    name: Wheatstone bridge
+    name: Wheatstone bridge balance
     latex: \frac{R_{1}}{R_{2}} = \frac{R_{3}}{R_{4}}
+    note: Balanced when the galvanometer reads zero.
     provision:
       sec: given
     keywords:
     - wheatstone
     - bridge
     - balance
+    - galvanometer
+    - unknown resistance
+    - 'null'
+  - id: power-instantaneous
+    name: Electrical power
+    latex: P = VI
+    note: Combine with $V = IR$ to get $I^2R$ or $V^2/R$.
+    provision:
+      sec: given
+    keywords:
+    - power
+    - voltage
+    - current
+    - watt
+    - power in circuit
+    - VI
+    - I squared R
   - id: joules-law
-    name: Joule's law
+    name: Joule's law of heating
     latex: P \propto I^{2}
+    note: At constant resistance, heating power rises with the square of the current.
     provision:
       sec: given
     keywords:
@@ -1103,57 +1486,17 @@ sections:
     - power
     - current
     - heating
-  - id: power-instantaneous
-    name: Instantaneous power
-    latex: P = VI
-    provision:
-      sec: given
-    keywords:
-    - power
-    - voltage
-    - current
-  - id: force-on-conductor
-    name: Force on a current-carrying conductor
-    latex: F = IlB,\quad l \perp B
-    provision:
-      sec: given
-    keywords:
-    - force
-    - conductor
-    - magnetic field
-    - current
-  - id: force-on-charged-particle
-    name: Force on a charged particle
-    latex: F = qvB,\quad v \perp B
-    provision:
-      sec: given
-    keywords:
-    - force
-    - charge
-    - magnetic field
-    - velocity
-  - id: induced-emf
-    name: Induced emf
-    latex: E = -\frac{d\Phi}{dt}
-    provision:
-      sec: given
-    keywords:
-    - induced emf
-    - faraday
-    - flux
-  - id: rms-voltage
-    name: Root mean square voltage and current
-    latex: V_{rms} = \frac{V_{0}}{\sqrt{2}},\quad I_{rms} = \frac{I_{0}}{\sqrt{2}}
-    provision:
-      sec: given
-    keywords:
-    - rms
-    - alternating
-    - voltage
-    - current
+    - heating effect
+    - I squared R
+    - resistive heating
+- id: capacitors
+  title: Capacitors
+  strand: electricity-magnetism
+  items:
   - id: capacitance
     name: Capacitance
     latex: C = \frac{q}{V}
+    note: 'Charge stored per volt. Unit: farad (F).'
     provision:
       sec: given
     keywords:
@@ -1161,26 +1504,41 @@ sections:
     - charge
     - voltage
     - farad
+    - charge storage
+    - Q = CV
   - id: parallel-plate-capacitor
     name: Parallel-plate capacitor
     latex: C = \frac{\varepsilon_{0}A}{d}
+    note: $A$ is the overlap area of the plates and $d$ their separation. Vacuum or air between them.
     provision:
       sec: given
     keywords:
     - capacitor
     - parallel plate
     - permittivity
+    - plate area
+    - plate separation
+    - dielectric
   - id: energy-stored-in-capacitor
     name: Energy stored in a capacitor
     latex: W = \tfrac{1}{2}CV^{2}
+    note: Also written $\tfrac{1}{2}qV$ or $q^2/2C$.
     provision:
       sec: given
     keywords:
     - capacitor
     - energy stored
+    - charged capacitor
+    - stored energy
+    - joule
+- id: magnetic-force-flux
+  title: Magnetic force and flux
+  strand: electricity-magnetism
+  items:
   - id: magnetic-flux
     name: Magnetic flux
     latex: \Phi = BA
+    note: 'For field $B$ at right angles to an area $A$. Unit: weber (Wb).'
     provision:
       sec: given
     keywords:
@@ -1188,9 +1546,77 @@ sections:
     - magnetic
     - area
     - weber
+    - flux density
+    - tesla
+  - id: force-on-conductor
+    name: Force on a current-carrying wire
+    latex: F = IlB,\quad l \perp B
+    note: Valid when the wire is at right angles to the field. Direction from the left-hand rule.
+    provision:
+      sec: given
+    keywords:
+    - force
+    - conductor
+    - magnetic field
+    - current
+    - motor effect
+    - left-hand rule
+    - wire in field
+    - tesla
+  - id: force-on-charged-particle
+    name: Force on a moving charge
+    latex: F = qvB,\quad v \perp B
+    note: Valid when the velocity is at right angles to the field. The force bends the path into a circle.
+    provision:
+      sec: given
+    keywords:
+    - force
+    - charge
+    - magnetic field
+    - velocity
+    - magnetic force
+    - circular path
+    - cyclotron
+    - mass spectrometer
+    - tesla
+- id: induction
+  title: Induction, a.c. and transformers
+  strand: electricity-magnetism
+  items:
+  - id: induced-emf
+    name: Induced emf (Faraday's law)
+    latex: E = -\frac{d\Phi}{dt}
+    note: 'Size of the emf is the rate of change of flux. The minus sign is Lenz''s law: the effect opposes
+      the change.'
+    provision:
+      sec: given
+    keywords:
+    - induced emf
+    - faraday
+    - flux
+    - lenz
+    - generator
+    - electromagnetic induction
+    - rate of change of flux
+  - id: rms-voltage
+    name: Root mean square values
+    latex: V_{rms} = \frac{V_{0}}{\sqrt{2}},\quad I_{rms} = \frac{I_{0}}{\sqrt{2}}
+    note: The steady d.c. value that gives the same heating. $V_0$ and $I_0$ are the peak values.
+    provision:
+      sec: given
+    keywords:
+    - rms
+    - alternating
+    - voltage
+    - current
+    - alternating current
+    - a.c.
+    - peak value
+    - mains
   - id: transformer
-    name: Transformer
+    name: Transformer turns ratio
     latex: \frac{V_{i}}{V_{o}} = \frac{N_{p}}{N_{s}}
+    note: For an ideal transformer. $N_p$ and $N_s$ are the turns on the primary and the secondary.
     provision:
       sec: given
     keywords:
@@ -1198,40 +1624,101 @@ sections:
     - turns
     - voltage
     - primary
-- id: radioactivity
-  title: Radioactivity
+    - step up
+    - step down
+    - secondary
+- id: photons-quantum
+  title: Photons and the photoelectric effect
+  strand: modern-physics
+  items:
+  - id: photon-energy
+    name: Energy of a photon
+    latex: E = hf
+    note: Higher frequency means more energy per photon.
+    provision:
+      sec: given
+    keywords:
+    - photon
+    - energy
+    - planck
+    - quantum
+    - electromagnetic
+    - wavelength
+    - light energy
+  - id: photoelectric-law
+    name: Photoelectric equation
+    latex: hf = \Phi + \tfrac{1}{2}mv_{\max}^{2},\quad \Phi = hf_{0}
+    note: Photon energy equals the work function plus the maximum kinetic energy of the emitted electron.
+      $f_0$ is the threshold frequency.
+    provision:
+      sec: given
+    keywords:
+    - photoelectric
+    - work function
+    - threshold
+    - threshold frequency
+    - stopping potential
+    - einstein
+- id: radioactivity-mass-energy
+  title: Radioactivity and mass-energy
+  strand: modern-physics
   items:
   - id: activity
-    name: Activity
+    name: Activity of a source
     latex: A = -\frac{dN}{dt}
+    note: Decays per second, in becquerel (Bq).
     provision:
       sec: given
     keywords:
     - activity
     - decay
     - becquerel
+    - decays per second
+    - count rate
   - id: radioactive-decay-law
-    name: Law of radioactive decay
+    name: Activity and number of nuclei
     latex: A = \lambda N
+    note: Proportional to the number of undecayed nuclei, with decay constant $\lambda$.
     provision:
       sec: given
     keywords:
     - decay
     - constant
     - activity
+    - decay constant
+    - radioactive decay
+    - exponential decay
   - id: half-life
-    name: Half-life
+    name: Half-life from decay constant
     latex: T_{1/2} = \frac{\ln 2}{\lambda}
+    note: Time for half the nuclei to decay. It does not depend on how many you start with.
     provision:
       sec: given
     keywords:
     - half life
     - decay constant
+    - ln 2
+    - radioactive decay
+  - id: mass-energy-equivalence
+    name: Mass-energy equivalence
+    latex: E = mc^{2}
+    note: Use the mass in kilograms and $c$ in m s$^{-1}$ to get joules. Applies to mass defect and binding
+      energy.
+    provision:
+      sec: given
+    keywords:
+    - mass energy
+    - einstein
+    - c squared
+    - mass defect
+    - binding energy
+    - fission
+    - fusion
+    - nuclear energy
 tables:
 - id: particle-physics
   title: Particle physics
-  note: Masses are relative to the mass of the electron. The booklet prints this as a table, so it is
-    a table here.
+  note: Masses are relative to the mass of the electron. Particle classes suit a table, so it is one here.
   columns:
   - Class
   - Name
