@@ -86,8 +86,8 @@ of the chapter.
   amplitude
 - **12.6 The sine and cosine rules** — triangles with no right angle
 - **12.7 Area of a triangle** — from two sides and the angle between them
-- **12.8 Trigonometric identities** — the identities the booklet gives you, and where
-  they come from
+- **12.8 Trigonometric identities** — the main identities, and where they
+  come from
 - **12.9 Solving trigonometric equations** — every solution in a range, not only the
   one on the calculator
 - **12.10 Bearings and three-dimensional problems** — direction on the map, and height

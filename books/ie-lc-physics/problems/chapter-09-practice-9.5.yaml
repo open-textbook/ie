@@ -3,7 +3,7 @@
 # The string records use `dimensions` and `sigfigs` together: the first proves the
 # magnitude and the unit, and the second proves the rounding to the figures the
 # data support. The fundamental-frequency record uses the relationship
-# f = (1/2l)sqrt(T/mu) from the formulae and tables booklet, so the reader is not
+# f = (1/2l)sqrt(T/mu) from the book's formula list, so the reader is not
 # asked to recall it. The `structured` records prove only that a model answer
 # contains the declared steps in order and covers the declared concepts.
 chapter: 9

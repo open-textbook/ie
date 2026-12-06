@@ -1,7 +1,7 @@
 # Practice set for 12.4 (strand 2, outcome 2.3). Every answer is an exact surd or
 # fraction, so `evaluate` proves it symbolically. The exact values of 30, 45 and 60
 # degrees are the ones the syllabus asks a candidate to work with in surd form; the
-# Formulae and Tables booklet carries the identities that follow from them, but not the
+# book's formula list holds the identities that follow from them, but not the
 # values themselves, so no record declares a `plays`.
 chapter: 12
 problems:

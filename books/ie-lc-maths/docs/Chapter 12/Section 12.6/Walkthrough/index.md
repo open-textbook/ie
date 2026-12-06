@@ -36,9 +36,6 @@ right is most of the work.
 >
 >
 > $$\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}$$
->
->
-> The Formulae and Tables booklet gives this formula.
 
 **Why it is true.** Drop a perpendicular from $C$ to the side $AB$, and call its length
 $h$. In the right triangle on the $A$ side, $\sin A = \dfrac{h}{b}$, so $h = b\sin A$. In
@@ -74,9 +71,6 @@ the third angle stays positive.
 >
 >
 > $$a^2 = b^2 + c^2 - 2bc\cos A$$
->
->
-> The Formulae and Tables booklet gives this formula.
 
 **Why it is true.** Drop the perpendicular from $C$ to $AB$ again, and let the foot be
 $D$. Let $AD = x$. In the right triangle $ACD$, $x = b\cos A$ and $CD^2 = b^2 - x^2$. The

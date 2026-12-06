@@ -41,8 +41,7 @@ To stop them cancelling, we square each one. The mean of the squared deviations 
 > $$\sigma = \sqrt{\frac{\sum (x - \mu)^2}{n}}$$
 >
 >
-> where $n$ is how many values there are. This is the formula in the formulae and tables
-> booklet. The Greek letter $\sigma$ is read "sigma".
+> where $n$ is how many values there are. The Greek letter $\sigma$ is read "sigma".
 
 The **variance** is $\sigma^2$. The standard deviation is in the same units as the data,
 which is why it is usually reported instead of the variance.
@@ -99,8 +98,8 @@ $$\sigma = \sqrt{\frac{24}{18}} = \sqrt{\frac{4}{3}} = \frac{2\sqrt{3}}{3} \appr
 
 The formula above divides by $n$, which describes a data set that is the whole
 population. When the data are a sample used to estimate the spread of a larger
-population, dividing by $n - 1$ gives a better estimate. The booklet prints this estimate
-as $s = \sqrt{\dfrac{\sum (x - \bar{x})^2}{n - 1}}$.
+population, dividing by $n - 1$ gives a better estimate. The estimate is
+$s = \sqrt{\dfrac{\sum (x - \bar{x})^2}{n - 1}}$.
 
 **Example 3.** Find the sample standard deviation of $2$, $4$, $6$, $8$ and $10$.
 
@@ -113,7 +112,7 @@ dividing by the smaller number $4$ makes the result larger.
 
 > **Watch out.** State which convention you are using. A standard deviation found by
 > dividing by $n$ and one found by dividing by $n - 1$ are different numbers for the same
-> data. The formula in the booklet for a list divides by $n$; the estimate from a sample
+> data. The formula for a list divides by $n$; the estimate from a sample
 > divides by $n - 1$. A calculator has a setting for each, and the wrong setting gives a
 > slightly wrong answer.
 

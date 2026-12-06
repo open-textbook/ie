@@ -61,7 +61,6 @@ called the **standard error**:
 >
 > where $\sigma_{\hat{p}}$ is the standard error of the sample proportion and $n$ is the
 > sample size.
-> This is the formula in the formulae and tables booklet.
 
 The standard error measures how much $\hat{p}$ varies from sample to sample. It gets
 smaller as $n$ grows, because dividing by a larger $n$ makes the fraction smaller. To

@@ -1,5 +1,5 @@
-# Practice set for 12.7 (strand 2, outcome 2.3). Every area formula used here is printed
-# in the Formulae and Tables booklet, so each record declares the item it plays. The
+# Practice set for 12.7 (strand 2, outcome 2.3). Every area formula used here is in
+# the book's formula list, so each record declares the item it plays. The
 # equilateral answer is an exact surd and uses `evaluate`; the rest are irrational and use
 # `approx`. The chapter problem's search area is one of the records.
 chapter: 12

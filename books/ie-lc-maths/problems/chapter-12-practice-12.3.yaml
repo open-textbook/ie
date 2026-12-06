@@ -1,7 +1,7 @@
 # Practice set for 12.3 (strand 2, outcome 2.3). Every answer here is an exact multiple
 # of pi, so `evaluate` proves it symbolically and no tolerance is needed. The arc and
-# sector records declare the booklet items they play, because both formulas are printed
-# in the Formulae and Tables booklet.
+# sector records declare the formula items they play, because both formulas are in
+# the book's formula list.
 chapter: 12
 problems:
   - id: lc12-3-90

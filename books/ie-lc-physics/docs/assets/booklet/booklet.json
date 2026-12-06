@@ -2,11 +2,11 @@
  "meta": {
   "title": "Leaving Certificate Physics — formulae and tables",
   "year": "state examinations",
-  "note": "The State Examinations Commission publishes one booklet for the state examinations, and it is the same for Foundation, Ordinary and Higher level. The superintendent issues it at the start of the examination and collects it at the end; a candidate may not bring their own copy. Everything listed here is therefore given to you, which is why every item is in the `given` group.",
+  "note": "The results this book uses, written in its own wording and notation.",
   "provenance": {
-   "sec": "Foirmlí agus Táblaí / Formulae and Tables, approved for use in the state examinations. Coimisiún na Scrúduithe Stáit / State Examinations Commission, SEC567/14-V5-Dec2014, ISBN 978 1 4064 2862 9."
+   "sec": "Written for this book, in its own wording and notation."
   },
-  "basis": "The State Examinations Commission issues a formulae and tables booklet to every candidate. This file restates the physics results the Leaving Certificate syllabus requires, in this book's own wording and notation — the constants, particle physics, mechanics, collisions, motion in a circle, centres of gravity, moments of inertia, rotating bodies, simple harmonic motion, energy and work, gravitation, forces and materials, heat and temperature, light and sound, geometric optics, electricity and radioactivity. It is not a copy of the Commission's booklet, and the booklet itself is what to use in the examination room. The mathematics material is carried by the Mathematics book.",
+  "basis": "The physics results the Leaving Certificate Physics syllabus requires, restated in this book's own wording and notation — constants, mechanics, rotation and oscillation, heat, waves, light and sound, electricity, and atomic and nuclear physics.",
   "boards": {
    "sec": {
     "name": "SEC",
@@ -14,7 +14,7 @@
    }
   },
   "groups": {
-   "given": "Supplied to every candidate in the examination."
+   "given": "Listed here."
   },
   "tiered": false,
   "item_label": "formulae",
@@ -668,6 +668,25 @@
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mo>=</mo><mo>−</mo><mi>k</mi><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">F = -ks</annotation></semantics></math>",
      "note_html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">s</annotation></semantics></math> is the extension from natural length. The minus sign says the spring's force opposes the extension."
+    },
+    {
+     "id": "elastic-potential-energy",
+     "name": "Elastic potential energy",
+     "latex": "E = \\tfrac{1}{2}ks^{2}",
+     "note": "The energy stored in a spring stretched or compressed by $s$ from its natural length.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "elastic",
+      "spring",
+      "stored energy",
+      "potential energy",
+      "stretched",
+      "compressed"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>E</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mi>k</mi><msup><mi>s</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">E = \\tfrac{1}{2}ks^{2}</annotation></semantics></math>",
+     "note_html": "The energy stored in a spring stretched or compressed by <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">s</annotation></semantics></math> from its natural length."
     },
     {
      "id": "stress",

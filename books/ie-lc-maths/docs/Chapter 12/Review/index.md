@@ -28,7 +28,7 @@ lighthouse is
 $$\angle CLY = 330^\circ - 270^\circ = 60^\circ$$
 
 The third angle is $180^\circ - 42^\circ - 60^\circ = 78^\circ$, at the yacht. Now use
-the sine rule, which the booklet gives:
+the sine rule:
 
 $$\frac{CY}{\sin 60^\circ} = \frac{8}{\sin 78^\circ}$$
 

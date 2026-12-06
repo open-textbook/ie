@@ -51,7 +51,6 @@ mean:
 >
 > where $\bar{x}$ is the sample mean, $\mu$ the claimed mean, $\sigma$ the population
 > standard deviation and $n$ the sample size.
-> This is the formula in the formulae and tables booklet.
 
 **Example 2.** A sample of $80$ new phones has mean charging time $45.4$ minutes. The
 population standard deviation is $3.1$ minutes. Test the claim that the mean is $44$
