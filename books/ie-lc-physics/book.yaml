@@ -1,0 +1,60 @@
+# Identity and build metadata for this book.
+#
+# Leaving Certificate Physics, following the specification introduced for fifth year
+# students in September 2025. That specification replaces the syllabus whose last
+# examination was June 2026, so the superseded document is not what this book
+# teaches.
+#
+# 40% of the assessment is a Physics In Practice Investigation on a common SEC brief;
+# 60% is a written examination at Higher or Ordinary level. The weighting is the
+# reason this book carries a strand on investigation in its own right rather than
+# leaving experiments to the end of each chapter.
+
+id: ie-lc-physics
+title: Leaving Certificate Physics
+qualification: Leaving Certificate
+subject: Physics
+order: 3
+description: >-
+  A complete, interactive Leaving Certificate Physics book for Ireland, covering
+  Ordinary and Higher level, including the Physics In Practice Investigation.
+
+# The SEC Formulae and Tables booklet. Physics and Mathematics share one national
+# document, so this book carries its own copy of the physics sections rather than
+# reaching into the Mathematics book's file: a book is self-contained, and `scaffold`
+# copies per book.
+booklet: booklet/ie-lc-physics.yaml
+
+boards: [SEC]
+
+profiles:
+  - id: higher
+    name: Higher
+    tier_filter: H
+    default: true
+  - id: ordinary
+    name: Ordinary
+    tier_filter: O
+
+tier_axis:
+  O: Higher and Ordinary
+  H: Higher only
+
+# The units oracle owns `dimensions`, `convert`, `sigfigs`, `uncertainty`,
+# `resolve`, `gradient`, `intercept`, `area` and `structured` — every check kind a
+# physics answer needs. Declared here rather than done by a special case.
+oracles: [sympy, units]
+
+theme:
+  light:
+    accent: "#0b6e8f"
+    accent_light: "#1a8bab"
+    accent_dark: "#08576f"
+  dark:
+    accent: "#67d4f0"
+    accent_light: "#8ee3f7"
+    accent_dark: "#1a8bab"
+
+curriculum: curriculum.yaml
+banks: problems
+sources: sources.yaml

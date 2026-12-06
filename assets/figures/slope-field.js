@@ -1,0 +1,196 @@
+/**
+ * @typedef {object} Equation
+ * @property {string} label  the equation, as the page writes it
+ * @property {(x: number, y: number) => number} slope  dy/dx at a point
+ * @property {(x0: number, y0: number) => string} particular  the solution through a point
+ * @property {string} note  one sentence of prose about the family
+ */
+
+import { SIZE, axes, dots, fmt, label, line, panel, react, signed, slider } from "./kit.js";
+
+/** @type {Record<string, Equation>} */
+const EQUATIONS = {
+  xy: {
+    label: "dy/dx = xy",
+    slope: (x, y) => x * y,
+    particular: (x0, y0) => `ln|y| = x squared over 2 ${signed(Math.log(Math.abs(y0)) - (x0 * x0) / 2)}`,
+    note: "Every solution is a bell-shaped curve, and the starting height picks which one.",
+  },
+  x: {
+    label: "dy/dx = x",
+    slope: (x) => x,
+    particular: (x0, y0) => `y = x squared over 2 ${signed(y0 - (x0 * x0) / 2)}`,
+    note: "The slope depends only on x, so every solution is the same curve moved up or down.",
+  },
+  y: {
+    label: "dy/dx = y",
+    slope: (x, y) => y,
+    particular: (x0, y0) => `y = ${fmt(y0 * Math.exp(-x0))} e to the x`,
+    note: "The slope is the height, so the curve grows faster the higher it is.",
+  },
+  decay: {
+    label: "dy/dx = -y",
+    slope: (x, y) => -y,
+    particular: (x0, y0) => `y = ${fmt(y0 * Math.exp(x0))} e to the minus x`,
+    note: "The slope is the height downwards, so the curve falls towards zero.",
+  },
+  ratio: {
+    label: "dy/dx = x/y",
+    slope: (x, y) => (y === 0 ? 0 : x / y),
+    particular: (x0, y0) => `y squared = x squared ${signed(y0 * y0 - x0 * x0)}`,
+    note: "The slope has y underneath, so the curve is steep where y is small.",
+  },
+};
+
+const LIMIT = 3;
+
+/** @param {HTMLElement} el  what the figure is mounted into */
+export function mount(el) {
+  const { svg, readout } = panel(el, {
+    label: "A slope field, with short segments showing the gradient at each point",
+    description:
+      "Short line segments spread over the plane, each showing the gradient a solution would have " +
+      "at that point. A curve is drawn through one chosen point and follows the segments. The " +
+      "starting point is set with the controls below, and the curve changes as it moves.",
+    prompt: "Move the starting point. Does the shape of the curve change, or does it move?",
+    width: 560,
+    height: 360,
+  });
+  // fire, and if it ever does, the figure is broken in a way `svg.innerHTML` would only
+  if (!svg) throw new Error("slope-field: the panel has no drawing surface");
+  const surface = svg;
+
+  const atX = slider(el, {
+    id: "x0",
+    label: "Starting x =",
+    min: -2.5,
+    max: 2.5,
+    step: 0.1,
+    value: 0,
+    show: true,
+    name: "The x-coordinate of the starting point, minus 2.5 to 2.5",
+  });
+
+  const atY = slider(el, {
+    id: "y0",
+    label: "Starting y =",
+    min: -2.5,
+    max: 2.5,
+    step: 0.1,
+    value: 1,
+    show: true,
+    name: "The y-coordinate of the starting point, minus 2.5 to 2.5",
+  });
+
+  const which = slider(el, {
+    id: "equation",
+    label: "Equation",
+    min: 0,
+    max: Object.keys(EQUATIONS).length - 1,
+    step: 1,
+    value: 0,
+    show: false,
+    name: "Which equation, chosen from the list",
+  });
+
+  const names = Object.keys(EQUATIONS);
+
+  const { draw, x, y, box } = axes({
+    width: 560,
+    height: 360,
+    pad: { left: 52, right: 26, top: 26, bottom: 46 },
+    x: { domain: [-3, 3], ticks: 6, label: "x" },
+    y: { domain: [-3, 3], ticks: 6, label: "y" },
+    origin: true,
+  });
+
+  /**
+   * @param {(x: number, y: number) => number} slope
+   * @param {number} x0  the starting x
+   * @param {number} y0  the starting y
+   * @param {number} direction  `1` forwards, `-1` backwards
+   * @returns {Array<[number, number]>} the points, in the order they were stepped
+   */
+  function trace(slope, x0, y0, direction) {
+    /** @type {Array<[number, number]>} */
+    const points = [];
+    const step = 0.02 * direction;
+    let px = x0;
+    let py = y0;
+    for (let i = 0; i < 400; i += 1) {
+      points.push([px, py]);
+      const k1 = slope(px, py);
+      const k2 = slope(px + step / 2, py + (step * k1) / 2);
+      const k3 = slope(px + step / 2, py + (step * k2) / 2);
+      const k4 = slope(px + step, py + step * k3);
+      px += step;
+      py += (step / 6) * (k1 + 2 * k2 + 2 * k3 + k4);
+      if (!Number.isFinite(py) || Math.abs(py) > LIMIT + 1 || Math.abs(px) > LIMIT + 1) break;
+    }
+    return points;
+  }
+
+  function update() {
+    const equation = EQUATIONS[names[Number(which.value)]] || EQUATIONS.xy;
+    const x0 = Number(atX.value);
+    const y0 = Number(atY.value);
+
+    let drawing = draw;
+
+    const step = 34;
+    for (let px = box.x0; px <= box.x1; px += step) {
+      for (let py = box.y1; py <= box.y0; py += step) {
+        const gx = x.invert(px);
+        const gy = y.invert(py);
+        const m = equation.slope(gx, gy);
+        if (!Number.isFinite(m)) continue;
+        // The direction in SVG units, through the mappers, so a y-axis that counts
+        const dx = 1;
+        const dy = m;
+        const size = Math.hypot(dx, dy);
+        const reach = 13;
+        const ux = (dx / size) * reach;
+        const uy = (dy / size) * reach;
+        drawing += line({
+          x1: px - ux,
+          y1: py + uy,
+          x2: px + ux,
+          y2: py - uy,
+          class: "fig-grid",
+          width: 1.4,
+        });
+      }
+    }
+
+    const forward = trace(equation.slope, x0, y0, 1);
+    const backward = trace(equation.slope, x0, y0, -1).reverse();
+    const curvePoints = [...backward, ...forward].filter(
+      ([cx, cy]) => cx >= -LIMIT && cx <= LIMIT && cy >= -LIMIT && cy <= LIMIT,
+    );
+    if (curvePoints.length > 1) {
+      let d = "";
+      curvePoints.forEach(([cx, cy], i) => {
+        d += `${i === 0 ? "M" : "L"}${x(cx).toFixed(1)} ${y(cy).toFixed(1)} `;
+      });
+      drawing += `<path d="${d}" class="fig-accent" style="fill:none" stroke-width="2.8"></path>`;
+    }
+
+    drawing += dots([[x0, y0]], { x, y, r: 6, class: "fig-good" });
+    drawing += label({
+      x: box.x1 - 8,
+      y: box.y1 + 14,
+      text: equation.label,
+      size: SIZE.value,
+      class: "text-ink",
+      anchor: "end",
+    });
+
+    surface.innerHTML = drawing;
+
+    readout.textContent =
+      `Through (${fmt(x0, 1)}, ${fmt(y0, 1)}) the solution is ${equation.particular(x0, y0)}. ` +
+      equation.note;
+  }
+
+  react([atX, atY, which], update);
+}
