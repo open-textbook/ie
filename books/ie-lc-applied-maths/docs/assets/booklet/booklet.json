@@ -1,6 +1,6 @@
 {
  "meta": {
-  "title": "Leaving Certificate Physics — formulae and tables",
+  "title": "Leaving Certificate Applied Mathematics — formulae and constants",
   "year": "state examinations",
   "note": "The State Examinations Commission publishes one booklet for the state examinations, and it is the same for Foundation, Ordinary and Higher level. The superintendent issues it at the start of the examination and collects it at the end; a candidate may not bring their own copy. Everything printed here is therefore given to you, which is why every item is in the `given` group.",
   "provenance": {
@@ -15,222 +15,49 @@
   },
   "groups": {
    "given": "Printed in the booklet issued to every candidate."
-  }
+  },
+  "tiered": false,
+  "item_label": "formulae",
+  "strands": [
+   {
+    "id": "motion",
+    "title": "Describing motion"
+   },
+   {
+    "id": "forces-energy",
+    "title": "Forces and energy"
+   },
+   {
+    "id": "momentum-collisions",
+    "title": "Momentum and collisions"
+   },
+   {
+    "id": "circular-oscillation",
+    "title": "Circular motion, oscillation and gravitation"
+   },
+   {
+    "id": "other",
+    "title": "Materials, fluids and constants"
+   }
+  ]
  },
  "sections": [
   {
-   "id": "constants",
-   "title": "Physical constants",
+   "id": "constant-acceleration",
+   "title": "Constant acceleration",
+   "strand": "motion",
    "items": [
-    {
-     "id": "speed-of-light",
-     "name": "Speed of light in a vacuum",
-     "latex": "c = 3.0 \\times 10^{8}\\ \\text{m s}^{-1}",
-     "symbolic": false,
-     "why": "A constant printed with its unit: a value to look up, not a relation between symbols.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "light",
-      "speed",
-      "c",
-      "vacuum"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo>=</mo><mn>3.0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mtext> </mtext><msup><mtext>m s</mtext><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">c = 3.0 \\times 10^{8}\\ \\text{m s}^{-1}</annotation></semantics></math>"
-    },
-    {
-     "id": "acceleration-due-to-gravity",
-     "name": "Acceleration due to gravity",
-     "latex": "g = 9.8\\ \\text{m s}^{-2}",
-     "symbolic": false,
-     "why": "A constant printed with its unit: a value to look up, not a relation between symbols.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "gravity",
-      "g",
-      "acceleration"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>g</mi><mo>=</mo><mn>9.8</mn><mtext> </mtext><msup><mtext>m s</mtext><mrow><mo>−</mo><mn>2</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">g = 9.8\\ \\text{m s}^{-2}</annotation></semantics></math>"
-    },
-    {
-     "id": "universal-gravitational-constant",
-     "name": "Universal gravitational constant",
-     "latex": "G = 6.7 \\times 10^{-11}\\ \\text{N m}^{2}\\ \\text{kg}^{-2}",
-     "symbolic": false,
-     "why": "A constant printed with its unit: a value to look up, not a relation between symbols.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "gravitation",
-      "G",
-      "constant"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>G</mi><mo>=</mo><mn>6.7</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>11</mn></mrow></msup><mtext> </mtext><msup><mtext>N m</mtext><mn>2</mn></msup><mtext> </mtext><msup><mtext>kg</mtext><mrow><mo>−</mo><mn>2</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">G = 6.7 \\times 10^{-11}\\ \\text{N m}^{2}\\ \\text{kg}^{-2}</annotation></semantics></math>"
-    },
-    {
-     "id": "elementary-charge",
-     "name": "Elementary charge",
-     "latex": "e = 1.6 \\times 10^{-19}\\ \\text{C}",
-     "symbolic": false,
-     "why": "A constant printed with its unit: a value to look up, not a relation between symbols.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "charge",
-      "electron",
-      "elementary"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>e</mi><mo>=</mo><mn>1.6</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>19</mn></mrow></msup><mtext> C</mtext></mrow><annotation encoding=\"application/x-tex\">e = 1.6 \\times 10^{-19}\\ \\text{C}</annotation></semantics></math>"
-    },
-    {
-     "id": "electron-mass",
-     "name": "Mass of the electron",
-     "latex": "m_{e} = 9.1 \\times 10^{-31}\\ \\text{kg}",
-     "symbolic": false,
-     "why": "A constant printed with its unit: a value to look up, not a relation between symbols.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "electron",
-      "mass"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>m</mi><mi>e</mi></msub><mo>=</mo><mn>9.1</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>31</mn></mrow></msup><mtext> kg</mtext></mrow><annotation encoding=\"application/x-tex\">m_{e} = 9.1 \\times 10^{-31}\\ \\text{kg}</annotation></semantics></math>"
-    },
-    {
-     "id": "avogadro-constant",
-     "name": "Avogadro constant",
-     "latex": "N_{A} = 6.0 \\times 10^{23}\\ \\text{mol}^{-1}",
-     "symbolic": false,
-     "why": "A constant printed with its unit: a value to look up, not a relation between symbols.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "avogadro",
-      "mole",
-      "constant"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>N</mi><mi>A</mi></msub><mo>=</mo><mn>6.0</mn><mo>×</mo><msup><mn>10</mn><mn>23</mn></msup><mtext> </mtext><msup><mtext>mol</mtext><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">N_{A} = 6.0 \\times 10^{23}\\ \\text{mol}^{-1}</annotation></semantics></math>"
-    },
-    {
-     "id": "planck-constant",
-     "name": "Planck constant",
-     "latex": "h = 6.6 \\times 10^{-34}\\ \\text{J s}",
-     "symbolic": false,
-     "why": "A constant printed with its unit: a value to look up, not a relation between symbols.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "planck",
-      "quantum",
-      "h"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>h</mi><mo>=</mo><mn>6.6</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>34</mn></mrow></msup><mtext> J s</mtext></mrow><annotation encoding=\"application/x-tex\">h = 6.6 \\times 10^{-34}\\ \\text{J s}</annotation></semantics></math>"
-    },
-    {
-     "id": "permittivity",
-     "name": "Permittivity of free space",
-     "latex": "\\varepsilon_{0} = 8.9 \\times 10^{-12}\\ \\text{F m}^{-1}",
-     "symbolic": false,
-     "why": "A constant printed with its unit: a value to look up, not a relation between symbols.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "permittivity",
-      "epsilon",
-      "coulomb"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>ε</mi><mn>0</mn></msub><mo>=</mo><mn>8.9</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>12</mn></mrow></msup><mtext> </mtext><msup><mtext>F m</mtext><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">\\varepsilon_{0} = 8.9 \\times 10^{-12}\\ \\text{F m}^{-1}</annotation></semantics></math>"
-    },
-    {
-     "id": "permeability",
-     "name": "Permeability of free space",
-     "latex": "\\mu_{0} = 4\\pi \\times 10^{-7}\\ \\text{H m}^{-1}",
-     "symbolic": false,
-     "why": "A constant printed with its unit: a value to look up, not a relation between symbols.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "permeability",
-      "mu",
-      "magnetic"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>μ</mi><mn>0</mn></msub><mo>=</mo><mn>4</mn><mi>π</mi><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>7</mn></mrow></msup><mtext> </mtext><msup><mtext>H m</mtext><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">\\mu_{0} = 4\\pi \\times 10^{-7}\\ \\text{H m}^{-1}</annotation></semantics></math>"
-    },
-    {
-     "id": "gas-constant",
-     "name": "Universal gas constant",
-     "latex": "R = 8.3\\ \\text{J K}^{-1}\\ \\text{mol}^{-1}",
-     "symbolic": false,
-     "why": "A constant printed with its unit: a value to look up, not a relation between symbols.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "gas",
-      "constant",
-      "R"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>R</mi><mo>=</mo><mn>8.3</mn><mtext> </mtext><msup><mtext>J K</mtext><mrow><mo>−</mo><mn>1</mn></mrow></msup><mtext> </mtext><msup><mtext>mol</mtext><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">R = 8.3\\ \\text{J K}^{-1}\\ \\text{mol}^{-1}</annotation></semantics></math>"
-    },
-    {
-     "id": "atomic-mass-unit",
-     "name": "Unified atomic mass unit",
-     "latex": "u = 1.66 \\times 10^{-27}\\ \\text{kg}",
-     "symbolic": false,
-     "why": "A constant printed with its unit: a value to look up, not a relation between symbols.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "atomic",
-      "mass",
-      "unit"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>u</mi><mo>=</mo><mn>1.66</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>27</mn></mrow></msup><mtext> kg</mtext></mrow><annotation encoding=\"application/x-tex\">u = 1.66 \\times 10^{-27}\\ \\text{kg}</annotation></semantics></math>"
-    }
-   ]
-  },
-  {
-   "id": "mechanics",
-   "title": "Mechanics",
-   "items": [
-    {
-     "id": "force-acceleration",
-     "name": "Force and acceleration",
-     "latex": "F = ma",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "newton",
-      "force",
-      "mass",
-      "acceleration",
-      "pulley",
-      "newton's second law",
-      "lift",
-      "weight"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mo>=</mo><mi>m</mi><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">F = ma</annotation></semantics></math>"
-    },
     {
      "id": "linear-motion-velocity",
-     "name": "Linear motion with constant acceleration — velocity",
+     "name": "Final velocity",
+     "note": "Constant acceleration $a$ for time $t$, starting at speed $u$. Displacement does not appear.",
      "latex": "v = u + at",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "final velocity",
+      "v equals u plus at",
       "suvat",
       "velocity",
       "acceleration",
@@ -243,12 +70,16 @@
     },
     {
      "id": "linear-motion-displacement",
-     "name": "Linear motion with constant acceleration — displacement",
+     "name": "Displacement in time t",
+     "note": "Use it when the final velocity is unknown or not needed.",
      "latex": "s = ut + \\tfrac{1}{2}at^{2}",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "distance",
+      "position",
+      "s equals ut",
       "suvat",
       "displacement",
       "acceleration",
@@ -262,12 +93,16 @@
     },
     {
      "id": "linear-motion-velocity-squared",
-     "name": "Linear motion with constant acceleration — velocity and displacement",
+     "name": "Velocity without time",
+     "note": "Use it when the time is neither given nor asked for.",
      "latex": "v^{2} = u^{2} + 2as",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "no time",
+      "final speed",
+      "stopping distance",
       "suvat",
       "velocity",
       "displacement",
@@ -279,12 +114,14 @@
     },
     {
      "id": "linear-motion-average-velocity",
-     "name": "Linear motion with constant acceleration — average velocity",
+     "name": "Displacement from average velocity",
+     "note": "Valid only when the acceleration is constant, so that the average velocity is $\\tfrac{1}{2}(u+v)$.",
      "latex": "s = \\frac{u + v}{2}\\,t",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "mean velocity",
       "suvat",
       "average velocity",
       "displacement",
@@ -294,13 +131,45 @@
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>s</mi><mo>=</mo><mfrac><mrow><mi>u</mi><mo>+</mo><mi>v</mi></mrow><mn>2</mn></mfrac><mtext> </mtext><mi>t</mi></mrow><annotation encoding=\"application/x-tex\">s = \\frac{u + v}{2}\\,t</annotation></semantics></math>"
     },
     {
+     "id": "acceleration-due-to-gravity",
+     "name": "Free-fall acceleration g",
+     "note": "For vertical motion use $a=-g$ with upwards positive, or $a=g$ with downwards positive. Do not mix the two.",
+     "latex": "g = 9.8\\ \\text{m s}^{-2}",
+     "symbolic": false,
+     "why": "A constant stated with its unit: a value to look up, not a relation between symbols.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "free fall",
+      "falling",
+      "9.8",
+      "projectile",
+      "vertical",
+      "gravity",
+      "g",
+      "acceleration"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>g</mi><mo>=</mo><mn>9.8</mn><mtext> </mtext><msup><mtext>m s</mtext><mrow><mo>−</mo><mn>2</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">g = 9.8\\ \\text{m s}^{-2}</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "relative-motion",
+   "title": "Relative motion",
+   "strand": "motion",
+   "items": [
+    {
      "id": "relative-displacement",
      "name": "Relative displacement",
+     "note": "The position of B as seen from C: subtract C's position vector from B's.",
      "latex": "\\vec{s}_{BC} = \\vec{s}_{B} - \\vec{s}_{C}",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "position",
+      "vector",
       "relative",
       "displacement"
      ],
@@ -309,11 +178,16 @@
     {
      "id": "relative-velocity",
      "name": "Relative velocity",
+     "note": "Subtract the velocity vectors, not the speeds. Subscript order matters: $\\vec{v}_{BC}$ is B as seen from C.",
      "latex": "\\vec{v}_{BC} = \\vec{v}_{B} - \\vec{v}_{C}",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "river",
+      "boat",
+      "closing speed",
+      "vector",
       "relative",
       "velocity"
      ],
@@ -327,6 +201,7 @@
       "sec": "given"
      },
      "keywords": [
+      "vector",
       "relative",
       "acceleration"
      ],
@@ -335,17 +210,209 @@
    ]
   },
   {
-   "id": "collisions",
-   "title": "Collisions and momentum",
+   "id": "force-weight-friction",
+   "title": "Force, weight and friction",
+   "strand": "forces-energy",
+   "items": [
+    {
+     "id": "force-acceleration",
+     "name": "Newton's second law",
+     "note": "$F$ is the resultant force in newtons, $m$ the mass in kg. Add all the forces as vectors first.",
+     "latex": "F = ma",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "resultant",
+      "n2l",
+      "inclined plane",
+      "connected particles",
+      "newton",
+      "force",
+      "mass",
+      "acceleration",
+      "pulley",
+      "newton's second law",
+      "lift",
+      "weight"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mo>=</mo><mi>m</mi><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">F = ma</annotation></semantics></math>"
+    },
+    {
+     "id": "weight",
+     "name": "Weight",
+     "note": "Weight is a force, in newtons, not a mass. The second form uses volume $V$ and density $\\rho$.",
+     "latex": "W = mg = V\\rho g",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "gravity force",
+      "mg",
+      "weight",
+      "mass",
+      "density"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>W</mi><mo>=</mo><mi>m</mi><mi>g</mi><mo>=</mo><mi>V</mi><mi>ρ</mi><mi>g</mi></mrow><annotation encoding=\"application/x-tex\">W = mg = V\\rho g</annotation></semantics></math>"
+    },
+    {
+     "id": "coefficient-of-friction",
+     "name": "Coefficient of friction",
+     "note": "$F$ is the friction force and $R$ the normal reaction. Friction can be at most $\\mu R$, and equals it only when slipping starts or continues.",
+     "latex": "\\mu = \\frac{F}{R}",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "rough",
+      "limiting friction",
+      "mu",
+      "slipping",
+      "inclined plane",
+      "friction",
+      "coefficient",
+      "normal"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>μ</mi><mo>=</mo><mfrac><mi>F</mi><mi>R</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\mu = \\frac{F}{R}</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "work-power",
+   "title": "Work and power",
+   "strand": "forces-energy",
+   "items": [
+    {
+     "id": "work",
+     "name": "Work done by a force",
+     "note": "For a constant force along the line of motion, $W=Fs$. For a varying force, integrate over the displacement.",
+     "latex": "W = Fs = \\int F\\,ds",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "joule",
+      "energy transferred",
+      "work",
+      "force",
+      "distance"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>W</mi><mo>=</mo><mi>F</mi><mi>s</mi><mo>=</mo><mo>∫</mo><mi>F</mi><mtext> </mtext><mi>d</mi><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">W = Fs = \\int F\\,ds</annotation></semantics></math>"
+    },
+    {
+     "id": "power",
+     "name": "Power",
+     "note": "The rate of doing work. The form $Fv$ uses the force along the direction of motion and the speed $v$.",
+     "latex": "P = \\frac{W}{t} = Fv",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "watt",
+      "rate of work",
+      "engine",
+      "pulling force",
+      "power",
+      "work",
+      "time"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>P</mi><mo>=</mo><mfrac><mi>W</mi><mi>t</mi></mfrac><mo>=</mo><mi>F</mi><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">P = \\frac{W}{t} = Fv</annotation></semantics></math>"
+    },
+    {
+     "id": "percentage-efficiency",
+     "name": "Percentage efficiency",
+     "note": "Output power over input power, as a percentage. Always less than 100% in practice.",
+     "latex": "\\frac{P_{o}}{P_{i}} \\times 100",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "output",
+      "input",
+      "useful power",
+      "efficiency",
+      "power",
+      "percentage"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><msub><mi>P</mi><mi>o</mi></msub><msub><mi>P</mi><mi>i</mi></msub></mfrac><mo>×</mo><mn>100</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{P_{o}}{P_{i}} \\times 100</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "mechanical-energy",
+   "title": "Mechanical energy",
+   "strand": "forces-energy",
+   "items": [
+    {
+     "id": "potential-energy",
+     "name": "Gravitational potential energy",
+     "note": "$h$ is the height above a chosen zero level.",
+     "latex": "E_{p} = mgh",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "pe",
+      "height",
+      "lifting",
+      "potential energy",
+      "gravitational"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>E</mi><mi>p</mi></msub><mo>=</mo><mi>m</mi><mi>g</mi><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">E_{p} = mgh</annotation></semantics></math>"
+    },
+    {
+     "id": "kinetic-energy",
+     "name": "Kinetic energy",
+     "latex": "E_{k} = \\tfrac{1}{2}mv^{2}",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "ke",
+      "speed",
+      "moving",
+      "kinetic energy",
+      "mass",
+      "velocity"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>E</mi><mi>k</mi></msub><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mi>m</mi><msup><mi>v</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">E_{k} = \\tfrac{1}{2}mv^{2}</annotation></semantics></math>"
+    },
+    {
+     "id": "conservation-of-energy",
+     "name": "Conservation of mechanical energy",
+     "note": "Holds only when no friction or drag removes energy. Otherwise use the work-energy balance.",
+     "latex": "\\Delta E_{p} + \\Delta E_{k} = 0",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "energy conservation",
+      "work energy",
+      "swing",
+      "slide",
+      "conservation",
+      "energy",
+      "mechanical"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">Δ</mi><msub><mi>E</mi><mi>p</mi></msub><mo>+</mo><mi mathvariant=\"normal\">Δ</mi><msub><mi>E</mi><mi>k</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\Delta E_{p} + \\Delta E_{k} = 0</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "momentum-impulse",
+   "title": "Momentum and impulse",
+   "strand": "momentum-collisions",
    "items": [
     {
      "id": "momentum",
-     "name": "Momentum of a particle",
+     "name": "Momentum",
+     "note": "A vector: it points the way the object moves, so signs matter.",
      "latex": "p = mv",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "p equals mv",
       "momentum",
       "mass",
       "velocity"
@@ -353,44 +420,19 @@
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>p</mi><mo>=</mo><mi>m</mi><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">p = mv</annotation></semantics></math>"
     },
     {
-     "id": "newton-experimental-law",
-     "name": "Newton's experimental law",
-     "latex": "v_{1} - v_{2} = -e\\,(u_{1} - u_{2})",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "restitution",
-      "collision",
-      "e",
-      "newton"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>−</mo><msub><mi>v</mi><mn>2</mn></msub><mo>=</mo><mo>−</mo><mi>e</mi><mtext> </mtext><mo stretchy=\"false\">(</mo><msub><mi>u</mi><mn>1</mn></msub><mo>−</mo><msub><mi>u</mi><mn>2</mn></msub><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">v_{1} - v_{2} = -e\\,(u_{1} - u_{2})</annotation></semantics></math>"
-    },
-    {
-     "id": "conservation-of-momentum",
-     "name": "Conservation of momentum",
-     "latex": "m_{1}u_{1} + m_{2}u_{2} = m_{1}v_{1} + m_{2}v_{2}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "momentum",
-      "conservation",
-      "collision",
-      "restitution",
-      "explosion"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>m</mi><mn>1</mn></msub><msub><mi>u</mi><mn>1</mn></msub><mo>+</mo><msub><mi>m</mi><mn>2</mn></msub><msub><mi>u</mi><mn>2</mn></msub><mo>=</mo><msub><mi>m</mi><mn>1</mn></msub><msub><mi>v</mi><mn>1</mn></msub><mo>+</mo><msub><mi>m</mi><mn>2</mn></msub><msub><mi>v</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">m_{1}u_{1} + m_{2}u_{2} = m_{1}v_{1} + m_{2}v_{2}</annotation></semantics></math>"
-    },
-    {
      "id": "impulse",
      "name": "Impulse",
+     "note": "Equals the change in momentum. For a constant force acting for time $t$ it is $Ft$.",
      "latex": "I = \\int F\\,dt = mv - mu",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "change in momentum",
+      "ft",
+      "impact",
+      "bat",
+      "ball",
       "impulse",
       "force",
       "momentum"
@@ -400,17 +442,71 @@
    ]
   },
   {
+   "id": "collisions",
+   "title": "Collisions",
+   "strand": "momentum-collisions",
+   "items": [
+    {
+     "id": "conservation-of-momentum",
+     "name": "Conservation of momentum",
+     "note": "Total momentum before equals total after, provided no external impulse acts. Fix a positive direction and keep the signs.",
+     "latex": "m_{1}u_{1} + m_{2}u_{2} = m_{1}v_{1} + m_{2}v_{2}",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "collide",
+      "recoil",
+      "coalesce",
+      "stick together",
+      "before and after",
+      "momentum",
+      "conservation",
+      "collision",
+      "restitution",
+      "explosion"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>m</mi><mn>1</mn></msub><msub><mi>u</mi><mn>1</mn></msub><mo>+</mo><msub><mi>m</mi><mn>2</mn></msub><msub><mi>u</mi><mn>2</mn></msub><mo>=</mo><msub><mi>m</mi><mn>1</mn></msub><msub><mi>v</mi><mn>1</mn></msub><mo>+</mo><msub><mi>m</mi><mn>2</mn></msub><msub><mi>v</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">m_{1}u_{1} + m_{2}u_{2} = m_{1}v_{1} + m_{2}v_{2}</annotation></semantics></math>"
+    },
+    {
+     "id": "newton-experimental-law",
+     "name": "Newton's experimental law",
+     "note": "Links the speeds of separation and approach through the coefficient of restitution $e$. Here $e=1$ is perfectly elastic, and $e=0$ means the bodies move together.",
+     "latex": "v_{1} - v_{2} = -e\\,(u_{1} - u_{2})",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "coefficient of restitution",
+      "separation",
+      "approach",
+      "elastic",
+      "rebound",
+      "restitution",
+      "collision",
+      "e",
+      "newton"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>−</mo><msub><mi>v</mi><mn>2</mn></msub><mo>=</mo><mo>−</mo><mi>e</mi><mtext> </mtext><mo stretchy=\"false\">(</mo><msub><mi>u</mi><mn>1</mn></msub><mo>−</mo><msub><mi>u</mi><mn>2</mn></msub><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">v_{1} - v_{2} = -e\\,(u_{1} - u_{2})</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
    "id": "circular-motion",
-   "title": "Motion in a circle",
+   "title": "Circular motion",
+   "strand": "circular-oscillation",
    "items": [
     {
      "id": "angle-in-radians",
      "name": "Angle in radians",
+     "note": "Arc length over radius. A full turn is $2\\pi$ radians.",
      "latex": "\\theta = \\frac{s}{r}",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "arc length",
+      "radian measure",
       "radian",
       "angle",
       "arc"
@@ -420,11 +516,14 @@
     {
      "id": "angular-velocity",
      "name": "Angular velocity",
+     "note": "Angle turned per second for steady rotation, in rad/s.",
      "latex": "\\omega = \\frac{\\theta}{t}",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "rpm",
+      "rotation rate",
       "angular velocity",
       "omega",
       "radians"
@@ -433,12 +532,15 @@
     },
     {
      "id": "linear-and-angular-velocity",
-     "name": "Linear and angular velocity",
+     "name": "Speed around a circle",
+     "note": "Links the speed along the circle to the angular velocity and the radius.",
      "latex": "v = r\\omega",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "tangential speed",
+      "v equals r omega",
       "linear",
       "angular",
       "velocity",
@@ -449,11 +551,14 @@
     {
      "id": "centripetal-acceleration",
      "name": "Centripetal acceleration",
+     "note": "Always directed towards the centre of the circle.",
      "latex": "a = r\\omega^{2} = \\frac{v^{2}}{r}",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "towards centre",
+      "radial",
       "centripetal",
       "acceleration",
       "circular"
@@ -463,11 +568,15 @@
     {
      "id": "centripetal-force",
      "name": "Centripetal force",
+     "note": "The resultant force towards the centre, supplied by tension, friction, gravity or a reaction. It is not an extra force to draw on the diagram.",
      "latex": "F = mr\\omega^{2} = \\frac{mv^{2}}{r}",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "banked",
+      "bend",
+      "string",
       "centripetal",
       "force",
       "circular",
@@ -480,243 +589,73 @@
    ]
   },
   {
-   "id": "simple-harmonic-motion",
-   "title": "Simple harmonic motion",
-   "items": [
-    {
-     "id": "shm-acceleration",
-     "name": "Acceleration in simple harmonic motion",
-     "latex": "a = -\\omega^{2}s",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "shm",
-      "acceleration",
-      "omega"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>=</mo><mo>−</mo><msup><mi>ω</mi><mn>2</mn></msup><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">a = -\\omega^{2}s</annotation></semantics></math>"
-    },
-    {
-     "id": "shm-period",
-     "name": "Period of simple harmonic motion",
-     "latex": "T = \\frac{1}{f} = \\frac{2\\pi}{\\omega}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "shm",
-      "period",
-      "frequency",
-      "oscillation",
-      "angular frequency"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>=</mo><mfrac><mn>1</mn><mi>f</mi></mfrac><mo>=</mo><mfrac><mrow><mn>2</mn><mi>π</mi></mrow><mi>ω</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">T = \\frac{1}{f} = \\frac{2\\pi}{\\omega}</annotation></semantics></math>"
-    },
-    {
-     "id": "shm-displacement",
-     "name": "Displacement in simple harmonic motion",
-     "latex": "s = A\\sin(\\omega t + \\alpha)",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "shm",
-      "displacement",
-      "amplitude"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>s</mi><mo>=</mo><mi>A</mi><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>ω</mi><mi>t</mi><mo>+</mo><mi>α</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">s = A\\sin(\\omega t + \\alpha)</annotation></semantics></math>"
-    },
-    {
-     "id": "shm-velocity",
-     "name": "Velocity in simple harmonic motion",
-     "latex": "v = \\omega\\sqrt{A^{2} - s^{2}}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "shm",
-      "velocity",
-      "amplitude"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi><mo>=</mo><mi>ω</mi><msqrt><mrow><msup><mi>A</mi><mn>2</mn></msup><mo>−</mo><msup><mi>s</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding=\"application/x-tex\">v = \\omega\\sqrt{A^{2} - s^{2}}</annotation></semantics></math>"
-    },
-    {
-     "id": "simple-pendulum-period",
-     "name": "Period of a simple pendulum",
-     "latex": "T = 2\\pi\\sqrt{\\frac{l}{g}}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "pendulum",
-      "period",
-      "simple",
-      "oscillation",
-      "shm"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>=</mo><mn>2</mn><mi>π</mi><msqrt><mfrac><mi>l</mi><mi>g</mi></mfrac></msqrt></mrow><annotation encoding=\"application/x-tex\">T = 2\\pi\\sqrt{\\frac{l}{g}}</annotation></semantics></math>"
-    },
-    {
-     "id": "compound-pendulum-period",
-     "name": "Period of a compound pendulum",
-     "latex": "T = 2\\pi\\sqrt{\\frac{I}{mgh}}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "pendulum",
-      "compound",
-      "period"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>=</mo><mn>2</mn><mi>π</mi><msqrt><mfrac><mi>I</mi><mrow><mi>m</mi><mi>g</mi><mi>h</mi></mrow></mfrac></msqrt></mrow><annotation encoding=\"application/x-tex\">T = 2\\pi\\sqrt{\\frac{I}{mgh}}</annotation></semantics></math>"
-    }
-   ]
-  },
-  {
-   "id": "energy-and-work",
-   "title": "Energy and work",
-   "items": [
-    {
-     "id": "work",
-     "name": "Work",
-     "latex": "W = Fs = \\int F\\,ds",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "work",
-      "force",
-      "distance"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>W</mi><mo>=</mo><mi>F</mi><mi>s</mi><mo>=</mo><mo>∫</mo><mi>F</mi><mtext> </mtext><mi>d</mi><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">W = Fs = \\int F\\,ds</annotation></semantics></math>"
-    },
-    {
-     "id": "power",
-     "name": "Power",
-     "latex": "P = \\frac{W}{t} = Fv",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "power",
-      "work",
-      "time"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>P</mi><mo>=</mo><mfrac><mi>W</mi><mi>t</mi></mfrac><mo>=</mo><mi>F</mi><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">P = \\frac{W}{t} = Fv</annotation></semantics></math>"
-    },
-    {
-     "id": "percentage-efficiency",
-     "name": "Percentage efficiency",
-     "latex": "\\frac{P_{o}}{P_{i}} \\times 100",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "efficiency",
-      "power",
-      "percentage"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><msub><mi>P</mi><mi>o</mi></msub><msub><mi>P</mi><mi>i</mi></msub></mfrac><mo>×</mo><mn>100</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{P_{o}}{P_{i}} \\times 100</annotation></semantics></math>"
-    },
-    {
-     "id": "potential-energy",
-     "name": "Gravitational potential energy",
-     "latex": "E_{p} = mgh",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "potential energy",
-      "gravitational",
-      "height"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>E</mi><mi>p</mi></msub><mo>=</mo><mi>m</mi><mi>g</mi><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">E_{p} = mgh</annotation></semantics></math>"
-    },
-    {
-     "id": "kinetic-energy",
-     "name": "Kinetic energy",
-     "latex": "E_{k} = \\tfrac{1}{2}mv^{2}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "kinetic energy",
-      "mass",
-      "velocity"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>E</mi><mi>k</mi></msub><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mi>m</mi><msup><mi>v</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">E_{k} = \\tfrac{1}{2}mv^{2}</annotation></semantics></math>"
-    },
-    {
-     "id": "conservation-of-energy",
-     "name": "Principle of conservation of energy",
-     "latex": "\\Delta E_{p} + \\Delta E_{k} = 0",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "conservation",
-      "energy",
-      "mechanical"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">Δ</mi><msub><mi>E</mi><mi>p</mi></msub><mo>+</mo><mi mathvariant=\"normal\">Δ</mi><msub><mi>E</mi><mi>k</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\Delta E_{p} + \\Delta E_{k} = 0</annotation></semantics></math>"
-    },
-    {
-     "id": "mass-energy-equivalence",
-     "name": "Mass-energy equivalence",
-     "latex": "E = mc^{2}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "mass energy",
-      "einstein",
-      "c squared"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>E</mi><mo>=</mo><mi>m</mi><msup><mi>c</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">E = mc^{2}</annotation></semantics></math>"
-    }
-   ]
-  },
-  {
    "id": "gravitation",
-   "title": "Gravitation",
+   "title": "Gravitation and orbits",
+   "strand": "circular-oscillation",
    "items": [
+    {
+     "id": "universal-gravitational-constant",
+     "name": "Gravitational constant G",
+     "latex": "G = 6.7 \\times 10^{-11}\\ \\text{N m}^{2}\\ \\text{kg}^{-2}",
+     "symbolic": false,
+     "why": "A constant stated with its unit: a value to look up, not a relation between symbols.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "newton constant",
+      "gravitation",
+      "G",
+      "constant"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>G</mi><mo>=</mo><mn>6.7</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>11</mn></mrow></msup><mtext> </mtext><msup><mtext>N m</mtext><mn>2</mn></msup><mtext> </mtext><msup><mtext>kg</mtext><mrow><mo>−</mo><mn>2</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">G = 6.7 \\times 10^{-11}\\ \\text{N m}^{2}\\ \\text{kg}^{-2}</annotation></semantics></math>"
+    },
     {
      "id": "newtons-law-of-gravitation",
-     "name": "Newton's law of gravitation",
+     "name": "Law of gravitation",
+     "note": "The attractive force between two masses whose centres are $d$ apart.",
      "latex": "F = \\frac{Gm_{1}m_{2}}{d^{2}}",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "inverse square",
+      "attraction",
+      "planet",
       "gravitation",
-      "newton",
-      "inverse square"
+      "newton"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><mi>G</mi><msub><mi>m</mi><mn>1</mn></msub><msub><mi>m</mi><mn>2</mn></msub></mrow><msup><mi>d</mi><mn>2</mn></msup></mfrac></mrow><annotation encoding=\"application/x-tex\">F = \\frac{Gm_{1}m_{2}}{d^{2}}</annotation></semantics></math>"
     },
     {
-     "id": "weight",
-     "name": "Weight",
-     "latex": "W = mg = V\\rho g",
+     "id": "gravitational-field-strength",
+     "name": "Gravitational field strength",
+     "note": "Force per unit mass, in N/kg. Numerically the same as the acceleration in m/s$^2$.",
+     "latex": "g = \\frac{F}{m}",
      "provision": {
       "sec": "given"
      },
      "keywords": [
-      "weight",
-      "mass",
-      "density"
+      "g field",
+      "force per kg",
+      "field strength",
+      "gravity"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>W</mi><mo>=</mo><mi>m</mi><mi>g</mi><mo>=</mo><mi>V</mi><mi>ρ</mi><mi>g</mi></mrow><annotation encoding=\"application/x-tex\">W = mg = V\\rho g</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>g</mi><mo>=</mo><mfrac><mi>F</mi><mi>m</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">g = \\frac{F}{m}</annotation></semantics></math>"
     },
     {
      "id": "acceleration-due-to-gravity-field",
-     "name": "Acceleration due to gravity",
+     "name": "Gravity above a planet",
+     "note": "$M$ is the mass of the planet and $d$ the distance from its centre, not from its surface.",
      "latex": "g = \\frac{GM}{d^{2}}",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "g at altitude",
+      "inverse square",
+      "moon",
+      "mars",
       "gravity",
       "field",
       "planet"
@@ -724,26 +663,18 @@
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>g</mi><mo>=</mo><mfrac><mrow><mi>G</mi><mi>M</mi></mrow><msup><mi>d</mi><mn>2</mn></msup></mfrac></mrow><annotation encoding=\"application/x-tex\">g = \\frac{GM}{d^{2}}</annotation></semantics></math>"
     },
     {
-     "id": "gravitational-field-strength",
-     "name": "Gravitational field strength",
-     "latex": "g = \\frac{F}{m}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "field strength",
-      "gravity"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>g</mi><mo>=</mo><mfrac><mi>F</mi><mi>m</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">g = \\frac{F}{m}</annotation></semantics></math>"
-    },
-    {
      "id": "satellite-period",
-     "name": "Period of a satellite",
+     "name": "Orbital period of a satellite",
+     "note": "For a circular orbit of radius $R$ about a body of mass $M$, measured from its centre.",
      "latex": "T^{2} = \\frac{4\\pi^{2}R^{3}}{GM}",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "kepler third law",
+      "geostationary",
+      "moon",
+      "year",
       "satellite",
       "period",
       "orbit",
@@ -754,35 +685,244 @@
    ]
   },
   {
-   "id": "forces-and-materials",
-   "title": "Forces and materials",
+   "id": "springs-shm",
+   "title": "Springs and simple harmonic motion",
+   "strand": "circular-oscillation",
    "items": [
     {
      "id": "hookes-law",
      "name": "Hooke's law",
+     "note": "The restoring force is proportional to the extension and opposes it. For an elastic string, $T=\\dfrac{\\lambda x}{L}$ with modulus $\\lambda=kL$.",
      "latex": "F = -ks",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "spring constant",
+      "stiffness",
+      "elastic string",
+      "modulus of elasticity",
+      "lambda",
+      "natural length",
+      "tension",
       "hooke",
       "spring",
       "extension",
       "elastic",
       "modulus",
-      "lambda",
       "string"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mo>=</mo><mo>−</mo><mi>k</mi><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">F = -ks</annotation></semantics></math>"
     },
     {
+     "id": "shm-acceleration",
+     "name": "SHM acceleration",
+     "note": "Proportional to the displacement from the centre and directed towards it. This is the test for simple harmonic motion.",
+     "latex": "a = -\\omega^{2}s",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "restoring",
+      "definition",
+      "centre of oscillation",
+      "shm",
+      "acceleration",
+      "omega"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>=</mo><mo>−</mo><msup><mi>ω</mi><mn>2</mn></msup><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">a = -\\omega^{2}s</annotation></semantics></math>"
+    },
+    {
+     "id": "shm-period",
+     "name": "Period and frequency",
+     "note": "$\\omega$ is the angular frequency in rad/s.",
+     "latex": "T = \\frac{1}{f} = \\frac{2\\pi}{\\omega}",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "time for one cycle",
+      "hertz",
+      "angular frequency",
+      "shm",
+      "period",
+      "frequency",
+      "oscillation"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>=</mo><mfrac><mn>1</mn><mi>f</mi></mfrac><mo>=</mo><mfrac><mrow><mn>2</mn><mi>π</mi></mrow><mi>ω</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">T = \\frac{1}{f} = \\frac{2\\pi}{\\omega}</annotation></semantics></math>"
+    },
+    {
+     "id": "shm-displacement",
+     "name": "SHM displacement",
+     "note": "$A$ is the amplitude and $\\alpha$ is the phase at $t=0$.",
+     "latex": "s = A\\sin(\\omega t + \\alpha)",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "sine",
+      "position",
+      "phase",
+      "shm",
+      "displacement",
+      "amplitude"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>s</mi><mo>=</mo><mi>A</mi><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>ω</mi><mi>t</mi><mo>+</mo><mi>α</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">s = A\\sin(\\omega t + \\alpha)</annotation></semantics></math>"
+    },
+    {
+     "id": "shm-velocity",
+     "name": "SHM speed at a displacement",
+     "note": "Greatest at the centre, where it equals $\\omega A$, and zero at the ends of the motion.",
+     "latex": "v = \\omega\\sqrt{A^{2} - s^{2}}",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "maximum speed",
+      "amplitude",
+      "speed at s",
+      "shm",
+      "velocity"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi><mo>=</mo><mi>ω</mi><msqrt><mrow><msup><mi>A</mi><mn>2</mn></msup><mo>−</mo><msup><mi>s</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding=\"application/x-tex\">v = \\omega\\sqrt{A^{2} - s^{2}}</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "pendulums",
+   "title": "Pendulums",
+   "strand": "circular-oscillation",
+   "items": [
+    {
+     "id": "simple-pendulum-period",
+     "name": "Simple pendulum period",
+     "note": "For small swings only. $l$ is the length from the pivot to the bob.",
+     "latex": "T = 2\\pi\\sqrt{\\frac{l}{g}}",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "swing",
+      "string",
+      "bob",
+      "small angle",
+      "pendulum",
+      "period",
+      "simple",
+      "oscillation",
+      "shm"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>=</mo><mn>2</mn><mi>π</mi><msqrt><mfrac><mi>l</mi><mi>g</mi></mfrac></msqrt></mrow><annotation encoding=\"application/x-tex\">T = 2\\pi\\sqrt{\\frac{l}{g}}</annotation></semantics></math>"
+    },
+    {
+     "id": "compound-pendulum-period",
+     "name": "Compound pendulum period",
+     "note": "$I$ is the moment of inertia about the pivot and $h$ the distance from the pivot to the centre of mass.",
+     "latex": "T = 2\\pi\\sqrt{\\frac{I}{mgh}}",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "rigid body",
+      "physical pendulum",
+      "rod",
+      "moment of inertia",
+      "pendulum",
+      "compound",
+      "period"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>=</mo><mn>2</mn><mi>π</mi><msqrt><mfrac><mi>I</mi><mrow><mi>m</mi><mi>g</mi><mi>h</mi></mrow></mfrac></msqrt></mrow><annotation encoding=\"application/x-tex\">T = 2\\pi\\sqrt{\\frac{I}{mgh}}</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "materials-fluids",
+   "title": "Materials and fluids",
+   "strand": "other",
+   "items": [
+    {
+     "id": "density",
+     "name": "Density",
+     "note": "Mass per unit volume.",
+     "latex": "\\rho = \\frac{m}{V}",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "rho",
+      "kg per cubic metre",
+      "density",
+      "mass",
+      "volume"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ρ</mi><mo>=</mo><mfrac><mi>m</mi><mi>V</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\rho = \\frac{m}{V}</annotation></semantics></math>"
+    },
+    {
+     "id": "pressure",
+     "name": "Pressure",
+     "note": "Force per unit area, in pascals.",
+     "latex": "p = \\frac{F}{A}",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "pascal",
+      "force per area",
+      "pressure",
+      "force",
+      "area"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>p</mi><mo>=</mo><mfrac><mi>F</mi><mi>A</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">p = \\frac{F}{A}</annotation></semantics></math>"
+    },
+    {
+     "id": "pressure-in-a-fluid",
+     "name": "Pressure at depth",
+     "note": "Pressure from the fluid alone at depth $h$. Add atmospheric pressure for the total.",
+     "latex": "p = \\rho g h",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "hydrostatic",
+      "water",
+      "submerged",
+      "head",
+      "pressure",
+      "fluid",
+      "depth"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>p</mi><mo>=</mo><mi>ρ</mi><mi>g</mi><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">p = \\rho g h</annotation></semantics></math>"
+    },
+    {
+     "id": "thrust-on-immersed-surface",
+     "name": "Thrust on a submerged surface",
+     "note": "$p_{C}$ is the pressure at the centroid of the surface.",
+     "latex": "T = A\\,p_{C}",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "dam",
+      "gate",
+      "hydrostatic force",
+      "centroid",
+      "thrust",
+      "immersed",
+      "pressure"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>=</mo><mi>A</mi><mtext> </mtext><msub><mi>p</mi><mi>C</mi></msub></mrow><annotation encoding=\"application/x-tex\">T = A\\,p_{C}</annotation></semantics></math>"
+    },
+    {
      "id": "stress",
      "name": "Stress",
+     "note": "Force per unit cross-sectional area.",
      "latex": "\\sigma = \\frac{F}{A}",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "tensile",
+      "pascal",
       "stress",
       "force",
       "area"
@@ -792,11 +932,14 @@
     {
      "id": "strain",
      "name": "Strain",
+     "note": "Extension as a fraction of the original length. It has no units.",
      "latex": "\\varepsilon = \\frac{\\Delta l}{l}",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "elongation",
+      "deformation",
       "strain",
       "extension",
       "length"
@@ -806,11 +949,15 @@
     {
      "id": "youngs-modulus",
      "name": "Young's modulus",
+     "note": "Stress divided by strain, within the elastic limit.",
      "latex": "E = \\frac{\\sigma}{\\varepsilon}",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "stiffness",
+      "elastic modulus",
+      "material",
       "young",
       "modulus",
       "stress",
@@ -819,89 +966,214 @@
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>E</mi><mo>=</mo><mfrac><mi>σ</mi><mi>ε</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">E = \\frac{\\sigma}{\\varepsilon}</annotation></semantics></math>"
     },
     {
-     "id": "density",
-     "name": "Density",
-     "latex": "\\rho = \\frac{m}{V}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "density",
-      "mass",
-      "volume"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ρ</mi><mo>=</mo><mfrac><mi>m</mi><mi>V</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\rho = \\frac{m}{V}</annotation></semantics></math>"
-    },
-    {
-     "id": "coefficient-of-friction",
-     "name": "Coefficient of friction",
-     "latex": "\\mu = \\frac{F}{R}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "friction",
-      "coefficient",
-      "normal"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>μ</mi><mo>=</mo><mfrac><mi>F</mi><mi>R</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\mu = \\frac{F}{R}</annotation></semantics></math>"
-    },
-    {
-     "id": "pressure",
-     "name": "Pressure",
-     "latex": "p = \\frac{F}{A}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "pressure",
-      "force",
-      "area"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>p</mi><mo>=</mo><mfrac><mi>F</mi><mi>A</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">p = \\frac{F}{A}</annotation></semantics></math>"
-    },
-    {
-     "id": "pressure-in-a-fluid",
-     "name": "Pressure in a fluid",
-     "latex": "p = \\rho g h",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "pressure",
-      "fluid",
-      "depth"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>p</mi><mo>=</mo><mi>ρ</mi><mi>g</mi><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">p = \\rho g h</annotation></semantics></math>"
-    },
-    {
-     "id": "thrust-on-immersed-surface",
-     "name": "Thrust on an immersed plane surface",
-     "latex": "T = A\\,p_{C}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "thrust",
-      "immersed",
-      "pressure"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>=</mo><mi>A</mi><mtext> </mtext><msub><mi>p</mi><mi>C</mi></msub></mrow><annotation encoding=\"application/x-tex\">T = A\\,p_{C}</annotation></semantics></math>"
-    },
-    {
      "id": "boyles-law",
      "name": "Boyle's law",
+     "note": "For a fixed mass of gas at constant temperature, $pV$ is constant.",
      "latex": "p \\propto \\frac{1}{V}",
      "provision": {
       "sec": "given"
      },
      "keywords": [
+      "ideal gas",
+      "isothermal",
+      "pv constant",
       "boyle",
       "gas",
       "pressure",
       "volume"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>p</mi><mo>∝</mo><mfrac><mn>1</mn><mi>V</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">p \\propto \\frac{1}{V}</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "mass-energy",
+   "title": "Mass and energy",
+   "strand": "other",
+   "items": [
+    {
+     "id": "mass-energy-equivalence",
+     "name": "Mass-energy equivalence",
+     "latex": "E = mc^{2}",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "einstein",
+      "rest energy",
+      "nuclear",
+      "mass energy",
+      "c squared"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>E</mi><mo>=</mo><mi>m</mi><msup><mi>c</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">E = mc^{2}</annotation></semantics></math>"
+    },
+    {
+     "id": "speed-of-light",
+     "name": "Speed of light",
+     "latex": "c = 3.0 \\times 10^{8}\\ \\text{m s}^{-1}",
+     "symbolic": false,
+     "why": "A constant stated with its unit: a value to look up, not a relation between symbols.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "c",
+      "speed of light in vacuum",
+      "light",
+      "speed",
+      "vacuum"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo>=</mo><mn>3.0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mtext> </mtext><msup><mtext>m s</mtext><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">c = 3.0 \\times 10^{8}\\ \\text{m s}^{-1}</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "other-constants",
+   "title": "Atomic and electrical constants",
+   "strand": "other",
+   "items": [
+    {
+     "id": "elementary-charge",
+     "name": "Elementary charge",
+     "note": "The size of the charge on one proton or electron.",
+     "latex": "e = 1.6 \\times 10^{-19}\\ \\text{C}",
+     "symbolic": false,
+     "why": "A constant stated with its unit: a value to look up, not a relation between symbols.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "coulomb",
+      "proton",
+      "charge",
+      "electron",
+      "elementary"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>e</mi><mo>=</mo><mn>1.6</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>19</mn></mrow></msup><mtext> C</mtext></mrow><annotation encoding=\"application/x-tex\">e = 1.6 \\times 10^{-19}\\ \\text{C}</annotation></semantics></math>"
+    },
+    {
+     "id": "electron-mass",
+     "name": "Electron mass",
+     "latex": "m_{e} = 9.1 \\times 10^{-31}\\ \\text{kg}",
+     "symbolic": false,
+     "why": "A constant stated with its unit: a value to look up, not a relation between symbols.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "kg",
+      "electron",
+      "mass"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>m</mi><mi>e</mi></msub><mo>=</mo><mn>9.1</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>31</mn></mrow></msup><mtext> kg</mtext></mrow><annotation encoding=\"application/x-tex\">m_{e} = 9.1 \\times 10^{-31}\\ \\text{kg}</annotation></semantics></math>"
+    },
+    {
+     "id": "atomic-mass-unit",
+     "name": "Atomic mass unit",
+     "latex": "u = 1.66 \\times 10^{-27}\\ \\text{kg}",
+     "symbolic": false,
+     "why": "A constant stated with its unit: a value to look up, not a relation between symbols.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "amu",
+      "dalton",
+      "atomic",
+      "mass",
+      "unit"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>u</mi><mo>=</mo><mn>1.66</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>27</mn></mrow></msup><mtext> kg</mtext></mrow><annotation encoding=\"application/x-tex\">u = 1.66 \\times 10^{-27}\\ \\text{kg}</annotation></semantics></math>"
+    },
+    {
+     "id": "avogadro-constant",
+     "name": "Avogadro constant",
+     "note": "Particles per mole.",
+     "latex": "N_{A} = 6.0 \\times 10^{23}\\ \\text{mol}^{-1}",
+     "symbolic": false,
+     "why": "A constant stated with its unit: a value to look up, not a relation between symbols.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "particles per mole",
+      "avogadro",
+      "mole",
+      "constant"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>N</mi><mi>A</mi></msub><mo>=</mo><mn>6.0</mn><mo>×</mo><msup><mn>10</mn><mn>23</mn></msup><mtext> </mtext><msup><mtext>mol</mtext><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">N_{A} = 6.0 \\times 10^{23}\\ \\text{mol}^{-1}</annotation></semantics></math>"
+    },
+    {
+     "id": "gas-constant",
+     "name": "Gas constant",
+     "latex": "R = 8.3\\ \\text{J K}^{-1}\\ \\text{mol}^{-1}",
+     "symbolic": false,
+     "why": "A constant stated with its unit: a value to look up, not a relation between symbols.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "ideal gas",
+      "pv equals nrt",
+      "gas",
+      "constant",
+      "R"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>R</mi><mo>=</mo><mn>8.3</mn><mtext> </mtext><msup><mtext>J K</mtext><mrow><mo>−</mo><mn>1</mn></mrow></msup><mtext> </mtext><msup><mtext>mol</mtext><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">R = 8.3\\ \\text{J K}^{-1}\\ \\text{mol}^{-1}</annotation></semantics></math>"
+    },
+    {
+     "id": "planck-constant",
+     "name": "Planck constant",
+     "latex": "h = 6.6 \\times 10^{-34}\\ \\text{J s}",
+     "symbolic": false,
+     "why": "A constant stated with its unit: a value to look up, not a relation between symbols.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "photon",
+      "energy of a photon",
+      "planck",
+      "quantum",
+      "h"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>h</mi><mo>=</mo><mn>6.6</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>34</mn></mrow></msup><mtext> J s</mtext></mrow><annotation encoding=\"application/x-tex\">h = 6.6 \\times 10^{-34}\\ \\text{J s}</annotation></semantics></math>"
+    },
+    {
+     "id": "permittivity",
+     "name": "Permittivity of free space",
+     "latex": "\\varepsilon_{0} = 8.9 \\times 10^{-12}\\ \\text{F m}^{-1}",
+     "symbolic": false,
+     "why": "A constant stated with its unit: a value to look up, not a relation between symbols.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "electric constant",
+      "vacuum",
+      "permittivity",
+      "epsilon",
+      "coulomb"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>ε</mi><mn>0</mn></msub><mo>=</mo><mn>8.9</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>12</mn></mrow></msup><mtext> </mtext><msup><mtext>F m</mtext><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">\\varepsilon_{0} = 8.9 \\times 10^{-12}\\ \\text{F m}^{-1}</annotation></semantics></math>"
+    },
+    {
+     "id": "permeability",
+     "name": "Permeability of free space",
+     "latex": "\\mu_{0} = 4\\pi \\times 10^{-7}\\ \\text{H m}^{-1}",
+     "symbolic": false,
+     "why": "A constant stated with its unit: a value to look up, not a relation between symbols.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "magnetic constant",
+      "vacuum",
+      "permeability",
+      "mu",
+      "magnetic"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>μ</mi><mn>0</mn></msub><mo>=</mo><mn>4</mn><mi>π</mi><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>7</mn></mrow></msup><mtext> </mtext><msup><mtext>H m</mtext><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">\\mu_{0} = 4\\pi \\times 10^{-7}\\ \\text{H m}^{-1}</annotation></semantics></math>"
     }
    ]
   }
