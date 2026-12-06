@@ -18,696 +18,110 @@
     "label": "In the Formulae and Tables booklet",
     "tone": "accent"
    }
-  }
+  },
+  "tiered": false,
+  "item_label": "formulae",
+  "strands": [
+   {
+    "id": "number",
+    "title": "Number"
+   },
+   {
+    "id": "algebra",
+    "title": "Algebra"
+   },
+   {
+    "id": "functions",
+    "title": "Functions and calculus"
+   },
+   {
+    "id": "statistics-probability",
+    "title": "Statistics and probability"
+   },
+   {
+    "id": "geometry-trigonometry",
+    "title": "Geometry and trigonometry"
+   }
+  ]
  },
  "sections": [
   {
-   "id": "length-and-area",
-   "title": "Length and area",
+   "id": "number-systems-and-indices",
+   "title": "Number systems and indices",
+   "strand": "number",
    "items": [
     {
-     "id": "parallelogram-area",
-     "name": "Area of a parallelogram",
-     "latex": "A = ah",
-     "note": "Also $A = ab\\sin C$, which the booklet prints on the same line.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "parallelogram",
-      "area",
-      "base",
-      "height"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mi>a</mi><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">A = ah</annotation></semantics></math>"
-    },
-    {
-     "id": "parallelogram-area-sine",
-     "name": "Area of a parallelogram from two sides",
-     "latex": "A = ab\\sin C",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "parallelogram",
-      "area",
-      "sine"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mi>a</mi><mi>b</mi><mi>sin</mi><mo>⁡</mo><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">A = ab\\sin C</annotation></semantics></math>"
-    },
-    {
-     "id": "trapezium-area",
-     "name": "Area of a trapezium",
-     "latex": "A = \\frac{a+b}{2}\\,h",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "trapezium",
-      "trapezoid",
-      "area"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow><mn>2</mn></mfrac><mtext> </mtext><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">A = \\frac{a+b}{2}\\,h</annotation></semantics></math>"
-    },
-    {
-     "id": "circle-circumference",
-     "name": "Circumference of a circle",
-     "latex": "l = 2\\pi r",
-     "note": "The booklet calls the circumference the length $l$.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "circle",
-      "circumference",
-      "perimeter"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>l</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi></mrow><annotation encoding=\"application/x-tex\">l = 2\\pi r</annotation></semantics></math>"
-    },
-    {
-     "id": "circle-area",
-     "name": "Area of a circle",
-     "latex": "A = \\pi r^2",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "circle",
-      "disc",
-      "area"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">A = \\pi r^2</annotation></semantics></math>"
-    },
-    {
-     "id": "arc-length-radians",
-     "name": "Length of an arc, angle in radians",
-     "latex": "l = r\\theta",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "arc",
-      "sector",
-      "radians",
-      "length"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>l</mi><mo>=</mo><mi>r</mi><mi>θ</mi></mrow><annotation encoding=\"application/x-tex\">l = r\\theta</annotation></semantics></math>"
-    },
-    {
-     "id": "sector-area-radians",
-     "name": "Area of a sector, angle in radians",
-     "latex": "A = \\tfrac{1}{2}r^2\\theta",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "sector",
-      "arc",
-      "radians",
-      "area"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><msup><mi>r</mi><mn>2</mn></msup><mi>θ</mi></mrow><annotation encoding=\"application/x-tex\">A = \\tfrac{1}{2}r^2\\theta</annotation></semantics></math>"
-    },
-    {
-     "id": "arc-length-degrees",
-     "name": "Length of an arc, angle in degrees",
-     "latex": "l = 2\\pi r\\left(\\frac{\\theta}{360^\\circ}\\right)",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "arc",
-      "sector",
-      "degrees",
-      "length"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>l</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi><mrow><mo fence=\"true\">(</mo><mfrac><mi>θ</mi><msup><mn>360</mn><mo>∘</mo></msup></mfrac><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">l = 2\\pi r\\left(\\frac{\\theta}{360^\\circ}\\right)</annotation></semantics></math>"
-    },
-    {
-     "id": "sector-area-degrees",
-     "name": "Area of a sector, angle in degrees",
-     "latex": "A = \\pi r^2\\left(\\frac{\\theta}{360^\\circ}\\right)",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "sector",
-      "arc",
-      "degrees",
-      "area"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mrow><mo fence=\"true\">(</mo><mfrac><mi>θ</mi><msup><mn>360</mn><mo>∘</mo></msup></mfrac><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">A = \\pi r^2\\left(\\frac{\\theta}{360^\\circ}\\right)</annotation></semantics></math>"
-    },
-    {
-     "id": "triangle-area",
-     "name": "Area of a triangle",
-     "latex": "A = \\tfrac{1}{2}ah",
-     "note": "Also $A = \\tfrac{1}{2}ab\\sin C$, printed on the same line.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "triangle",
-      "area",
-      "base",
-      "height"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mi>a</mi><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">A = \\tfrac{1}{2}ah</annotation></semantics></math>"
-    },
-    {
-     "id": "triangle-area-sine",
-     "name": "Area of a triangle from two sides and the included angle",
-     "latex": "A = \\tfrac{1}{2}ab\\sin C",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "triangle",
-      "area",
-      "sine"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mi>a</mi><mi>b</mi><mi>sin</mi><mo>⁡</mo><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">A = \\tfrac{1}{2}ab\\sin C</annotation></semantics></math>"
-    },
-    {
-     "id": "triangle-heron",
-     "name": "Area of a triangle from three sides",
-     "latex": "A = \\sqrt{s(s-a)(s-b)(s-c)}",
-     "note": "Taking $s = \\dfrac{a+b+c}{2}$.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "triangle",
-      "area",
-      "Heron"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><msqrt><mrow><mi>s</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo>−</mo><mi>a</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mi>s</mi><mo>−</mo><mi>b</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mi>s</mi><mo>−</mo><mi>c</mi><mo stretchy=\"false\">)</mo></mrow></msqrt></mrow><annotation encoding=\"application/x-tex\">A = \\sqrt{s(s-a)(s-b)(s-c)}</annotation></semantics></math>"
-    }
-   ]
-  },
-  {
-   "id": "surface-area-and-volume",
-   "title": "Surface area and volume",
-   "items": [
-    {
-     "id": "cylinder-curved-area",
-     "name": "Curved surface area of a cylinder",
-     "latex": "A = 2\\pi r h",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "cylinder",
-      "surface area"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">A = 2\\pi r h</annotation></semantics></math>"
-    },
-    {
-     "id": "cylinder-volume",
-     "name": "Volume of a cylinder",
-     "latex": "V = \\pi r^2 h",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "cylinder",
-      "volume"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">V = \\pi r^2 h</annotation></semantics></math>"
-    },
-    {
-     "id": "cone-curved-area",
-     "name": "Curved surface area of a cone",
-     "latex": "A = \\pi r l",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "cone",
-      "surface area",
-      "slant"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mi>π</mi><mi>r</mi><mi>l</mi></mrow><annotation encoding=\"application/x-tex\">A = \\pi r l</annotation></semantics></math>"
-    },
-    {
-     "id": "cone-volume",
-     "name": "Volume of a cone",
-     "latex": "V = \\tfrac{1}{3}\\pi r^2 h",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "cone",
-      "volume"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">V = \\tfrac{1}{3}\\pi r^2 h</annotation></semantics></math>"
-    },
-    {
-     "id": "sphere-area",
-     "name": "Surface area of a sphere",
-     "latex": "A = 4\\pi r^2",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "sphere",
-      "surface area"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mn>4</mn><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">A = 4\\pi r^2</annotation></semantics></math>"
-    },
-    {
-     "id": "sphere-volume",
-     "name": "Volume of a sphere",
-     "latex": "V = \\tfrac{4}{3}\\pi r^3",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "sphere",
-      "volume"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>4</mn><mn>3</mn></mfrac></mstyle><mi>π</mi><msup><mi>r</mi><mn>3</mn></msup></mrow><annotation encoding=\"application/x-tex\">V = \\tfrac{4}{3}\\pi r^3</annotation></semantics></math>"
-    },
-    {
-     "id": "frustum-area",
-     "name": "Curved surface area of a frustum of a cone",
-     "latex": "A = \\pi(r + R)l",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "frustum",
-      "cone",
-      "surface area"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mi>π</mi><mo stretchy=\"false\">(</mo><mi>r</mi><mo>+</mo><mi>R</mi><mo stretchy=\"false\">)</mo><mi>l</mi></mrow><annotation encoding=\"application/x-tex\">A = \\pi(r + R)l</annotation></semantics></math>"
-    },
-    {
-     "id": "frustum-volume",
-     "name": "Volume of a frustum of a cone",
-     "latex": "V = \\tfrac{1}{3}\\pi h\\left(R^2 + Rr + r^2\\right)",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "frustum",
-      "cone",
-      "volume"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle><mi>π</mi><mi>h</mi><mrow><mo fence=\"true\">(</mo><msup><mi>R</mi><mn>2</mn></msup><mo>+</mo><mi>R</mi><mi>r</mi><mo>+</mo><msup><mi>r</mi><mn>2</mn></msup><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">V = \\tfrac{1}{3}\\pi h\\left(R^2 + Rr + r^2\\right)</annotation></semantics></math>"
-    },
-    {
-     "id": "prism-volume",
-     "name": "Volume of a solid of uniform cross-section",
-     "latex": "V = Bh",
-     "note": "Taking $B$ as the area of the base.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "prism",
-      "volume",
-      "cross-section"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>=</mo><mi>B</mi><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">V = Bh</annotation></semantics></math>"
-    },
-    {
-     "id": "pyramid-volume",
-     "name": "Volume of a pyramid",
-     "latex": "V = \\tfrac{1}{3}Bh",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "pyramid",
-      "volume"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle><mi>B</mi><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">V = \\tfrac{1}{3}Bh</annotation></semantics></math>"
-    }
-   ]
-  },
-  {
-   "id": "trigonometry",
-   "title": "Trigonometry",
-   "items": [
-    {
-     "id": "pythagoras-identity",
-     "name": "Pythagoras' identity",
-     "latex": "\\cos^2 A + \\sin^2 A = 1",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "identity",
-      "trigonometry",
-      "pythagoras"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mrow><mi>cos</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>A</mi><mo>+</mo><msup><mrow><mi>sin</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>A</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\cos^2 A + \\sin^2 A = 1</annotation></semantics></math>"
-    },
-    {
-     "id": "sec-squared-identity",
-     "name": "Identity for $\\sec^2 A$",
-     "latex": "\\sec^2 A = 1 + \\tan^2 A",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "identity",
-      "sec",
-      "tan"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mrow><mi>sec</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>A</mi><mo>=</mo><mn>1</mn><mo>+</mo><msup><mrow><mi>tan</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">\\sec^2 A = 1 + \\tan^2 A</annotation></semantics></math>"
-    },
-    {
-     "id": "tan-definition",
-     "name": "Tangent in terms of sine and cosine",
-     "latex": "\\tan A = \\frac{\\sin A}{\\cos A}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "tan",
-      "sine",
-      "cosine"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>tan</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mi>A</mi></mrow><mrow><mi>cos</mi><mo>⁡</mo><mi>A</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\tan A = \\frac{\\sin A}{\\cos A}</annotation></semantics></math>"
-    },
-    {
-     "id": "sec-cosec-cot",
-     "name": "Secant, cosecant and cotangent",
-     "latex": "\\sec A = \\frac{1}{\\cos A} \\qquad \\operatorname{cosec} A = \\frac{1}{\\sin A} \\qquad \\cot A = \\frac{1}{\\tan A}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "sec",
-      "cosec",
-      "cot"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sec</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mi>cos</mi><mo>⁡</mo><mi>A</mi></mrow></mfrac><mspace width=\"2em\"/><mi mathvariant=\"normal\">cosec</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mi>sin</mi><mo>⁡</mo><mi>A</mi></mrow></mfrac><mspace width=\"2em\"/><mi>cot</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mi>tan</mi><mo>⁡</mo><mi>A</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\sec A = \\frac{1}{\\cos A} \\qquad \\operatorname{cosec} A = \\frac{1}{\\sin A} \\qquad \\cot A = \\frac{1}{\\tan A}</annotation></semantics></math>"
-    },
-    {
-     "id": "cos-negative-angle",
-     "name": "Cosine of a negative angle",
-     "latex": "\\cos(-A) = \\cos A",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "cosine",
-      "even",
-      "negative angle"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mo>−</mo><mi>A</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>cos</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">\\cos(-A) = \\cos A</annotation></semantics></math>"
-    },
-    {
-     "id": "sin-negative-angle",
-     "name": "Sine of a negative angle",
-     "latex": "\\sin(-A) = -\\sin A",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "sine",
-      "odd",
-      "negative angle"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mo>−</mo><mi>A</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mo>−</mo><mi>sin</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">\\sin(-A) = -\\sin A</annotation></semantics></math>"
-    },
-    {
-     "id": "tan-negative-angle",
-     "name": "Tangent of a negative angle",
-     "latex": "\\tan(-A) = -\\tan A",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "tangent",
-      "odd",
-      "negative angle"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>tan</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mo>−</mo><mi>A</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mo>−</mo><mi>tan</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">\\tan(-A) = -\\tan A</annotation></semantics></math>"
-    },
-    {
-     "id": "cos-sum",
-     "name": "Cosine of a sum",
-     "latex": "\\cos(A+B) = \\cos A\\cos B - \\sin A\\sin B",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "addition formula",
-      "cosine"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>cos</mi><mo>⁡</mo><mi>A</mi><mi>cos</mi><mo>⁡</mo><mi>B</mi><mo>−</mo><mi>sin</mi><mo>⁡</mo><mi>A</mi><mi>sin</mi><mo>⁡</mo><mi>B</mi></mrow><annotation encoding=\"application/x-tex\">\\cos(A+B) = \\cos A\\cos B - \\sin A\\sin B</annotation></semantics></math>"
-    },
-    {
-     "id": "cos-difference",
-     "name": "Cosine of a difference",
-     "latex": "\\cos(A-B) = \\cos A\\cos B + \\sin A\\sin B",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "addition formula",
-      "cosine"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>A</mi><mo>−</mo><mi>B</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>cos</mi><mo>⁡</mo><mi>A</mi><mi>cos</mi><mo>⁡</mo><mi>B</mi><mo>+</mo><mi>sin</mi><mo>⁡</mo><mi>A</mi><mi>sin</mi><mo>⁡</mo><mi>B</mi></mrow><annotation encoding=\"application/x-tex\">\\cos(A-B) = \\cos A\\cos B + \\sin A\\sin B</annotation></semantics></math>"
-    },
-    {
-     "id": "sin-sum",
-     "name": "Sine of a sum",
-     "latex": "\\sin(A+B) = \\sin A\\cos B + \\cos A\\sin B",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "addition formula",
-      "sine"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>sin</mi><mo>⁡</mo><mi>A</mi><mi>cos</mi><mo>⁡</mo><mi>B</mi><mo>+</mo><mi>cos</mi><mo>⁡</mo><mi>A</mi><mi>sin</mi><mo>⁡</mo><mi>B</mi></mrow><annotation encoding=\"application/x-tex\">\\sin(A+B) = \\sin A\\cos B + \\cos A\\sin B</annotation></semantics></math>"
-    },
-    {
-     "id": "sin-difference",
-     "name": "Sine of a difference",
-     "latex": "\\sin(A-B) = \\sin A\\cos B - \\cos A\\sin B",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "addition formula",
-      "sine"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>A</mi><mo>−</mo><mi>B</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>sin</mi><mo>⁡</mo><mi>A</mi><mi>cos</mi><mo>⁡</mo><mi>B</mi><mo>−</mo><mi>cos</mi><mo>⁡</mo><mi>A</mi><mi>sin</mi><mo>⁡</mo><mi>B</mi></mrow><annotation encoding=\"application/x-tex\">\\sin(A-B) = \\sin A\\cos B - \\cos A\\sin B</annotation></semantics></math>"
-    },
-    {
-     "id": "tan-sum",
-     "name": "Tangent of a sum",
-     "latex": "\\tan(A+B) = \\frac{\\tan A + \\tan B}{1 - \\tan A\\tan B}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "addition formula",
-      "tangent"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>tan</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi>tan</mi><mo>⁡</mo><mi>A</mi><mo>+</mo><mi>tan</mi><mo>⁡</mo><mi>B</mi></mrow><mrow><mn>1</mn><mo>−</mo><mi>tan</mi><mo>⁡</mo><mi>A</mi><mi>tan</mi><mo>⁡</mo><mi>B</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\tan(A+B) = \\frac{\\tan A + \\tan B}{1 - \\tan A\\tan B}</annotation></semantics></math>"
-    },
-    {
-     "id": "tan-difference",
-     "name": "Tangent of a difference",
-     "latex": "\\tan(A-B) = \\frac{\\tan A - \\tan B}{1 + \\tan A\\tan B}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "addition formula",
-      "tangent"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>tan</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>A</mi><mo>−</mo><mi>B</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi>tan</mi><mo>⁡</mo><mi>A</mi><mo>−</mo><mi>tan</mi><mo>⁡</mo><mi>B</mi></mrow><mrow><mn>1</mn><mo>+</mo><mi>tan</mi><mo>⁡</mo><mi>A</mi><mi>tan</mi><mo>⁡</mo><mi>B</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\tan(A-B) = \\frac{\\tan A - \\tan B}{1 + \\tan A\\tan B}</annotation></semantics></math>"
-    },
-    {
-     "id": "cos-double",
-     "name": "Cosine of a double angle",
-     "latex": "\\cos 2A = \\cos^2 A - \\sin^2 A",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "double angle",
-      "cosine"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mn>2</mn><mi>A</mi><mo>=</mo><msup><mrow><mi>cos</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>A</mi><mo>−</mo><msup><mrow><mi>sin</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">\\cos 2A = \\cos^2 A - \\sin^2 A</annotation></semantics></math>"
-    },
-    {
-     "id": "sin-double",
-     "name": "Sine of a double angle",
-     "latex": "\\sin 2A = 2\\sin A\\cos A",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "double angle",
-      "sine"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mn>2</mn><mi>A</mi><mo>=</mo><mn>2</mn><mi>sin</mi><mo>⁡</mo><mi>A</mi><mi>cos</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">\\sin 2A = 2\\sin A\\cos A</annotation></semantics></math>"
-    },
-    {
-     "id": "tan-double",
-     "name": "Tangent of a double angle",
-     "latex": "\\tan 2A = \\frac{2\\tan A}{1 - \\tan^2 A}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "double angle",
-      "tangent"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>tan</mi><mo>⁡</mo><mn>2</mn><mi>A</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mi>tan</mi><mo>⁡</mo><mi>A</mi></mrow><mrow><mn>1</mn><mo>−</mo><msup><mrow><mi>tan</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>A</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\tan 2A = \\frac{2\\tan A}{1 - \\tan^2 A}</annotation></semantics></math>"
-    },
-    {
-     "id": "sin-squared-half-angle",
-     "name": "$\\sin^2 A$ in terms of $\\cos 2A$",
-     "latex": "\\sin^2 A = \\tfrac{1}{2}\\left(1 - \\cos 2A\\right)",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "half angle",
-      "sine squared"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mrow><mi>sin</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>A</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>−</mo><mi>cos</mi><mo>⁡</mo><mn>2</mn><mi>A</mi><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">\\sin^2 A = \\tfrac{1}{2}\\left(1 - \\cos 2A\\right)</annotation></semantics></math>"
-    },
-    {
-     "id": "cos-squared-half-angle",
-     "name": "$\\cos^2 A$ in terms of $\\cos 2A$",
-     "latex": "\\cos^2 A = \\tfrac{1}{2}\\left(1 + \\cos 2A\\right)",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "half angle",
-      "cosine squared"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mrow><mi>cos</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>A</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>+</mo><mi>cos</mi><mo>⁡</mo><mn>2</mn><mi>A</mi><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">\\cos^2 A = \\tfrac{1}{2}\\left(1 + \\cos 2A\\right)</annotation></semantics></math>"
-    }
-   ]
-  },
-  {
-   "id": "trigonometry-of-the-triangle",
-   "title": "Trigonometry of the triangle",
-   "items": [
-    {
-     "id": "sine-rule",
-     "name": "The sine rule",
-     "latex": "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "sine rule",
-      "triangle"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>a</mi><mrow><mi>sin</mi><mo>⁡</mo><mi>A</mi></mrow></mfrac><mo>=</mo><mfrac><mi>b</mi><mrow><mi>sin</mi><mo>⁡</mo><mi>B</mi></mrow></mfrac><mo>=</mo><mfrac><mi>c</mi><mrow><mi>sin</mi><mo>⁡</mo><mi>C</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}</annotation></semantics></math>"
-    },
-    {
-     "id": "cosine-rule",
-     "name": "The cosine rule",
-     "latex": "a^2 = b^2 + c^2 - 2bc\\cos A",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "cosine rule",
-      "triangle"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>+</mo><msup><mi>c</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>b</mi><mi>c</mi><mi>cos</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">a^2 = b^2 + c^2 - 2bc\\cos A</annotation></semantics></math>"
-    }
-   ]
-  },
-  {
-   "id": "algebra",
-   "title": "Algebra",
-   "items": [
-    {
-     "id": "quadratic-formula",
-     "name": "Roots of a quadratic equation",
-     "latex": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
-     "note": "For $ax^2 + bx + c = 0$.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "quadratic",
-      "formula",
-      "roots"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mrow><mo>−</mo><mi>b</mi><mo>±</mo><msqrt><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi></mrow></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}</annotation></semantics></math>"
-    },
-    {
-     "id": "matrix-inverse-2x2",
-     "name": "Inverse of a 2 by 2 matrix",
-     "latex": "A^{-1} = \\frac{1}{\\det(A)}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}",
+     "id": "set-natural",
+     "name": "Natural numbers",
+     "latex": "\\mathbb{N} = \\{1, 2, 3, 4, 5, 6, \\ldots\\}",
      "symbolic": false,
-     "why": "An environment such as array or pmatrix: a layout of rows, not a relation.",
-     "note": "With $\\det(A) = ad - bc \\neq 0$, for $A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$.",
+     "why": "A set of numbers written in blackboard bold: a symbol list, not an expression.",
+     "note": "The counting numbers, starting at 1 here. Zero is not included.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
-      "matrix",
-      "inverse",
-      "determinant"
+      "set",
+      "natural numbers",
+      "ℕ",
+      "counting numbers",
+      "positive integers"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>=</mo><mfrac><mn>1</mn><mrow><mi>det</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">)</mo></mrow></mfrac><mrow><mo fence=\"true\">(</mo><mtable rowspacing=\"0.16em\" columnalign=\"center center\" columnspacing=\"1em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mi>d</mi></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mrow><mo>−</mo><mi>b</mi></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mrow><mo>−</mo><mi>c</mi></mrow></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mi>a</mi></mstyle></mtd></mtr></mtable><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">A^{-1} = \\frac{1}{\\det(A)}\\begin{pmatrix} d &amp; -b \\\\ -c &amp; a \\end{pmatrix}</annotation></semantics></math>"
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"double-struck\">N</mi><mo>=</mo><mo stretchy=\"false\">{</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>2</mn><mo separator=\"true\">,</mo><mn>3</mn><mo separator=\"true\">,</mo><mn>4</mn><mo separator=\"true\">,</mo><mn>5</mn><mo separator=\"true\">,</mo><mn>6</mn><mo separator=\"true\">,</mo><mo>…</mo><mo stretchy=\"false\">}</mo></mrow><annotation encoding=\"application/x-tex\">\\mathbb{N} = \\{1, 2, 3, 4, 5, 6, \\ldots\\}</annotation></semantics></math>"
     },
     {
-     "id": "binomial-coefficient",
-     "name": "Binomial coefficient",
-     "latex": "\\binom{n}{r} = {}^nC_r = C(n,r) = \\frac{n!}{r!\\,(n-r)!}",
+     "id": "set-integers",
+     "name": "Integers",
+     "latex": "\\mathbb{Z} = \\{\\ldots, -3, -2, -1, 0, 1, 2, 3, \\ldots\\}",
      "symbolic": false,
-     "why": "A binomial coefficient, written \\binom{n}{r} and {}^n C_r: the parser rejects the factorial form.",
+     "why": "A set of numbers written in blackboard bold: a symbol list, not an expression.",
+     "note": "Whole numbers: positive, negative and zero.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
-      "binomial",
-      "combination",
-      "coefficient"
+      "set",
+      "integers",
+      "ℤ",
+      "whole numbers"
      ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mrow><mo fence=\"true\">(</mo><mfrac linethickness=\"0px\"><mi>n</mi><mi>r</mi></mfrac><mo fence=\"true\">)</mo></mrow><mo>=</mo><msup><mrow></mrow><mi>n</mi></msup><msub><mi>C</mi><mi>r</mi></msub><mo>=</mo><mi>C</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo separator=\"true\">,</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi>n</mi><mo stretchy=\"false\">!</mo></mrow><mrow><mi>r</mi><mo stretchy=\"false\">!</mo><mtext> </mtext><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">!</mo></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\binom{n}{r} = {}^nC_r = C(n,r) = \\frac{n!}{r!\\,(n-r)!}</annotation></semantics></math>"
-    }
-   ]
-  },
-  {
-   "id": "indices-and-logarithms",
-   "title": "Indices and logarithms",
-   "items": [
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"double-struck\">Z</mi><mo>=</mo><mo stretchy=\"false\">{</mo><mo>…</mo><mo separator=\"true\">,</mo><mo>−</mo><mn>3</mn><mo separator=\"true\">,</mo><mo>−</mo><mn>2</mn><mo separator=\"true\">,</mo><mo>−</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>2</mn><mo separator=\"true\">,</mo><mn>3</mn><mo separator=\"true\">,</mo><mo>…</mo><mo stretchy=\"false\">}</mo></mrow><annotation encoding=\"application/x-tex\">\\mathbb{Z} = \\{\\ldots, -3, -2, -1, 0, 1, 2, 3, \\ldots\\}</annotation></semantics></math>"
+    },
     {
      "id": "index-product",
-     "name": "Product of powers",
+     "name": "Multiplying powers of one base",
      "latex": "a^p a^q = a^{p+q}",
+     "note": "Add the indices. The bases must be the same.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "indices",
       "powers",
-      "index laws"
+      "index laws",
+      "multiply powers",
+      "add indices",
+      "laws of indices",
+      "exponents"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>a</mi><mi>p</mi></msup><msup><mi>a</mi><mi>q</mi></msup><mo>=</mo><msup><mi>a</mi><mrow><mi>p</mi><mo>+</mo><mi>q</mi></mrow></msup></mrow><annotation encoding=\"application/x-tex\">a^p a^q = a^{p+q}</annotation></semantics></math>"
     },
     {
      "id": "index-quotient",
-     "name": "Quotient of powers",
+     "name": "Dividing powers of one base",
      "latex": "\\frac{a^p}{a^q} = a^{p-q}",
+     "note": "Subtract the indices: top minus bottom.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "indices",
       "powers",
-      "index laws"
+      "index laws",
+      "divide powers",
+      "subtract indices",
+      "laws of indices",
+      "exponents"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><msup><mi>a</mi><mi>p</mi></msup><msup><mi>a</mi><mi>q</mi></msup></mfrac><mo>=</mo><msup><mi>a</mi><mrow><mi>p</mi><mo>−</mo><mi>q</mi></mrow></msup></mrow><annotation encoding=\"application/x-tex\">\\frac{a^p}{a^q} = a^{p-q}</annotation></semantics></math>"
     },
@@ -715,79 +129,561 @@
      "id": "index-power-of-power",
      "name": "Power of a power",
      "latex": "\\left(a^p\\right)^q = a^{pq}",
+     "note": "Multiply the indices.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "indices",
       "powers",
-      "index laws"
+      "index laws",
+      "laws of indices",
+      "exponents",
+      "brackets"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mrow><mo fence=\"true\">(</mo><msup><mi>a</mi><mi>p</mi></msup><mo fence=\"true\">)</mo></mrow><mi>q</mi></msup><mo>=</mo><msup><mi>a</mi><mrow><mi>p</mi><mi>q</mi></mrow></msup></mrow><annotation encoding=\"application/x-tex\">\\left(a^p\\right)^q = a^{pq}</annotation></semantics></math>"
     },
     {
      "id": "index-zero",
-     "name": "The zero index",
+     "name": "Power zero",
      "latex": "a^0 = 1",
+     "note": "Holds for any base $a \\neq 0$.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "indices",
-      "zero index"
+      "zero index",
+      "zero exponent",
+      "laws of indices"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>a</mi><mn>0</mn></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">a^0 = 1</annotation></semantics></math>"
     },
     {
      "id": "index-negative",
-     "name": "A negative index",
+     "name": "Negative index",
      "latex": "a^{-p} = \\frac{1}{a^p}",
+     "note": "A negative index gives a reciprocal, not a negative number.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "indices",
-      "negative index"
+      "negative index",
+      "negative exponent",
+      "reciprocal",
+      "laws of indices"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>a</mi><mrow><mo>−</mo><mi>p</mi></mrow></msup><mo>=</mo><mfrac><mn>1</mn><msup><mi>a</mi><mi>p</mi></msup></mfrac></mrow><annotation encoding=\"application/x-tex\">a^{-p} = \\frac{1}{a^p}</annotation></semantics></math>"
     },
     {
      "id": "index-fractional",
-     "name": "A fractional index",
+     "name": "Fractional index",
      "latex": "a^{\\frac{p}{q}} = \\sqrt[q]{a^p}",
+     "note": "The denominator $q$ is the root and the numerator $p$ is the power.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "indices",
       "fractional index",
-      "surd"
+      "surd",
+      "root",
+      "rational exponent",
+      "laws of indices"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>a</mi><mfrac><mi>p</mi><mi>q</mi></mfrac></msup><mo>=</mo><mroot><msup><mi>a</mi><mi>p</mi></msup><mi>q</mi></mroot></mrow><annotation encoding=\"application/x-tex\">a^{\\frac{p}{q}} = \\sqrt[q]{a^p}</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "plane-shapes",
+   "title": "Area of plane shapes",
+   "strand": "number",
+   "items": [
+    {
+     "id": "triangle-area",
+     "name": "Area of a triangle",
+     "latex": "A = \\tfrac{1}{2}ah",
+     "note": "$h$ is the perpendicular height to the base $a$, not a sloping side.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "triangle",
+      "area",
+      "base",
+      "height",
+      "half base times height"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mi>a</mi><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">A = \\tfrac{1}{2}ah</annotation></semantics></math>"
     },
+    {
+     "id": "parallelogram-area",
+     "name": "Area of a parallelogram",
+     "latex": "A = ah",
+     "note": "Use the perpendicular height $h$, not the sloping side.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "parallelogram",
+      "area",
+      "base",
+      "height",
+      "base times height"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mi>a</mi><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">A = ah</annotation></semantics></math>"
+    },
+    {
+     "id": "trapezium-area",
+     "name": "Area of a trapezium",
+     "latex": "A = \\frac{a+b}{2}\\,h",
+     "note": "$a$ and $b$ are the parallel sides and $h$ is the distance between them.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "trapezium",
+      "trapezoid",
+      "area",
+      "average of parallel sides"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow><mn>2</mn></mfrac><mtext> </mtext><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">A = \\frac{a+b}{2}\\,h</annotation></semantics></math>"
+    },
+    {
+     "id": "circle-circumference",
+     "name": "Circumference of a circle",
+     "latex": "l = 2\\pi r",
+     "note": "Equivalent to $\\pi d$ for a diameter $d$. Here $l$ is the length of the boundary.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "circle",
+      "circumference",
+      "perimeter",
+      "2 pi r",
+      "diameter",
+      "perimeter of circle"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>l</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi></mrow><annotation encoding=\"application/x-tex\">l = 2\\pi r</annotation></semantics></math>"
+    },
+    {
+     "id": "circle-area",
+     "name": "Area of a circle",
+     "latex": "A = \\pi r^2",
+     "note": "Use the radius. Halve a diameter first.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "circle",
+      "disc",
+      "area",
+      "pi r squared",
+      "radius"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">A = \\pi r^2</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "prisms-cylinders-spheres",
+   "title": "Prisms, cylinders and spheres",
+   "strand": "number",
+   "items": [
+    {
+     "id": "prism-volume",
+     "name": "Volume of a prism",
+     "latex": "V = Bh",
+     "note": "$B$ is the area of the uniform cross-section and $h$ is the length.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "prism",
+      "volume",
+      "cross-section",
+      "cuboid",
+      "base area times height"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>=</mo><mi>B</mi><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">V = Bh</annotation></semantics></math>"
+    },
+    {
+     "id": "cylinder-volume",
+     "name": "Volume of a cylinder",
+     "latex": "V = \\pi r^2 h",
+     "note": "Base area $\\pi r^2$ times the height.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "cylinder",
+      "volume",
+      "can",
+      "tin",
+      "capacity"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">V = \\pi r^2 h</annotation></semantics></math>"
+    },
+    {
+     "id": "cylinder-curved-area",
+     "name": "Curved surface of a cylinder",
+     "latex": "A = 2\\pi r h",
+     "note": "Leaves out the two circular ends, each of area $\\pi r^2$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "cylinder",
+      "surface area",
+      "lateral area",
+      "curved surface area",
+      "CSA"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">A = 2\\pi r h</annotation></semantics></math>"
+    },
+    {
+     "id": "sphere-volume",
+     "name": "Volume of a sphere",
+     "latex": "V = \\tfrac{4}{3}\\pi r^3",
+     "note": "Halve a diameter to get $r$ before cubing.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "sphere",
+      "volume",
+      "ball",
+      "hemisphere"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>4</mn><mn>3</mn></mfrac></mstyle><mi>π</mi><msup><mi>r</mi><mn>3</mn></msup></mrow><annotation encoding=\"application/x-tex\">V = \\tfrac{4}{3}\\pi r^3</annotation></semantics></math>"
+    },
+    {
+     "id": "sphere-area",
+     "name": "Surface area of a sphere",
+     "latex": "A = 4\\pi r^2",
+     "note": "The whole surface. A sphere has no flat faces.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "sphere",
+      "surface area",
+      "ball",
+      "hemisphere",
+      "curved surface area"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mn>4</mn><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">A = 4\\pi r^2</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "pyramids-cones-frusta",
+   "title": "Pyramids, cones and frusta",
+   "strand": "number",
+   "items": [
+    {
+     "id": "pyramid-volume",
+     "name": "Volume of a pyramid",
+     "latex": "V = \\tfrac{1}{3}Bh",
+     "note": "$B$ is the area of the base and $h$ the perpendicular height. It is one third of the prism on the same base.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "pyramid",
+      "volume",
+      "square-based pyramid",
+      "tetrahedron",
+      "base area"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle><mi>B</mi><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">V = \\tfrac{1}{3}Bh</annotation></semantics></math>"
+    },
+    {
+     "id": "cone-volume",
+     "name": "Volume of a cone",
+     "latex": "V = \\tfrac{1}{3}\\pi r^2 h",
+     "note": "One third of the cylinder with the same base and height.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "cone",
+      "volume",
+      "ice cream cone",
+      "funnel"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mi>h</mi></mrow><annotation encoding=\"application/x-tex\">V = \\tfrac{1}{3}\\pi r^2 h</annotation></semantics></math>"
+    },
+    {
+     "id": "cone-curved-area",
+     "name": "Curved surface of a cone",
+     "latex": "A = \\pi r l",
+     "note": "$l$ is the slant height, found from $l^2 = r^2 + h^2$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "cone",
+      "surface area",
+      "slant",
+      "slant height",
+      "lateral area",
+      "curved surface area",
+      "CSA"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mi>π</mi><mi>r</mi><mi>l</mi></mrow><annotation encoding=\"application/x-tex\">A = \\pi r l</annotation></semantics></math>"
+    },
+    {
+     "id": "frustum-volume",
+     "name": "Volume of a frustum",
+     "latex": "V = \\tfrac{1}{3}\\pi h\\left(R^2 + Rr + r^2\\right)",
+     "note": "A frustum is a cone with its tip cut off. $R$ is the larger radius and $r$ the smaller.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "frustum",
+      "cone",
+      "volume",
+      "truncated cone",
+      "bucket",
+      "cup"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle><mi>π</mi><mi>h</mi><mrow><mo fence=\"true\">(</mo><msup><mi>R</mi><mn>2</mn></msup><mo>+</mo><mi>R</mi><mi>r</mi><mo>+</mo><msup><mi>r</mi><mn>2</mn></msup><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">V = \\tfrac{1}{3}\\pi h\\left(R^2 + Rr + r^2\\right)</annotation></semantics></math>"
+    },
+    {
+     "id": "frustum-area",
+     "name": "Curved surface of a frustum",
+     "latex": "A = \\pi(r + R)l",
+     "note": "$l$ is the slant height between the two circular edges. The flat ends are not included.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "frustum",
+      "cone",
+      "surface area",
+      "truncated cone",
+      "slant height",
+      "lateral area"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mi>π</mi><mo stretchy=\"false\">(</mo><mi>r</mi><mo>+</mo><mi>R</mi><mo stretchy=\"false\">)</mo><mi>l</mi></mrow><annotation encoding=\"application/x-tex\">A = \\pi(r + R)l</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "equations-and-matrices",
+   "title": "Quadratic equations and matrices",
+   "strand": "algebra",
+   "items": [
+    {
+     "id": "quadratic-formula",
+     "name": "Quadratic formula",
+     "latex": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
+     "note": "Solves $ax^2 + bx + c = 0$ with $a \\neq 0$. The sign of $b^2 - 4ac$ shows whether there are two, one or no real roots.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "quadratic",
+      "formula",
+      "roots",
+      "solve",
+      "discriminant",
+      "solution of quadratic equation"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mrow><mo>−</mo><mi>b</mi><mo>±</mo><msqrt><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi></mrow></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}</annotation></semantics></math>"
+    },
+    {
+     "id": "matrix-inverse-2x2",
+     "name": "Inverse of a 2×2 matrix",
+     "latex": "A^{-1} = \\frac{1}{\\det(A)}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}",
+     "symbolic": false,
+     "why": "An environment such as array or pmatrix: a layout of rows, not a relation.",
+     "note": "For $A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$, swap $a$ and $d$, negate $b$ and $c$, and divide by $\\det(A) = ad - bc$. There is no inverse when $\\det(A) = 0$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "matrix",
+      "inverse",
+      "determinant",
+      "2 by 2",
+      "invert",
+      "simultaneous equations",
+      "adjugate"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>=</mo><mfrac><mn>1</mn><mrow><mi>det</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">)</mo></mrow></mfrac><mrow><mo fence=\"true\">(</mo><mtable rowspacing=\"0.16em\" columnalign=\"center center\" columnspacing=\"1em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mi>d</mi></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mrow><mo>−</mo><mi>b</mi></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mrow><mo>−</mo><mi>c</mi></mrow></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mi>a</mi></mstyle></mtd></mtr></mtable><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">A^{-1} = \\frac{1}{\\det(A)}\\begin{pmatrix} d &amp; -b \\\\ -c &amp; a \\end{pmatrix}</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "sequences-and-series",
+   "title": "Sequences and series",
+   "strand": "algebra",
+   "items": [
+    {
+     "id": "arithmetic-term",
+     "name": "Arithmetic sequence: nth term",
+     "latex": "T_n = a + (n-1)d",
+     "note": "$a$ is the first term and $d$ the common difference.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "arithmetic",
+      "sequence",
+      "term",
+      "linear sequence",
+      "general term",
+      "AP"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>T</mi><mi>n</mi></msub><mo>=</mo><mi>a</mi><mo>+</mo><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mi>d</mi></mrow><annotation encoding=\"application/x-tex\">T_n = a + (n-1)d</annotation></semantics></math>"
+    },
+    {
+     "id": "arithmetic-sum",
+     "name": "Arithmetic series: sum of n terms",
+     "latex": "S_n = \\frac{n}{2}\\left[2a + (n-1)d\\right]",
+     "note": "Also $S_n = \\frac{n}{2}(a + l)$ when the last term $l$ is known.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "arithmetic",
+      "series",
+      "sum",
+      "AP",
+      "partial sum"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>S</mi><mi>n</mi></msub><mo>=</mo><mfrac><mi>n</mi><mn>2</mn></mfrac><mrow><mo fence=\"true\">[</mo><mn>2</mn><mi>a</mi><mo>+</mo><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mi>d</mi><mo fence=\"true\">]</mo></mrow></mrow><annotation encoding=\"application/x-tex\">S_n = \\frac{n}{2}\\left[2a + (n-1)d\\right]</annotation></semantics></math>"
+    },
+    {
+     "id": "geometric-term",
+     "name": "Geometric sequence: nth term",
+     "latex": "T_n = ar^{n-1}",
+     "note": "$a$ is the first term and $r$ the common ratio.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "geometric",
+      "sequence",
+      "term",
+      "general term",
+      "GP",
+      "exponential sequence"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>T</mi><mi>n</mi></msub><mo>=</mo><mi>a</mi><msup><mi>r</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">T_n = ar^{n-1}</annotation></semantics></math>"
+    },
+    {
+     "id": "geometric-sum",
+     "name": "Geometric series: sum of n terms",
+     "latex": "S_n = \\frac{a\\left(1 - r^n\\right)}{1 - r}",
+     "note": "Needs $r \\neq 1$. When $r = 1$ the sum is $na$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "geometric",
+      "series",
+      "sum",
+      "GP",
+      "partial sum"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>S</mi><mi>n</mi></msub><mo>=</mo><mfrac><mrow><mi>a</mi><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>−</mo><msup><mi>r</mi><mi>n</mi></msup><mo fence=\"true\">)</mo></mrow></mrow><mrow><mn>1</mn><mo>−</mo><mi>r</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">S_n = \\frac{a\\left(1 - r^n\\right)}{1 - r}</annotation></semantics></math>"
+    },
+    {
+     "id": "geometric-sum-infinite",
+     "name": "Geometric series: sum to infinity",
+     "latex": "S_\\infty = \\frac{a}{1 - r}",
+     "note": "Valid only when $|r| < 1$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "geometric",
+      "series",
+      "infinity",
+      "infinite series",
+      "convergent",
+      "sum to infinity",
+      "GP"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>S</mi><mi mathvariant=\"normal\">∞</mi></msub><mo>=</mo><mfrac><mi>a</mi><mrow><mn>1</mn><mo>−</mo><mi>r</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">S_\\infty = \\frac{a}{1 - r}</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "logarithms",
+   "title": "Logarithm rules",
+   "strand": "functions",
+   "items": [
     {
      "id": "log-definition",
      "name": "Definition of a logarithm",
      "latex": "a^x = y \\iff \\log_a y = x",
+     "note": "$\\log_a y$ is the power to which $a$ is raised to give $y$. It needs $a > 0$, $a \\neq 1$ and $y > 0$.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "logarithm",
-      "definition"
+      "definition",
+      "exponential form",
+      "index form",
+      "inverse of exponential"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>a</mi><mi>x</mi></msup><mo>=</mo><mi>y</mi><mtext>  </mtext><mo>⟺</mo><mtext>  </mtext><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mi>a</mi></msub><mi>y</mi><mo>=</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">a^x = y \\iff \\log_a y = x</annotation></semantics></math>"
+    },
+    {
+     "id": "log-inverse",
+     "name": "Logarithm and power undo each other",
+     "latex": "a^{\\log_a x} = x \\qquad \\log_a a^x = x",
+     "note": "Applying one after the other returns $x$. The first form needs $x > 0$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "logarithm",
+      "inverse",
+      "inverse functions",
+      "cancel",
+      "exponential"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>a</mi><mrow><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mi>a</mi></msub><mi>x</mi></mrow></msup><mo>=</mo><mi>x</mi><mspace width=\"2em\"/><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mi>a</mi></msub><msup><mi>a</mi><mi>x</mi></msup><mo>=</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">a^{\\log_a x} = x \\qquad \\log_a a^x = x</annotation></semantics></math>"
+    },
+    {
+     "id": "log-one",
+     "name": "Logarithm of 1",
+     "latex": "\\log_a 1 = 0",
+     "note": "True in every base, because $a^0 = 1$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "logarithm",
+      "zero",
+      "log 1"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mi>a</mi></msub><mn>1</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\log_a 1 = 0</annotation></semantics></math>"
     },
     {
      "id": "log-product",
      "name": "Logarithm of a product",
      "latex": "\\log_a(xy) = \\log_a x + \\log_a y",
+     "note": "Products become sums. There is no rule for $\\log_a(x + y)$.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "logarithm",
-      "product rule"
+      "product rule",
+      "add logs",
+      "laws of logarithms",
+      "sum of logs"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mi>a</mi></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mi>y</mi><mo stretchy=\"false\">)</mo><mo>=</mo><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mi>a</mi></msub><mi>x</mi><mo>+</mo><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mi>a</mi></msub><mi>y</mi></mrow><annotation encoding=\"application/x-tex\">\\log_a(xy) = \\log_a x + \\log_a y</annotation></semantics></math>"
     },
@@ -795,12 +691,16 @@
      "id": "log-quotient",
      "name": "Logarithm of a quotient",
      "latex": "\\log_a\\!\\left(\\frac{x}{y}\\right) = \\log_a x - \\log_a y",
+     "note": "Quotients become differences.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "logarithm",
-      "quotient rule"
+      "quotient rule",
+      "subtract logs",
+      "laws of logarithms",
+      "division"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mi>a</mi></msub><mtext> ⁣</mtext><mrow><mo fence=\"true\">(</mo><mfrac><mi>x</mi><mi>y</mi></mfrac><mo fence=\"true\">)</mo></mrow><mo>=</mo><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mi>a</mi></msub><mi>x</mi><mo>−</mo><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mi>a</mi></msub><mi>y</mi></mrow><annotation encoding=\"application/x-tex\">\\log_a\\!\\left(\\frac{x}{y}\\right) = \\log_a x - \\log_a y</annotation></semantics></math>"
     },
@@ -808,198 +708,116 @@
      "id": "log-power",
      "name": "Logarithm of a power",
      "latex": "\\log_a x^q = q\\log_a x",
+     "note": "The index $q$ comes down in front.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "logarithm",
-      "power rule"
+      "power rule",
+      "laws of logarithms",
+      "exponent",
+      "bring down the power"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mi>a</mi></msub><msup><mi>x</mi><mi>q</mi></msup><mo>=</mo><mi>q</mi><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mi>a</mi></msub><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">\\log_a x^q = q\\log_a x</annotation></semantics></math>"
-    },
-    {
-     "id": "log-one",
-     "name": "Logarithm of one",
-     "latex": "\\log_a 1 = 0",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "logarithm"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mi>a</mi></msub><mn>1</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\log_a 1 = 0</annotation></semantics></math>"
     },
     {
      "id": "log-change-of-base",
      "name": "Change of base",
      "latex": "\\log_b x = \\frac{\\log_a x}{\\log_a b}",
+     "note": "Lets a calculator with base 10 or base $e$ evaluate any logarithm.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "logarithm",
-      "change of base"
+      "change of base",
+      "calculator",
+      "base 10",
+      "natural log",
+      "convert base"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mi>b</mi></msub><mi>x</mi><mo>=</mo><mfrac><mrow><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mi>a</mi></msub><mi>x</mi></mrow><mrow><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mi>a</mi></msub><mi>b</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\log_b x = \\frac{\\log_a x}{\\log_a b}</annotation></semantics></math>"
-    },
-    {
-     "id": "log-inverse",
-     "name": "A logarithm and its base cancel",
-     "latex": "a^{\\log_a x} = x \\qquad \\log_a a^x = x",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "logarithm",
-      "inverse"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>a</mi><mrow><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mi>a</mi></msub><mi>x</mi></mrow></msup><mo>=</mo><mi>x</mi><mspace width=\"2em\"/><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mi>a</mi></msub><msup><mi>a</mi><mi>x</mi></msup><mo>=</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">a^{\\log_a x} = x \\qquad \\log_a a^x = x</annotation></semantics></math>"
     }
    ]
   },
   {
-   "id": "sequences-and-series",
-   "title": "Sequences and series",
-   "items": [
-    {
-     "id": "arithmetic-term",
-     "name": "General term of an arithmetic sequence",
-     "latex": "T_n = a + (n-1)d",
-     "note": "$d$ is the common difference.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "arithmetic",
-      "sequence",
-      "term"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>T</mi><mi>n</mi></msub><mo>=</mo><mi>a</mi><mo>+</mo><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mi>d</mi></mrow><annotation encoding=\"application/x-tex\">T_n = a + (n-1)d</annotation></semantics></math>"
-    },
-    {
-     "id": "arithmetic-sum",
-     "name": "Sum of an arithmetic series",
-     "latex": "S_n = \\frac{n}{2}\\left[2a + (n-1)d\\right]",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "arithmetic",
-      "series",
-      "sum"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>S</mi><mi>n</mi></msub><mo>=</mo><mfrac><mi>n</mi><mn>2</mn></mfrac><mrow><mo fence=\"true\">[</mo><mn>2</mn><mi>a</mi><mo>+</mo><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mi>d</mi><mo fence=\"true\">]</mo></mrow></mrow><annotation encoding=\"application/x-tex\">S_n = \\frac{n}{2}\\left[2a + (n-1)d\\right]</annotation></semantics></math>"
-    },
-    {
-     "id": "geometric-term",
-     "name": "General term of a geometric sequence",
-     "latex": "T_n = ar^{n-1}",
-     "note": "$a$ is the first term.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "geometric",
-      "sequence",
-      "term"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>T</mi><mi>n</mi></msub><mo>=</mo><mi>a</mi><msup><mi>r</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">T_n = ar^{n-1}</annotation></semantics></math>"
-    },
-    {
-     "id": "geometric-sum",
-     "name": "Sum of a geometric series",
-     "latex": "S_n = \\frac{a\\left(1 - r^n\\right)}{1 - r}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "geometric",
-      "series",
-      "sum"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>S</mi><mi>n</mi></msub><mo>=</mo><mfrac><mrow><mi>a</mi><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>−</mo><msup><mi>r</mi><mi>n</mi></msup><mo fence=\"true\">)</mo></mrow></mrow><mrow><mn>1</mn><mo>−</mo><mi>r</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">S_n = \\frac{a\\left(1 - r^n\\right)}{1 - r}</annotation></semantics></math>"
-    },
-    {
-     "id": "geometric-sum-infinite",
-     "name": "Sum to infinity of a geometric series",
-     "latex": "S_\\infty = \\frac{a}{1 - r}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "geometric",
-      "series",
-      "infinity"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>S</mi><mi mathvariant=\"normal\">∞</mi></msub><mo>=</mo><mfrac><mi>a</mi><mrow><mn>1</mn><mo>−</mo><mi>r</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">S_\\infty = \\frac{a}{1 - r}</annotation></semantics></math>"
-    }
-   ]
-  },
-  {
-   "id": "sets-and-logic",
-   "title": "Sets and logic",
-   "items": [
-    {
-     "id": "set-natural",
-     "name": "The natural numbers",
-     "latex": "\\mathbb{N} = \\{1, 2, 3, 4, 5, 6, \\ldots\\}",
-     "symbolic": false,
-     "why": "A set of numbers written in blackboard bold: a symbol list, not an expression.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "set",
-      "natural numbers"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"double-struck\">N</mi><mo>=</mo><mo stretchy=\"false\">{</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>2</mn><mo separator=\"true\">,</mo><mn>3</mn><mo separator=\"true\">,</mo><mn>4</mn><mo separator=\"true\">,</mo><mn>5</mn><mo separator=\"true\">,</mo><mn>6</mn><mo separator=\"true\">,</mo><mo>…</mo><mo stretchy=\"false\">}</mo></mrow><annotation encoding=\"application/x-tex\">\\mathbb{N} = \\{1, 2, 3, 4, 5, 6, \\ldots\\}</annotation></semantics></math>"
-    },
-    {
-     "id": "set-integers",
-     "name": "The integers",
-     "latex": "\\mathbb{Z} = \\{\\ldots, -3, -2, -1, 0, 1, 2, 3, \\ldots\\}",
-     "symbolic": false,
-     "why": "A set of numbers written in blackboard bold: a symbol list, not an expression.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "set",
-      "integers"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"double-struck\">Z</mi><mo>=</mo><mo stretchy=\"false\">{</mo><mo>…</mo><mo separator=\"true\">,</mo><mo>−</mo><mn>3</mn><mo separator=\"true\">,</mo><mo>−</mo><mn>2</mn><mo separator=\"true\">,</mo><mo>−</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>2</mn><mo separator=\"true\">,</mo><mn>3</mn><mo separator=\"true\">,</mo><mo>…</mo><mo stretchy=\"false\">}</mo></mrow><annotation encoding=\"application/x-tex\">\\mathbb{Z} = \\{\\ldots, -3, -2, -1, 0, 1, 2, 3, \\ldots\\}</annotation></semantics></math>"
-    }
-   ]
-  },
-  {
-   "id": "calculus",
-   "title": "Calculus",
+   "id": "derivatives-standard",
+   "title": "Derivatives of standard functions",
+   "strand": "functions",
    "items": [
     {
      "id": "derivative-power",
-     "name": "Derivative of a power",
+     "name": "Derivative of a power of x",
      "latex": "\\frac{d}{dx}\\left(x^n\\right) = nx^{n-1}",
+     "note": "Multiply by the index, then lower the index by 1.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "calculus",
       "differentiation",
-      "power"
+      "power",
+      "power rule",
+      "differentiate",
+      "polynomial",
+      "slope",
+      "gradient"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>d</mi><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><mrow><mo fence=\"true\">(</mo><msup><mi>x</mi><mi>n</mi></msup><mo fence=\"true\">)</mo></mrow><mo>=</mo><mi>n</mi><msup><mi>x</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">\\frac{d}{dx}\\left(x^n\\right) = nx^{n-1}</annotation></semantics></math>"
+    },
+    {
+     "id": "derivative-exp",
+     "name": "Derivative of an exponential",
+     "latex": "\\frac{d}{dx}\\left(e^{ax}\\right) = ae^{ax}",
+     "note": "The case $a = 1$ is the one function equal to its own derivative.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "calculus",
+      "differentiation",
+      "exponential",
+      "e to the x",
+      "e^x",
+      "differentiate",
+      "exponential function"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>d</mi><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><mrow><mo fence=\"true\">(</mo><msup><mi>e</mi><mrow><mi>a</mi><mi>x</mi></mrow></msup><mo fence=\"true\">)</mo></mrow><mo>=</mo><mi>a</mi><msup><mi>e</mi><mrow><mi>a</mi><mi>x</mi></mrow></msup></mrow><annotation encoding=\"application/x-tex\">\\frac{d}{dx}\\left(e^{ax}\\right) = ae^{ax}</annotation></semantics></math>"
+    },
+    {
+     "id": "derivative-log",
+     "name": "Derivative of the natural logarithm",
+     "latex": "\\frac{d}{dx}\\left(\\ln x\\right) = \\frac{1}{x}",
+     "note": "Defined for $x > 0$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "calculus",
+      "differentiation",
+      "logarithm",
+      "ln",
+      "differentiate",
+      "natural log"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>d</mi><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><mrow><mo fence=\"true\">(</mo><mi>ln</mi><mo>⁡</mo><mi>x</mi><mo fence=\"true\">)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{d}{dx}\\left(\\ln x\\right) = \\frac{1}{x}</annotation></semantics></math>"
     },
     {
      "id": "derivative-sin",
      "name": "Derivative of sine",
      "latex": "\\frac{d}{dx}\\left(\\sin x\\right) = \\cos x",
+     "note": "The angle must be in radians.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "calculus",
       "differentiation",
-      "sine"
+      "sine",
+      "differentiate",
+      "trigonometric",
+      "radians"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>d</mi><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><mrow><mo fence=\"true\">(</mo><mi>sin</mi><mo>⁡</mo><mi>x</mi><mo fence=\"true\">)</mo></mrow><mo>=</mo><mi>cos</mi><mo>⁡</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">\\frac{d}{dx}\\left(\\sin x\\right) = \\cos x</annotation></semantics></math>"
     },
@@ -1007,108 +825,137 @@
      "id": "derivative-cos",
      "name": "Derivative of cosine",
      "latex": "\\frac{d}{dx}\\left(\\cos x\\right) = -\\sin x",
+     "note": "The angle must be in radians. Note the minus sign.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "calculus",
       "differentiation",
-      "cosine"
+      "cosine",
+      "differentiate",
+      "trigonometric",
+      "radians"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>d</mi><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><mrow><mo fence=\"true\">(</mo><mi>cos</mi><mo>⁡</mo><mi>x</mi><mo fence=\"true\">)</mo></mrow><mo>=</mo><mo>−</mo><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">\\frac{d}{dx}\\left(\\cos x\\right) = -\\sin x</annotation></semantics></math>"
-    },
-    {
-     "id": "derivative-exp",
-     "name": "Derivative of an exponential",
-     "latex": "\\frac{d}{dx}\\left(e^{ax}\\right) = ae^{ax}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "calculus",
-      "differentiation",
-      "exponential"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>d</mi><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><mrow><mo fence=\"true\">(</mo><msup><mi>e</mi><mrow><mi>a</mi><mi>x</mi></mrow></msup><mo fence=\"true\">)</mo></mrow><mo>=</mo><mi>a</mi><msup><mi>e</mi><mrow><mi>a</mi><mi>x</mi></mrow></msup></mrow><annotation encoding=\"application/x-tex\">\\frac{d}{dx}\\left(e^{ax}\\right) = ae^{ax}</annotation></semantics></math>"
-    },
-    {
-     "id": "derivative-log",
-     "name": "Derivative of a logarithm",
-     "latex": "\\frac{d}{dx}\\left(\\ln x\\right) = \\frac{1}{x}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "calculus",
-      "differentiation",
-      "logarithm"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>d</mi><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><mrow><mo fence=\"true\">(</mo><mi>ln</mi><mo>⁡</mo><mi>x</mi><mo fence=\"true\">)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{d}{dx}\\left(\\ln x\\right) = \\frac{1}{x}</annotation></semantics></math>"
-    },
+    }
+   ]
+  },
+  {
+   "id": "differentiation-rules",
+   "title": "Differentiation rules",
+   "strand": "functions",
+   "items": [
     {
      "id": "product-rule",
-     "name": "The product rule",
+     "name": "Product rule",
      "latex": "\\frac{d}{dx}(uv) = u\\frac{dv}{dx} + v\\frac{du}{dx}",
+     "note": "$u$ and $v$ are both functions of $x$. Differentiate one factor at a time and keep the other.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "calculus",
-      "product rule"
+      "product rule",
+      "differentiate",
+      "multiply",
+      "two functions"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>d</mi><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><mo stretchy=\"false\">(</mo><mi>u</mi><mi>v</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>u</mi><mfrac><mrow><mi>d</mi><mi>v</mi></mrow><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><mo>+</mo><mi>v</mi><mfrac><mrow><mi>d</mi><mi>u</mi></mrow><mrow><mi>d</mi><mi>x</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{d}{dx}(uv) = u\\frac{dv}{dx} + v\\frac{du}{dx}</annotation></semantics></math>"
     },
     {
      "id": "quotient-rule",
-     "name": "The quotient rule",
+     "name": "Quotient rule",
      "latex": "\\frac{d}{dx}\\!\\left(\\frac{u}{v}\\right) = \\frac{v\\frac{du}{dx} - u\\frac{dv}{dx}}{v^2}",
+     "note": "The order in the numerator matters. The denominator is $v^2$.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "calculus",
-      "quotient rule"
+      "quotient rule",
+      "differentiate",
+      "divide",
+      "fraction"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>d</mi><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><mtext> ⁣</mtext><mrow><mo fence=\"true\">(</mo><mfrac><mi>u</mi><mi>v</mi></mfrac><mo fence=\"true\">)</mo></mrow><mo>=</mo><mfrac><mrow><mi>v</mi><mfrac><mrow><mi>d</mi><mi>u</mi></mrow><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><mo>−</mo><mi>u</mi><mfrac><mrow><mi>d</mi><mi>v</mi></mrow><mrow><mi>d</mi><mi>x</mi></mrow></mfrac></mrow><msup><mi>v</mi><mn>2</mn></msup></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{d}{dx}\\!\\left(\\frac{u}{v}\\right) = \\frac{v\\frac{du}{dx} - u\\frac{dv}{dx}}{v^2}</annotation></semantics></math>"
     },
     {
      "id": "chain-rule",
-     "name": "The chain rule",
+     "name": "Chain rule",
      "latex": "y = f(u) \\Rightarrow \\frac{dy}{dx} = \\frac{dy}{du}\\cdot\\frac{du}{dx}",
+     "note": "Differentiate the outer function, then multiply by the derivative of the inner one.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "calculus",
-      "chain rule"
+      "chain rule",
+      "composite function",
+      "function of a function",
+      "differentiate",
+      "substitution"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>u</mi><mo stretchy=\"false\">)</mo><mo>⇒</mo><mfrac><mrow><mi>d</mi><mi>y</mi></mrow><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>d</mi><mi>y</mi></mrow><mrow><mi>d</mi><mi>u</mi></mrow></mfrac><mo>⋅</mo><mfrac><mrow><mi>d</mi><mi>u</mi></mrow><mrow><mi>d</mi><mi>x</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">y = f(u) \\Rightarrow \\frac{dy}{dx} = \\frac{dy}{du}\\cdot\\frac{du}{dx}</annotation></semantics></math>"
-    },
+    }
+   ]
+  },
+  {
+   "id": "integration",
+   "title": "Integration",
+   "strand": "functions",
+   "items": [
     {
      "id": "integral-power",
-     "name": "Integral of a power",
+     "name": "Integral of a power of x",
      "latex": "\\int x^n\\,dx = \\frac{x^{n+1}}{n+1}",
+     "note": "Valid for $n \\neq -1$. Add $+c$ for an indefinite integral.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "calculus",
       "integration",
-      "power"
+      "power",
+      "antiderivative",
+      "power rule",
+      "anti-differentiation"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>∫</mo><msup><mi>x</mi><mi>n</mi></msup><mtext> </mtext><mi>d</mi><mi>x</mi><mo>=</mo><mfrac><msup><mi>x</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msup><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\int x^n\\,dx = \\frac{x^{n+1}}{n+1}</annotation></semantics></math>"
+    },
+    {
+     "id": "integral-reciprocal",
+     "name": "Integral of 1 over x",
+     "latex": "\\int \\frac{1}{x}\\,dx = \\ln|x|",
+     "note": "Covers the case $n = -1$ that the power rule leaves out. Add $+c$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "calculus",
+      "integration",
+      "logarithm",
+      "ln",
+      "natural log",
+      "antiderivative",
+      "reciprocal"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>∫</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mtext> </mtext><mi>d</mi><mi>x</mi><mo>=</mo><mi>ln</mi><mo>⁡</mo><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">\\int \\frac{1}{x}\\,dx = \\ln|x|</annotation></semantics></math>"
     },
     {
      "id": "integral-sin",
      "name": "Integral of sine",
      "latex": "\\int \\sin x\\,dx = -\\cos x",
+     "note": "The result has a minus sign. Add $+c$.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "calculus",
       "integration",
-      "sine"
+      "sine",
+      "antiderivative",
+      "trigonometric"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>∫</mo><mi>sin</mi><mo>⁡</mo><mi>x</mi><mtext> </mtext><mi>d</mi><mi>x</mi><mo>=</mo><mo>−</mo><mi>cos</mi><mo>⁡</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">\\int \\sin x\\,dx = -\\cos x</annotation></semantics></math>"
     },
@@ -1116,48 +963,42 @@
      "id": "integral-cos",
      "name": "Integral of cosine",
      "latex": "\\int \\cos x\\,dx = \\sin x",
+     "note": "Add $+c$ for an indefinite integral.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "calculus",
       "integration",
-      "cosine"
+      "cosine",
+      "antiderivative",
+      "trigonometric"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>∫</mo><mi>cos</mi><mo>⁡</mo><mi>x</mi><mtext> </mtext><mi>d</mi><mi>x</mi><mo>=</mo><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">\\int \\cos x\\,dx = \\sin x</annotation></semantics></math>"
-    },
-    {
-     "id": "integral-reciprocal",
-     "name": "Integral of the reciprocal",
-     "latex": "\\int \\frac{1}{x}\\,dx = \\ln|x|",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "calculus",
-      "integration",
-      "logarithm"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>∫</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mtext> </mtext><mi>d</mi><mi>x</mi><mo>=</mo><mi>ln</mi><mo>⁡</mo><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">\\int \\frac{1}{x}\\,dx = \\ln|x|</annotation></semantics></math>"
     },
     {
      "id": "integration-by-parts",
      "name": "Integration by parts",
      "latex": "\\int u\\,dv = uv - \\int v\\,du",
+     "note": "Choose $u$ to be the factor that simplifies when differentiated.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "calculus",
       "integration",
-      "parts"
+      "parts",
+      "product",
+      "antiderivative",
+      "uv"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>∫</mo><mi>u</mi><mtext> </mtext><mi>d</mi><mi>v</mi><mo>=</mo><mi>u</mi><mi>v</mi><mo>−</mo><mo>∫</mo><mi>v</mi><mtext> </mtext><mi>d</mi><mi>u</mi></mrow><annotation encoding=\"application/x-tex\">\\int u\\,dv = uv - \\int v\\,du</annotation></semantics></math>"
     },
     {
      "id": "volume-of-revolution",
-     "name": "Volume of a solid of revolution",
+     "name": "Volume of revolution about the x-axis",
      "latex": "V = \\pi\\int_{a}^{b} y^2\\,dx",
+     "note": "The region under the curve between $x = a$ and $x = b$ is turned once around the $x$-axis.",
      "provision": {
       "sec": "given"
      },
@@ -1165,28 +1006,179 @@
       "calculus",
       "integration",
       "volume",
-      "revolution"
+      "revolution",
+      "solid of revolution",
+      "rotate",
+      "definite integral"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>=</mo><mi>π</mi><msubsup><mo>∫</mo><mi>a</mi><mi>b</mi></msubsup><msup><mi>y</mi><mn>2</mn></msup><mtext> </mtext><mi>d</mi><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">V = \\pi\\int_{a}^{b} y^2\\,dx</annotation></semantics></math>"
     }
    ]
   },
   {
-   "id": "statistics-and-probability",
-   "title": "Statistics and probability",
+   "id": "binomial-distribution",
+   "title": "Counting and the binomial distribution",
+   "strand": "statistics-probability",
+   "items": [
+    {
+     "id": "binomial-coefficient",
+     "name": "Binomial coefficient",
+     "latex": "\\binom{n}{r} = {}^nC_r = C(n,r) = \\frac{n!}{r!\\,(n-r)!}",
+     "symbolic": false,
+     "why": "A binomial coefficient, written \\binom{n}{r} and {}^n C_r: the parser rejects the factorial form.",
+     "note": "The number of ways to choose $r$ items from $n$ when order does not matter.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "binomial",
+      "combination",
+      "coefficient",
+      "combinations",
+      "nCr",
+      "choose",
+      "factorial",
+      "counting"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mrow><mo fence=\"true\">(</mo><mfrac linethickness=\"0px\"><mi>n</mi><mi>r</mi></mfrac><mo fence=\"true\">)</mo></mrow><mo>=</mo><msup><mrow></mrow><mi>n</mi></msup><msub><mi>C</mi><mi>r</mi></msub><mo>=</mo><mi>C</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo separator=\"true\">,</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi>n</mi><mo stretchy=\"false\">!</mo></mrow><mrow><mi>r</mi><mo stretchy=\"false\">!</mo><mtext> </mtext><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">!</mo></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\binom{n}{r} = {}^nC_r = C(n,r) = \\frac{n!}{r!\\,(n-r)!}</annotation></semantics></math>"
+    },
+    {
+     "id": "binomial-probability",
+     "name": "Binomial probability",
+     "latex": "P(X = r) = \\binom{n}{r}p^r q^{n-r}",
+     "note": "$r$ successes in $n$ independent trials, each with success probability $p$ and $q = 1 - p$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "probability",
+      "binomial distribution",
+      "bernoulli trials",
+      "successes",
+      "distribution"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>X</mi><mo>=</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mrow><mo fence=\"true\">(</mo><mfrac linethickness=\"0px\"><mi>n</mi><mi>r</mi></mfrac><mo fence=\"true\">)</mo></mrow><msup><mi>p</mi><mi>r</mi></msup><msup><mi>q</mi><mrow><mi>n</mi><mo>−</mo><mi>r</mi></mrow></msup></mrow><annotation encoding=\"application/x-tex\">P(X = r) = \\binom{n}{r}p^r q^{n-r}</annotation></semantics></math>"
+    },
+    {
+     "id": "binomial-mean",
+     "name": "Binomial mean",
+     "latex": "\\mu = np",
+     "note": "The expected number of successes in $n$ trials.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "probability",
+      "binomial",
+      "mean",
+      "expected value",
+      "expectation",
+      "distribution"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>μ</mi><mo>=</mo><mi>n</mi><mi>p</mi></mrow><annotation encoding=\"application/x-tex\">\\mu = np</annotation></semantics></math>"
+    },
+    {
+     "id": "binomial-standard-deviation",
+     "name": "Binomial standard deviation",
+     "latex": "\\sigma = \\sqrt{npq}",
+     "note": "Here $q = 1 - p$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "probability",
+      "binomial",
+      "standard deviation",
+      "spread",
+      "distribution",
+      "variance"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>σ</mi><mo>=</mo><msqrt><mrow><mi>n</mi><mi>p</mi><mi>q</mi></mrow></msqrt></mrow><annotation encoding=\"application/x-tex\">\\sigma = \\sqrt{npq}</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "poisson-distribution",
+   "title": "Poisson distribution",
+   "strand": "statistics-probability",
+   "items": [
+    {
+     "id": "poisson-probability",
+     "name": "Poisson probability",
+     "latex": "P(X = r) = \\frac{e^{-\\lambda}\\lambda^r}{r!}",
+     "note": "$\\lambda$ is the average number of events per interval and $r$ is the number observed.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "probability",
+      "Poisson distribution",
+      "events",
+      "rate",
+      "distribution",
+      "random events"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>X</mi><mo>=</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><msup><mi>e</mi><mrow><mo>−</mo><mi>λ</mi></mrow></msup><msup><mi>λ</mi><mi>r</mi></msup></mrow><mrow><mi>r</mi><mo stretchy=\"false\">!</mo></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">P(X = r) = \\frac{e^{-\\lambda}\\lambda^r}{r!}</annotation></semantics></math>"
+    },
+    {
+     "id": "poisson-mean",
+     "name": "Poisson mean",
+     "latex": "\\mu = \\lambda",
+     "note": "Equal to the rate parameter $\\lambda$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "probability",
+      "Poisson",
+      "mean",
+      "expected value",
+      "expectation",
+      "distribution"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>μ</mi><mo>=</mo><mi>λ</mi></mrow><annotation encoding=\"application/x-tex\">\\mu = \\lambda</annotation></semantics></math>"
+    },
+    {
+     "id": "poisson-standard-deviation",
+     "name": "Poisson standard deviation",
+     "latex": "\\sigma = \\sqrt{\\lambda}",
+     "note": "The variance equals the mean, so $\\sigma^2 = \\lambda$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "probability",
+      "Poisson",
+      "standard deviation",
+      "spread",
+      "distribution",
+      "variance"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>σ</mi><mo>=</mo><msqrt><mi>λ</mi></msqrt></mrow><annotation encoding=\"application/x-tex\">\\sigma = \\sqrt{\\lambda}</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "mean-and-spread",
+   "title": "Mean and standard deviation",
+   "strand": "statistics-probability",
    "items": [
     {
      "id": "mean-list",
-     "name": "Mean of a list of numbers",
+     "name": "Mean of a list of values",
      "latex": "\\mu = \\frac{\\sum x}{n}",
      "symbolic": false,
      "why": "A \\sum with no limits: the parser only reads a sum with explicit bounds, and the sheet prints it this way.",
+     "note": "Add the values and divide by how many there are.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "statistics",
-      "mean"
+      "mean",
+      "average",
+      "x bar",
+      "sum"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>μ</mi><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\mu = \\frac{\\sum x}{n}</annotation></semantics></math>"
     },
@@ -1196,28 +1188,37 @@
      "latex": "\\mu = \\frac{\\sum fx}{\\sum f}",
      "symbolic": false,
      "why": "A \\sum with no limits: the parser only reads a sum with explicit bounds, and the sheet prints it this way.",
+     "note": "$f$ is the frequency of the value $x$.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "statistics",
       "mean",
-      "frequency table"
+      "frequency table",
+      "average",
+      "grouped data",
+      "weighted mean"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>μ</mi><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>f</mi><mi>x</mi></mrow><mrow><mo>∑</mo><mi>f</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\mu = \\frac{\\sum fx}{\\sum f}</annotation></semantics></math>"
     },
     {
      "id": "standard-deviation-list",
-     "name": "Standard deviation of a list of numbers",
+     "name": "Standard deviation of a list",
      "latex": "\\sigma = \\sqrt{\\frac{\\sum (x - \\mu)^2}{n}}",
      "symbolic": false,
      "why": "A \\sum with no limits: the parser only reads a sum with explicit bounds, and the sheet prints it this way.",
+     "note": "Divide by $n$ when the data is the whole population.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "statistics",
-      "standard deviation"
+      "standard deviation",
+      "spread",
+      "sigma",
+      "population",
+      "variance"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>σ</mi><mo>=</mo><msqrt><mfrac><mrow><mo>∑</mo><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mi>μ</mi><msup><mo stretchy=\"false\">)</mo><mn>2</mn></msup></mrow><mi>n</mi></mfrac></msqrt></mrow><annotation encoding=\"application/x-tex\">\\sigma = \\sqrt{\\frac{\\sum (x - \\mu)^2}{n}}</annotation></semantics></math>"
     },
@@ -1227,197 +1228,649 @@
      "latex": "\\sigma = \\sqrt{\\frac{\\sum f(x - \\mu)^2}{\\sum f}}",
      "symbolic": false,
      "why": "A \\sum with no limits: the parser only reads a sum with explicit bounds, and the sheet prints it this way.",
+     "note": "$f$ is the frequency of the value $x$.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "statistics",
       "standard deviation",
-      "frequency table"
+      "frequency table",
+      "spread",
+      "sigma",
+      "grouped data",
+      "variance"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>σ</mi><mo>=</mo><msqrt><mfrac><mrow><mo>∑</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mi>μ</mi><msup><mo stretchy=\"false\">)</mo><mn>2</mn></msup></mrow><mrow><mo>∑</mo><mi>f</mi></mrow></mfrac></msqrt></mrow><annotation encoding=\"application/x-tex\">\\sigma = \\sqrt{\\frac{\\sum f(x - \\mu)^2}{\\sum f}}</annotation></semantics></math>"
     },
     {
-     "id": "binomial-probability",
-     "name": "Binomial distribution",
-     "latex": "P(X = r) = \\binom{n}{r}p^r q^{n-r}",
-     "note": "For $r = 0, \\ldots, n$.",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "probability",
-      "binomial distribution"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>X</mi><mo>=</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mrow><mo fence=\"true\">(</mo><mfrac linethickness=\"0px\"><mi>n</mi><mi>r</mi></mfrac><mo fence=\"true\">)</mo></mrow><msup><mi>p</mi><mi>r</mi></msup><msup><mi>q</mi><mrow><mi>n</mi><mo>−</mo><mi>r</mi></mrow></msup></mrow><annotation encoding=\"application/x-tex\">P(X = r) = \\binom{n}{r}p^r q^{n-r}</annotation></semantics></math>"
-    },
-    {
-     "id": "binomial-mean",
-     "name": "Mean of a binomial distribution",
-     "latex": "\\mu = np",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "probability",
-      "binomial",
-      "mean"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>μ</mi><mo>=</mo><mi>n</mi><mi>p</mi></mrow><annotation encoding=\"application/x-tex\">\\mu = np</annotation></semantics></math>"
-    },
-    {
-     "id": "binomial-standard-deviation",
-     "name": "Standard deviation of a binomial distribution",
-     "latex": "\\sigma = \\sqrt{npq}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "probability",
-      "binomial",
-      "standard deviation"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>σ</mi><mo>=</mo><msqrt><mrow><mi>n</mi><mi>p</mi><mi>q</mi></mrow></msqrt></mrow><annotation encoding=\"application/x-tex\">\\sigma = \\sqrt{npq}</annotation></semantics></math>"
-    },
-    {
-     "id": "poisson-probability",
-     "name": "Poisson distribution",
-     "latex": "P(X = r) = \\frac{e^{-\\lambda}\\lambda^r}{r!}",
-     "note": "For $r = 0, 1, 2, \\ldots$",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "probability",
-      "Poisson distribution"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>X</mi><mo>=</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><msup><mi>e</mi><mrow><mo>−</mo><mi>λ</mi></mrow></msup><msup><mi>λ</mi><mi>r</mi></msup></mrow><mrow><mi>r</mi><mo stretchy=\"false\">!</mo></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">P(X = r) = \\frac{e^{-\\lambda}\\lambda^r}{r!}</annotation></semantics></math>"
-    },
-    {
-     "id": "poisson-mean",
-     "name": "Mean of a Poisson distribution",
-     "latex": "\\mu = \\lambda",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "probability",
-      "Poisson",
-      "mean"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>μ</mi><mo>=</mo><mi>λ</mi></mrow><annotation encoding=\"application/x-tex\">\\mu = \\lambda</annotation></semantics></math>"
-    },
-    {
-     "id": "poisson-standard-deviation",
-     "name": "Standard deviation of a Poisson distribution",
-     "latex": "\\sigma = \\sqrt{\\lambda}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "probability",
-      "Poisson",
-      "standard deviation"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>σ</mi><mo>=</mo><msqrt><mi>λ</mi></msqrt></mrow><annotation encoding=\"application/x-tex\">\\sigma = \\sqrt{\\lambda}</annotation></semantics></math>"
-    },
-    {
-     "id": "normal-density",
-     "name": "The normal distribution",
-     "latex": "f(X) = \\frac{1}{\\sigma\\sqrt{2\\pi}}\\,e^{-\\frac{(X-\\mu)^2}{2\\sigma^2}}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "probability",
-      "normal distribution"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mn>1</mn><mrow><mi>σ</mi><msqrt><mrow><mn>2</mn><mi>π</mi></mrow></msqrt></mrow></mfrac><mtext> </mtext><msup><mi>e</mi><mrow><mo>−</mo><mfrac><mrow><mo stretchy=\"false\">(</mo><mi>X</mi><mo>−</mo><mi>μ</mi><msup><mo stretchy=\"false\">)</mo><mn>2</mn></msup></mrow><mrow><mn>2</mn><msup><mi>σ</mi><mn>2</mn></msup></mrow></mfrac></mrow></msup></mrow><annotation encoding=\"application/x-tex\">f(X) = \\frac{1}{\\sigma\\sqrt{2\\pi}}\\,e^{-\\frac{(X-\\mu)^2}{2\\sigma^2}}</annotation></semantics></math>"
-    },
-    {
-     "id": "standard-normal-density",
-     "name": "The standard normal distribution",
-     "latex": "f(Z) = \\frac{1}{\\sqrt{2\\pi}}\\,e^{-\\frac{Z^2}{2}}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "probability",
-      "standard normal"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>Z</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mn>1</mn><msqrt><mrow><mn>2</mn><mi>π</mi></mrow></msqrt></mfrac><mtext> </mtext><msup><mi>e</mi><mrow><mo>−</mo><mfrac><msup><mi>Z</mi><mn>2</mn></msup><mn>2</mn></mfrac></mrow></msup></mrow><annotation encoding=\"application/x-tex\">f(Z) = \\frac{1}{\\sqrt{2\\pi}}\\,e^{-\\frac{Z^2}{2}}</annotation></semantics></math>"
-    },
-    {
-     "id": "standardising-formula",
-     "name": "The standardising formula",
-     "latex": "z = \\frac{x - \\mu}{\\sigma}",
-     "provision": {
-      "sec": "given"
-     },
-     "keywords": [
-      "probability",
-      "z-score",
-      "standardise"
-     ],
-     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>z</mi><mo>=</mo><mfrac><mrow><mi>x</mi><mo>−</mo><mi>μ</mi></mrow><mi>σ</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">z = \\frac{x - \\mu}{\\sigma}</annotation></semantics></math>"
-    },
-    {
      "id": "sample-standard-deviation",
-     "name": "Estimate of population standard deviation from a sample",
+     "name": "Sample standard deviation",
      "latex": "s = \\sqrt{\\frac{\\sum (x - \\bar{x})^2}{n-1}}",
      "symbolic": false,
      "why": "A \\sum with no limits: the parser only reads a sum with explicit bounds, and the sheet prints it this way.",
+     "note": "Divide by $n - 1$ when estimating a population value from a sample.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "statistics",
       "sample",
-      "standard deviation"
+      "standard deviation",
+      "estimate",
+      "n minus 1",
+      "unbiased",
+      "spread",
+      "variance"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>s</mi><mo>=</mo><msqrt><mfrac><mrow><mo>∑</mo><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mover accent=\"true\"><mi>x</mi><mo>ˉ</mo></mover><msup><mo stretchy=\"false\">)</mo><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac></msqrt></mrow><annotation encoding=\"application/x-tex\">s = \\sqrt{\\frac{\\sum (x - \\bar{x})^2}{n-1}}</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "normal-distribution",
+   "title": "Normal distribution",
+   "strand": "statistics-probability",
+   "items": [
+    {
+     "id": "normal-density",
+     "name": "Normal density function",
+     "latex": "f(X) = \\frac{1}{\\sigma\\sqrt{2\\pi}}\\,e^{-\\frac{(X-\\mu)^2}{2\\sigma^2}}",
+     "note": "A bell curve centred at $\\mu$ with spread $\\sigma$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "probability",
+      "normal distribution",
+      "bell curve",
+      "gaussian",
+      "probability density"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mn>1</mn><mrow><mi>σ</mi><msqrt><mrow><mn>2</mn><mi>π</mi></mrow></msqrt></mrow></mfrac><mtext> </mtext><msup><mi>e</mi><mrow><mo>−</mo><mfrac><mrow><mo stretchy=\"false\">(</mo><mi>X</mi><mo>−</mo><mi>μ</mi><msup><mo stretchy=\"false\">)</mo><mn>2</mn></msup></mrow><mrow><mn>2</mn><msup><mi>σ</mi><mn>2</mn></msup></mrow></mfrac></mrow></msup></mrow><annotation encoding=\"application/x-tex\">f(X) = \\frac{1}{\\sigma\\sqrt{2\\pi}}\\,e^{-\\frac{(X-\\mu)^2}{2\\sigma^2}}</annotation></semantics></math>"
     },
     {
+     "id": "standard-normal-density",
+     "name": "Standard normal density",
+     "latex": "f(Z) = \\frac{1}{\\sqrt{2\\pi}}\\,e^{-\\frac{Z^2}{2}}",
+     "note": "The case $\\mu = 0$ and $\\sigma = 1$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "probability",
+      "standard normal",
+      "bell curve",
+      "gaussian",
+      "probability density"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>Z</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mn>1</mn><msqrt><mrow><mn>2</mn><mi>π</mi></mrow></msqrt></mfrac><mtext> </mtext><msup><mi>e</mi><mrow><mo>−</mo><mfrac><msup><mi>Z</mi><mn>2</mn></msup><mn>2</mn></mfrac></mrow></msup></mrow><annotation encoding=\"application/x-tex\">f(Z) = \\frac{1}{\\sqrt{2\\pi}}\\,e^{-\\frac{Z^2}{2}}</annotation></semantics></math>"
+    },
+    {
+     "id": "standardising-formula",
+     "name": "Standardising a value",
+     "latex": "z = \\frac{x - \\mu}{\\sigma}",
+     "note": "Gives the number of standard deviations $x$ lies from the mean, so a standard normal table can be used.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "probability",
+      "z-score",
+      "standardise",
+      "z score",
+      "normal table",
+      "standard score"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>z</mi><mo>=</mo><mfrac><mrow><mi>x</mi><mo>−</mo><mi>μ</mi></mrow><mi>σ</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">z = \\frac{x - \\mu}{\\sigma}</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "sampling-and-tests",
+   "title": "Sampling and hypothesis tests",
+   "strand": "statistics-probability",
+   "items": [
+    {
      "id": "standard-error-mean",
-     "name": "Standard error of the mean",
+     "name": "Standard error of a sample mean",
      "latex": "\\sigma_{\\bar{X}} = \\frac{\\sigma}{\\sqrt{n}}",
+     "note": "How far sample means of size $n$ typically lie from $\\mu$.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "statistics",
       "standard error",
-      "mean"
+      "mean",
+      "sampling distribution",
+      "margin of error",
+      "sigma over root n"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>σ</mi><mover accent=\"true\"><mi>X</mi><mo>ˉ</mo></mover></msub><mo>=</mo><mfrac><mi>σ</mi><msqrt><mi>n</mi></msqrt></mfrac></mrow><annotation encoding=\"application/x-tex\">\\sigma_{\\bar{X}} = \\frac{\\sigma}{\\sqrt{n}}</annotation></semantics></math>"
     },
     {
      "id": "standard-error-proportion",
-     "name": "Standard error of the proportion",
+     "name": "Standard error of a sample proportion",
      "latex": "\\sigma_{\\hat{P}} = \\sqrt{\\frac{p(1-p)}{n}}",
+     "note": "$p$ is the population proportion and $n$ the sample size.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "statistics",
       "standard error",
-      "proportion"
+      "proportion",
+      "sampling distribution",
+      "margin of error",
+      "confidence interval"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>σ</mi><mover accent=\"true\"><mi>P</mi><mo>^</mo></mover></msub><mo>=</mo><msqrt><mfrac><mrow><mi>p</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy=\"false\">)</mo></mrow><mi>n</mi></mfrac></msqrt></mrow><annotation encoding=\"application/x-tex\">\\sigma_{\\hat{P}} = \\sqrt{\\frac{p(1-p)}{n}}</annotation></semantics></math>"
     },
     {
      "id": "one-sample-z-test",
-     "name": "One-sample z-test",
+     "name": "One-sample z-test statistic",
      "latex": "z = \\frac{\\bar{x} - \\mu}{\\sigma/\\sqrt{n}}",
+     "note": "Compares a sample mean $\\bar{x}$ with a claimed mean $\\mu$ when $\\sigma$ is known.",
      "provision": {
       "sec": "given"
      },
      "keywords": [
       "statistics",
       "hypothesis test",
-      "z-test"
+      "z-test",
+      "significance test",
+      "test statistic",
+      "critical value",
+      "p-value"
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>z</mi><mo>=</mo><mfrac><mrow><mover accent=\"true\"><mi>x</mi><mo>ˉ</mo></mover><mo>−</mo><mi>μ</mi></mrow><mrow><mi>σ</mi><mi mathvariant=\"normal\">/</mi><msqrt><mi>n</mi></msqrt></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">z = \\frac{\\bar{x} - \\mu}{\\sigma/\\sqrt{n}}</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "arcs-and-sectors",
+   "title": "Arcs and sectors",
+   "strand": "geometry-trigonometry",
+   "items": [
+    {
+     "id": "arc-length-degrees",
+     "name": "Arc length, angle in degrees",
+     "latex": "l = 2\\pi r\\left(\\frac{\\theta}{360^\\circ}\\right)",
+     "note": "The arc is the fraction $\\theta / 360^\\circ$ of the full circumference.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "arc",
+      "sector",
+      "degrees",
+      "length",
+      "circle",
+      "part of circumference"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>l</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi><mrow><mo fence=\"true\">(</mo><mfrac><mi>θ</mi><msup><mn>360</mn><mo>∘</mo></msup></mfrac><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">l = 2\\pi r\\left(\\frac{\\theta}{360^\\circ}\\right)</annotation></semantics></math>"
+    },
+    {
+     "id": "sector-area-degrees",
+     "name": "Sector area, angle in degrees",
+     "latex": "A = \\pi r^2\\left(\\frac{\\theta}{360^\\circ}\\right)",
+     "note": "The sector is the same fraction of the full circle's area.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "sector",
+      "arc",
+      "degrees",
+      "area",
+      "circle",
+      "slice",
+      "part of area"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mrow><mo fence=\"true\">(</mo><mfrac><mi>θ</mi><msup><mn>360</mn><mo>∘</mo></msup></mfrac><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">A = \\pi r^2\\left(\\frac{\\theta}{360^\\circ}\\right)</annotation></semantics></math>"
+    },
+    {
+     "id": "arc-length-radians",
+     "name": "Arc length, angle in radians",
+     "latex": "l = r\\theta",
+     "note": "Needs $\\theta$ in radians. This is what makes radians convenient.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "arc",
+      "sector",
+      "radians",
+      "length",
+      "circle",
+      "radian measure"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>l</mi><mo>=</mo><mi>r</mi><mi>θ</mi></mrow><annotation encoding=\"application/x-tex\">l = r\\theta</annotation></semantics></math>"
+    },
+    {
+     "id": "sector-area-radians",
+     "name": "Sector area, angle in radians",
+     "latex": "A = \\tfrac{1}{2}r^2\\theta",
+     "note": "Needs $\\theta$ in radians.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "sector",
+      "arc",
+      "radians",
+      "area",
+      "circle",
+      "slice",
+      "radian measure"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><msup><mi>r</mi><mn>2</mn></msup><mi>θ</mi></mrow><annotation encoding=\"application/x-tex\">A = \\tfrac{1}{2}r^2\\theta</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "triangle-rules-and-areas",
+   "title": "Triangle rules and areas",
+   "strand": "geometry-trigonometry",
+   "items": [
+    {
+     "id": "sine-rule",
+     "name": "Sine rule",
+     "latex": "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}",
+     "note": "Use it when a side and its opposite angle are known. Side $a$ is opposite angle $A$, and so on.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "sine rule",
+      "triangle",
+      "solve triangle",
+      "non-right triangle",
+      "ambiguous case"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>a</mi><mrow><mi>sin</mi><mo>⁡</mo><mi>A</mi></mrow></mfrac><mo>=</mo><mfrac><mi>b</mi><mrow><mi>sin</mi><mo>⁡</mo><mi>B</mi></mrow></mfrac><mo>=</mo><mfrac><mi>c</mi><mrow><mi>sin</mi><mo>⁡</mo><mi>C</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}</annotation></semantics></math>"
+    },
+    {
+     "id": "cosine-rule",
+     "name": "Cosine rule",
+     "latex": "a^2 = b^2 + c^2 - 2bc\\cos A",
+     "note": "Use it for two sides and the included angle, or for three sides. The same pattern gives $b^2$ and $c^2$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "cosine rule",
+      "triangle",
+      "solve triangle",
+      "non-right triangle",
+      "three sides"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>+</mo><msup><mi>c</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>b</mi><mi>c</mi><mi>cos</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">a^2 = b^2 + c^2 - 2bc\\cos A</annotation></semantics></math>"
+    },
+    {
+     "id": "triangle-area-sine",
+     "name": "Triangle area from two sides and angle",
+     "latex": "A = \\tfrac{1}{2}ab\\sin C",
+     "note": "The angle $C$ must be the one between sides $a$ and $b$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "triangle",
+      "area",
+      "sine",
+      "included angle",
+      "trigonometry",
+      "half ab sin C"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mi>a</mi><mi>b</mi><mi>sin</mi><mo>⁡</mo><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">A = \\tfrac{1}{2}ab\\sin C</annotation></semantics></math>"
+    },
+    {
+     "id": "triangle-heron",
+     "name": "Heron's formula",
+     "latex": "A = \\sqrt{s(s-a)(s-b)(s-c)}",
+     "note": "Gives the area from three sides, with semi-perimeter $s = \\dfrac{a+b+c}{2}$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "triangle",
+      "area",
+      "Heron",
+      "hero",
+      "three sides",
+      "semi-perimeter"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><msqrt><mrow><mi>s</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo>−</mo><mi>a</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mi>s</mi><mo>−</mo><mi>b</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mi>s</mi><mo>−</mo><mi>c</mi><mo stretchy=\"false\">)</mo></mrow></msqrt></mrow><annotation encoding=\"application/x-tex\">A = \\sqrt{s(s-a)(s-b)(s-c)}</annotation></semantics></math>"
+    },
+    {
+     "id": "parallelogram-area-sine",
+     "name": "Parallelogram area from two sides and angle",
+     "latex": "A = ab\\sin C",
+     "note": "Twice the area of the triangle with the same two sides and angle.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "parallelogram",
+      "area",
+      "sine",
+      "included angle",
+      "trigonometry",
+      "ab sin C"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mi>a</mi><mi>b</mi><mi>sin</mi><mo>⁡</mo><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">A = ab\\sin C</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "basic-identities",
+   "title": "Basic trigonometric identities",
+   "strand": "geometry-trigonometry",
+   "items": [
+    {
+     "id": "tan-definition",
+     "name": "Tangent from sine and cosine",
+     "latex": "\\tan A = \\frac{\\sin A}{\\cos A}",
+     "note": "Undefined where $\\cos A = 0$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "tan",
+      "sine",
+      "cosine",
+      "ratio",
+      "quotient identity"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>tan</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mi>A</mi></mrow><mrow><mi>cos</mi><mo>⁡</mo><mi>A</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\tan A = \\frac{\\sin A}{\\cos A}</annotation></semantics></math>"
+    },
+    {
+     "id": "pythagoras-identity",
+     "name": "Pythagorean identity",
+     "latex": "\\cos^2 A + \\sin^2 A = 1",
+     "note": "True for every angle $A$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "identity",
+      "trigonometry",
+      "pythagoras",
+      "sin squared plus cos squared",
+      "unit circle"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mrow><mi>cos</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>A</mi><mo>+</mo><msup><mrow><mi>sin</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>A</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\cos^2 A + \\sin^2 A = 1</annotation></semantics></math>"
+    },
+    {
+     "id": "sec-squared-identity",
+     "name": "Secant squared identity",
+     "latex": "\\sec^2 A = 1 + \\tan^2 A",
+     "note": "Divide the Pythagorean identity by $\\cos^2 A$ to get it.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "identity",
+      "sec",
+      "tan",
+      "tan squared plus one",
+      "pythagorean identity"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mrow><mi>sec</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>A</mi><mo>=</mo><mn>1</mn><mo>+</mo><msup><mrow><mi>tan</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">\\sec^2 A = 1 + \\tan^2 A</annotation></semantics></math>"
+    },
+    {
+     "id": "sec-cosec-cot",
+     "name": "Secant, cosecant and cotangent",
+     "latex": "\\sec A = \\frac{1}{\\cos A} \\qquad \\operatorname{cosec} A = \\frac{1}{\\sin A} \\qquad \\cot A = \\frac{1}{\\tan A}",
+     "note": "Each is the reciprocal of cosine, sine and tangent respectively.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "sec",
+      "cosec",
+      "cot",
+      "reciprocal functions",
+      "csc"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sec</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mi>cos</mi><mo>⁡</mo><mi>A</mi></mrow></mfrac><mspace width=\"2em\"/><mi mathvariant=\"normal\">cosec</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mi>sin</mi><mo>⁡</mo><mi>A</mi></mrow></mfrac><mspace width=\"2em\"/><mi>cot</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mi>tan</mi><mo>⁡</mo><mi>A</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\sec A = \\frac{1}{\\cos A} \\qquad \\operatorname{cosec} A = \\frac{1}{\\sin A} \\qquad \\cot A = \\frac{1}{\\tan A}</annotation></semantics></math>"
+    },
+    {
+     "id": "cos-negative-angle",
+     "name": "Cosine of a negative angle",
+     "latex": "\\cos(-A) = \\cos A",
+     "note": "Cosine is even: the sign of the angle does not matter.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "cosine",
+      "even",
+      "negative angle",
+      "even function",
+      "symmetry"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mo>−</mo><mi>A</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>cos</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">\\cos(-A) = \\cos A</annotation></semantics></math>"
+    },
+    {
+     "id": "sin-negative-angle",
+     "name": "Sine of a negative angle",
+     "latex": "\\sin(-A) = -\\sin A",
+     "note": "Sine is odd: the sign of the angle carries through.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "sine",
+      "odd",
+      "negative angle",
+      "odd function",
+      "symmetry"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mo>−</mo><mi>A</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mo>−</mo><mi>sin</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">\\sin(-A) = -\\sin A</annotation></semantics></math>"
+    },
+    {
+     "id": "tan-negative-angle",
+     "name": "Tangent of a negative angle",
+     "latex": "\\tan(-A) = -\\tan A",
+     "note": "Tangent is odd, like sine.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "tangent",
+      "odd",
+      "negative angle",
+      "odd function",
+      "symmetry"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>tan</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mo>−</mo><mi>A</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mo>−</mo><mi>tan</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">\\tan(-A) = -\\tan A</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "sum-and-difference",
+   "title": "Sum and difference formulae",
+   "strand": "geometry-trigonometry",
+   "items": [
+    {
+     "id": "sin-sum",
+     "name": "Sine of a sum",
+     "latex": "\\sin(A+B) = \\sin A\\cos B + \\cos A\\sin B",
+     "note": "The signs match on both sides.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "addition formula",
+      "sine",
+      "compound angle"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>sin</mi><mo>⁡</mo><mi>A</mi><mi>cos</mi><mo>⁡</mo><mi>B</mi><mo>+</mo><mi>cos</mi><mo>⁡</mo><mi>A</mi><mi>sin</mi><mo>⁡</mo><mi>B</mi></mrow><annotation encoding=\"application/x-tex\">\\sin(A+B) = \\sin A\\cos B + \\cos A\\sin B</annotation></semantics></math>"
+    },
+    {
+     "id": "sin-difference",
+     "name": "Sine of a difference",
+     "latex": "\\sin(A-B) = \\sin A\\cos B - \\cos A\\sin B",
+     "note": "The signs match on both sides.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "addition formula",
+      "sine",
+      "compound angle",
+      "subtraction formula"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>A</mi><mo>−</mo><mi>B</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>sin</mi><mo>⁡</mo><mi>A</mi><mi>cos</mi><mo>⁡</mo><mi>B</mi><mo>−</mo><mi>cos</mi><mo>⁡</mo><mi>A</mi><mi>sin</mi><mo>⁡</mo><mi>B</mi></mrow><annotation encoding=\"application/x-tex\">\\sin(A-B) = \\sin A\\cos B - \\cos A\\sin B</annotation></semantics></math>"
+    },
+    {
+     "id": "cos-sum",
+     "name": "Cosine of a sum",
+     "latex": "\\cos(A+B) = \\cos A\\cos B - \\sin A\\sin B",
+     "note": "The sign between the products is opposite to the sign in the bracket.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "addition formula",
+      "cosine",
+      "compound angle"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>cos</mi><mo>⁡</mo><mi>A</mi><mi>cos</mi><mo>⁡</mo><mi>B</mi><mo>−</mo><mi>sin</mi><mo>⁡</mo><mi>A</mi><mi>sin</mi><mo>⁡</mo><mi>B</mi></mrow><annotation encoding=\"application/x-tex\">\\cos(A+B) = \\cos A\\cos B - \\sin A\\sin B</annotation></semantics></math>"
+    },
+    {
+     "id": "cos-difference",
+     "name": "Cosine of a difference",
+     "latex": "\\cos(A-B) = \\cos A\\cos B + \\sin A\\sin B",
+     "note": "The sign between the products is opposite to the sign in the bracket.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "addition formula",
+      "cosine",
+      "compound angle",
+      "subtraction formula"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>A</mi><mo>−</mo><mi>B</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>cos</mi><mo>⁡</mo><mi>A</mi><mi>cos</mi><mo>⁡</mo><mi>B</mi><mo>+</mo><mi>sin</mi><mo>⁡</mo><mi>A</mi><mi>sin</mi><mo>⁡</mo><mi>B</mi></mrow><annotation encoding=\"application/x-tex\">\\cos(A-B) = \\cos A\\cos B + \\sin A\\sin B</annotation></semantics></math>"
+    },
+    {
+     "id": "tan-sum",
+     "name": "Tangent of a sum",
+     "latex": "\\tan(A+B) = \\frac{\\tan A + \\tan B}{1 - \\tan A\\tan B}",
+     "note": "The denominator has the opposite sign to the bracket.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "addition formula",
+      "tangent",
+      "compound angle"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>tan</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi>tan</mi><mo>⁡</mo><mi>A</mi><mo>+</mo><mi>tan</mi><mo>⁡</mo><mi>B</mi></mrow><mrow><mn>1</mn><mo>−</mo><mi>tan</mi><mo>⁡</mo><mi>A</mi><mi>tan</mi><mo>⁡</mo><mi>B</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\tan(A+B) = \\frac{\\tan A + \\tan B}{1 - \\tan A\\tan B}</annotation></semantics></math>"
+    },
+    {
+     "id": "tan-difference",
+     "name": "Tangent of a difference",
+     "latex": "\\tan(A-B) = \\frac{\\tan A - \\tan B}{1 + \\tan A\\tan B}",
+     "note": "The denominator has the opposite sign to the bracket.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "addition formula",
+      "tangent",
+      "compound angle",
+      "subtraction formula"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>tan</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>A</mi><mo>−</mo><mi>B</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi>tan</mi><mo>⁡</mo><mi>A</mi><mo>−</mo><mi>tan</mi><mo>⁡</mo><mi>B</mi></mrow><mrow><mn>1</mn><mo>+</mo><mi>tan</mi><mo>⁡</mo><mi>A</mi><mi>tan</mi><mo>⁡</mo><mi>B</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\tan(A-B) = \\frac{\\tan A - \\tan B}{1 + \\tan A\\tan B}</annotation></semantics></math>"
+    }
+   ]
+  },
+  {
+   "id": "double-angle",
+   "title": "Double-angle formulae",
+   "strand": "geometry-trigonometry",
+   "items": [
+    {
+     "id": "sin-double",
+     "name": "Sine of a double angle",
+     "latex": "\\sin 2A = 2\\sin A\\cos A",
+     "note": "The sum formula with $B = A$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "double angle",
+      "sine",
+      "2A"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mn>2</mn><mi>A</mi><mo>=</mo><mn>2</mn><mi>sin</mi><mo>⁡</mo><mi>A</mi><mi>cos</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">\\sin 2A = 2\\sin A\\cos A</annotation></semantics></math>"
+    },
+    {
+     "id": "cos-double",
+     "name": "Cosine of a double angle",
+     "latex": "\\cos 2A = \\cos^2 A - \\sin^2 A",
+     "note": "Also $2\\cos^2 A - 1$ and $1 - 2\\sin^2 A$, using $\\cos^2 A + \\sin^2 A = 1$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "double angle",
+      "cosine",
+      "2A"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mn>2</mn><mi>A</mi><mo>=</mo><msup><mrow><mi>cos</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>A</mi><mo>−</mo><msup><mrow><mi>sin</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">\\cos 2A = \\cos^2 A - \\sin^2 A</annotation></semantics></math>"
+    },
+    {
+     "id": "tan-double",
+     "name": "Tangent of a double angle",
+     "latex": "\\tan 2A = \\frac{2\\tan A}{1 - \\tan^2 A}",
+     "note": "Undefined when $\\tan A = \\pm 1$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "double angle",
+      "tangent",
+      "2A"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>tan</mi><mo>⁡</mo><mn>2</mn><mi>A</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mi>tan</mi><mo>⁡</mo><mi>A</mi></mrow><mrow><mn>1</mn><mo>−</mo><msup><mrow><mi>tan</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>A</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\tan 2A = \\frac{2\\tan A}{1 - \\tan^2 A}</annotation></semantics></math>"
+    },
+    {
+     "id": "sin-squared-half-angle",
+     "name": "Sine squared from the double angle",
+     "latex": "\\sin^2 A = \\tfrac{1}{2}\\left(1 - \\cos 2A\\right)",
+     "note": "A rearrangement of $\\cos 2A = 1 - 2\\sin^2 A$. Useful for integrating $\\sin^2 A$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "half angle",
+      "sine squared",
+      "power reduction",
+      "integrate sin squared"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mrow><mi>sin</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>A</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>−</mo><mi>cos</mi><mo>⁡</mo><mn>2</mn><mi>A</mi><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">\\sin^2 A = \\tfrac{1}{2}\\left(1 - \\cos 2A\\right)</annotation></semantics></math>"
+    },
+    {
+     "id": "cos-squared-half-angle",
+     "name": "Cosine squared from the double angle",
+     "latex": "\\cos^2 A = \\tfrac{1}{2}\\left(1 + \\cos 2A\\right)",
+     "note": "A rearrangement of $\\cos 2A = 2\\cos^2 A - 1$. Useful for integrating $\\cos^2 A$.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "half angle",
+      "cosine squared",
+      "power reduction",
+      "integrate cos squared"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mrow><mi>cos</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>A</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>+</mo><mi>cos</mi><mo>⁡</mo><mn>2</mn><mi>A</mi><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">\\cos^2 A = \\tfrac{1}{2}\\left(1 + \\cos 2A\\right)</annotation></semantics></math>"
     }
    ]
   }
