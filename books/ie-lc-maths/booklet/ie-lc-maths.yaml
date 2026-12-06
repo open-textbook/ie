@@ -6,34 +6,25 @@
 # advanced.
 #
 # This file restates results in this book's own wording and notation. It is not a copy
-# of any examination booklet. The State Examinations Commission issues one national
-# document in the examination room, so there is no choice of board and nothing is
-# tier-restricted: every item is `given` to every candidate at every level.
+# of any examination booklet. There is one set of results for the state
+# examinations, so there is no choice of board and nothing is tier-restricted.
 #
 # `textbook.verify` fails a record that plays an item this file does not hold, so every
 # id a problem plays must stay here.
 meta:
   title: Leaving Certificate Mathematics — formulae and tables
   year: state examinations
-  note: The State Examinations Commission publishes one booklet for the state examinations, and it is
-    the same for Foundation, Ordinary and Higher level. The superintendent issues it at the start of the
-    examination and collects it at the end; a candidate may not bring their own copy. Everything listed
-    here is therefore given to you, which is why every item is in the `given` group.
+  note: The results this book uses, written in its own wording and notation.
   provenance:
-    sec: Foirmlí agus Táblaí / Formulae and Tables, approved for use in the state examinations. Coimisiún
-      na Scrúduithe Stáit / State Examinations Commission, SEC567/14-V5-Dec2014, ISBN 978 1 4064 2862
-      9.
-  basis: The State Examinations Commission issues a formulae and tables booklet to every candidate. This file
-    restates the mathematical results the Leaving Certificate syllabus requires, in this book's own wording and
-    notation; it is not a copy of the Commission's booklet, and the booklet itself is what to use in the
-    examination room. The physics, chemistry and tables material is carried by the Physics and Chemistry books.
+    sec: Written for this book, in its own wording and notation.
+  basis: The mathematical results the Leaving Certificate Mathematics syllabus requires, restated in this book's own wording and notation, together with the tables the book uses.
   boards:
     sec:
       name: SEC
       code: State Examinations Commission
   groups:
     given:
-      label: Supplied in the examination
+      label: Listed here
       tone: accent
   tiered: false
   item_label: formulae

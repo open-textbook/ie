@@ -16,18 +16,17 @@ kind: walkthrough
 rules; rearranging an equation.
 
 **Objectives:** use $\sin^2A + \cos^2A = 1$ and $\tan A = \dfrac{\sin A}{\cos A}$; derive
-the addition formulae and the double angle formulae; apply the formulae from the booklet.
+the addition formulae and the double angle formulae; apply these formulae.
 
-By the end of this section you can work with the trigonometric formulae the booklet gives
-you, and say where the important ones come from.
+By the end of this section you can work with the main trigonometric formulae and say
+where the important ones come from.
 
 ## An identity is not an equation
 
 An **identity** is true for every value of the variable. The statement
 $\sin^2A + \cos^2A = 1$ is an identity: it holds for every angle $A$.
 
-The Formulae and Tables booklet lists the formulae you may use. This section shows where
-the main ones come from, and then uses them.
+This section shows where the main trigonometric formulae come from, and then uses them.
 
 ## The Pythagorean identity
 
@@ -57,12 +56,12 @@ gives the size, and the quadrant gives the sign.
 
 > $$\tan A = \frac{\sin A}{\cos A}$$
 
-This is the definition from Section 12.1, written for any angle. The booklet gives it.
-The related functions are also given:
+This is the definition from Section 12.1, written for any angle.
+The related functions are:
 
 $$\sec A = \frac{1}{\cos A} \qquad \operatorname{cosec} A = \frac{1}{\sin A} \qquad \cot A = \frac{1}{\tan A}$$
 
-Dividing $\cos^2A + \sin^2A = 1$ by $\cos^2A$ gives the second identity in the booklet:
+Dividing $\cos^2A + \sin^2A = 1$ by $\cos^2A$ gives the second identity:
 
 $$1 + \tan^2A = \sec^2A$$
 
@@ -105,7 +104,7 @@ Subtract $2$ from both sides and divide by $-2$:
 
 $$\cos(A - B) = \cos A\cos B + \sin A\sin B$$
 
-Now replace $B$ with $-B$. The booklet gives $\cos(-B) = \cos B$ and
+Now replace $B$ with $-B$. Use $\cos(-B) = \cos B$ and
 $\sin(-B) = -\sin B$, so
 
 > **The cosine of a sum.**
@@ -142,7 +141,7 @@ $$\sin 2A = \sin A\cos A + \cos A\sin A = 2\sin A\cos A$$
 
 $$\cos 2A = \cos A\cos A - \sin A\sin A = \cos^2A - \sin^2A$$
 
-The cosine form has two useful relatives, both in the booklet. Using
+The cosine form has two useful relatives. Using
 $\cos^2A = 1 - \sin^2A$ in the first, and $\sin^2A = 1 - \cos^2A$ in the second:
 
 $$\cos 2A = 1 - 2\sin^2A \qquad \cos 2A = 2\cos^2A - 1$$

@@ -44,7 +44,6 @@ Two facts describe it.
 >
 > where $\sigma$ is the population standard deviation, $\sigma_{\bar{x}}$ the standard
 > error of the mean and $n$ the sample size.
-> This is the formula in the formulae and tables booklet.
 
 The standard error gets smaller as $n$ grows. A larger sample gives a more precise
 estimate, and the precision improves with the square root of the sample size.

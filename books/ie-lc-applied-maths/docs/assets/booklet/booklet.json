@@ -2,11 +2,11 @@
  "meta": {
   "title": "Leaving Certificate Applied Mathematics — formulae and constants",
   "year": "state examinations",
-  "note": "The State Examinations Commission publishes one booklet for the state examinations, and it is the same for Foundation, Ordinary and Higher level. The superintendent issues it at the start of the examination and collects it at the end; a candidate may not bring their own copy. Everything listed here is therefore given to you, which is why every item is in the `given` group.",
+  "note": "The results this book uses, written in its own wording and notation.",
   "provenance": {
-   "sec": "Foirmlí agus Táblaí / Formulae and Tables, approved for use in the state examinations. Coimisiún na Scrúduithe Stáit / State Examinations Commission, SEC567/14-V5-Dec2014, ISBN 978 1 4064 2862 9."
+   "sec": "Written for this book, in its own wording and notation."
   },
-  "basis": "The State Examinations Commission issues a formulae and tables booklet to every candidate. This file restates the physics results the Leaving Certificate syllabus requires, in this book's own wording and notation — the constants, particle physics, mechanics, collisions, motion in a circle, centres of gravity, moments of inertia, rotating bodies, simple harmonic motion, energy and work, gravitation, forces and materials, heat and temperature, light and sound, geometric optics, electricity and radioactivity. It is not a copy of the Commission's booklet, and the booklet itself is what to use in the examination room. The mathematics material is carried by the Mathematics book.",
+  "basis": "The mechanics results the Leaving Certificate Applied Mathematics syllabus requires, restated in this book's own wording and notation — motion, forces and energy, momentum and collisions, circular motion, oscillation and gravitation.",
   "boards": {
    "sec": {
     "name": "SEC",
@@ -14,7 +14,7 @@
    }
   },
   "groups": {
-   "given": "Supplied to every candidate in the examination."
+   "given": "Listed here."
   },
   "tiered": false,
   "item_label": "formulae",
@@ -731,6 +731,25 @@
      ],
      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mo>=</mo><mo>−</mo><mi>k</mi><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">F = -ks</annotation></semantics></math>",
      "note_html": "The restoring force is proportional to the extension and opposes it. For an elastic string, <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>=</mo><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mfrac><mrow><mi>λ</mi><mi>x</mi></mrow><mi>L</mi></mfrac></mstyle></mrow><annotation encoding=\"application/x-tex\">T=\\dfrac{\\lambda x}{L}</annotation></semantics></math> with modulus <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>λ</mi><mo>=</mo><mi>k</mi><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">\\lambda=kL</annotation></semantics></math>."
+    },
+    {
+     "id": "elastic-string-tension",
+     "name": "Tension in an elastic string",
+     "latex": "T = \\frac{\\lambda x}{L}",
+     "note": "The tension is proportional to the extension $x$ and inversely proportional to the natural length $L$; $\\lambda$ is the modulus of elasticity.",
+     "provision": {
+      "sec": "given"
+     },
+     "keywords": [
+      "elastic string",
+      "tension",
+      "modulus of elasticity",
+      "lambda",
+      "natural length",
+      "extension"
+     ],
+     "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>=</mo><mfrac><mrow><mi>λ</mi><mi>x</mi></mrow><mi>L</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">T = \\frac{\\lambda x}{L}</annotation></semantics></math>",
+     "note_html": "The tension is proportional to the extension <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">x</annotation></semantics></math> and inversely proportional to the natural length <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">L</annotation></semantics></math>; <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>λ</mi></mrow><annotation encoding=\"application/x-tex\">\\lambda</annotation></semantics></math> is the modulus of elasticity."
     },
     {
      "id": "shm-acceleration",

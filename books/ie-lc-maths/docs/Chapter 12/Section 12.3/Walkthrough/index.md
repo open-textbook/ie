@@ -62,8 +62,7 @@ The angles you will use most often are worth knowing by sight:
 
 A **sector** is a slice of a circle, like a slice of cake. Its curved edge is an **arc**.
 
-The Formulae and Tables booklet gives both formulas, and it gives each one twice — once
-for radians and once for degrees.
+Each formula has two forms: one for radians and one for degrees.
 
 > **With the angle in radians.** For a circle of radius $r$ and a sector angle $\theta$,
 >
@@ -84,7 +83,7 @@ $$A = \tfrac{1}{2} \times 36 \times \frac{\pi}{3} = 6\pi \approx 18.85 \text{ cm
 **Example 4.** A sector has radius $10$ cm and angle $72^\circ$. Find the arc length and
 the area.
 
-Use the degree forms from the booklet. The angle is $\dfrac{72}{360}$ of a full turn.
+Use the degree forms. The angle is $\dfrac{72}{360}$ of a full turn.
 
 $$l = 2\pi r \times \frac{\theta}{360} = 2\pi \times 10 \times \frac{72}{360} = 4\pi \approx 12.57 \text{ cm}$$
 

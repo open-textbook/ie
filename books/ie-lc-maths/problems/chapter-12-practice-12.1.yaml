@@ -1,7 +1,7 @@
 # Practice set for 12.1 (strand 2, outcome 2.3). Every ratio here is a real
 # computation, so `approx` compares the arithmetic against the claimed decimal with a
 # stated tolerance. The exact values (tan 45) use `evaluate`, and the one explanation
-# uses `structured`. The ratios themselves are not in the Formulae and Tables booklet,
+# uses `structured`. The ratios themselves are not items in the book's formula list,
 # so no record declares a `plays`.
 chapter: 12
 problems:

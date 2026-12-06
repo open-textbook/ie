@@ -6,8 +6,8 @@ September 2025 specification governs**; never write from the syllabus it replace
 - **40% of the assessment is an investigation**, not a written paper; Chapter 22 teaches it.
 - **Chapter 1 is the Unifying strand made concrete** (measuring, modelling, investigating):
   the process the other chapters apply, not an introduction.
-- **The SEC *Formulae and Tables* booklet supplies the formulae**: never ask a reader to
-  recall what they are given.
+- **The book's formula list supplies the formulae**: never ask a reader to
+  recall an item the list holds.
 - **The examination is 400 marks**: Section A 120, Section B 280. Older papers do not match.
 - **`sympy` and `units`**: `dimensions` proves magnitude and unit; `sigfigs` proves rounding.
   Significant figures are a claim (`6.0 N` is good to two figures); a figure printing an

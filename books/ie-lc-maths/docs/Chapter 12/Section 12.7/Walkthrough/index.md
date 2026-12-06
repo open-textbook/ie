@@ -33,7 +33,6 @@ is not always given, but trigonometry can find it.
 >
 >
 > where $A$ is the area, $a$ and $b$ are two sides and $C$ is the angle **between** them.
-> The Formulae and Tables booklet gives this formula.
 
 **Why it is true.** Take the side $c$ as the base and drop a perpendicular from $C$ to the
 base, of length $h$. In the right triangle on the $A$ side, $\sin A = \dfrac{h}{b}$, so
@@ -57,7 +56,7 @@ $$A = \tfrac12 \times 6 \times 6 \times \sin 60^\circ = 18 \times \frac{\sqrt{3}
 
 ## Heron's formula
 
-When you know all three sides and no angle, the booklet gives **Heron's formula**.
+When you know all three sides and no angle, use **Heron's formula**.
 
 > **Heron's formula.** Let $s = \dfrac{a + b + c}{2}$, the semi-perimeter. Then
 >

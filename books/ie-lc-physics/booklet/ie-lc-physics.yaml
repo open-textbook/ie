@@ -6,9 +6,8 @@
 # section the results run from the most basic to the most advanced.
 #
 # This file restates results in this book's own wording and notation. It is not a copy
-# of any examination booklet. The State Examinations Commission issues one national
-# document in the examination room, so there is no choice of board and nothing is
-# tier-restricted: every item is `given` to every candidate at every level. The
+# of any examination booklet. There is one set of results for the state
+# examinations, so there is no choice of board and nothing is tier-restricted. The
 # mechanics results shared with Applied Mathematics are in
 # `books/ie-lc-applied-maths/booklet/`; the two files are separate because a book is
 # self-contained and `scaffold` copies per book.
@@ -18,27 +17,16 @@
 meta:
   title: Leaving Certificate Physics — formulae and tables
   year: state examinations
-  note: The State Examinations Commission publishes one booklet for the state examinations, and it is
-    the same for Foundation, Ordinary and Higher level. The superintendent issues it at the start of the
-    examination and collects it at the end; a candidate may not bring their own copy. Everything listed
-    here is therefore given to you, which is why every item is in the `given` group.
+  note: The results this book uses, written in its own wording and notation.
   provenance:
-    sec: Foirmlí agus Táblaí / Formulae and Tables, approved for use in the state examinations. Coimisiún
-      na Scrúduithe Stáit / State Examinations Commission, SEC567/14-V5-Dec2014, ISBN 978 1 4064 2862
-      9.
-  basis: The State Examinations Commission issues a formulae and tables booklet to every candidate. This file
-    restates the physics results the Leaving Certificate syllabus requires, in this book's own wording and
-    notation — the constants, particle physics, mechanics, collisions, motion in a circle, centres of gravity,
-    moments of inertia, rotating bodies, simple harmonic motion, energy and work, gravitation, forces and
-    materials, heat and temperature, light and sound, geometric optics, electricity and radioactivity. It is not
-    a copy of the Commission's booklet, and the booklet itself is what to use in the examination room. The
-    mathematics material is carried by the Mathematics book.
+    sec: Written for this book, in its own wording and notation.
+  basis: The physics results the Leaving Certificate Physics syllabus requires, restated in this book's own wording and notation — constants, mechanics, rotation and oscillation, heat, waves, light and sound, electricity, and atomic and nuclear physics.
   boards:
     sec:
       name: SEC
       code: State Examinations Commission
   groups:
-    given: Supplied to every candidate in the examination.
+    given: Listed here.
   tiered: false
   item_label: formulae
   strands:
@@ -497,6 +485,19 @@ sections:
     - lambda
     - string
     - spring constant
+  - id: elastic-potential-energy
+    name: Elastic potential energy
+    latex: E = \tfrac{1}{2}ks^{2}
+    note: The energy stored in a spring stretched or compressed by $s$ from its natural length.
+    provision:
+      sec: given
+    keywords:
+    - elastic
+    - spring
+    - stored energy
+    - potential energy
+    - stretched
+    - compressed
   - id: stress
     name: Stress
     latex: \sigma = \frac{F}{A}

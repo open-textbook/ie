@@ -26,7 +26,7 @@ the chapter problem.
 A sphere is the set of points the same distance from a centre. That distance is the radius
 $r$.
 
-Two formulas describe a sphere, and both are given in the Formulae and Tables booklet:
+Two formulas describe a sphere:
 
 $$V = \tfrac{4}{3}\pi r^3 \qquad A = 4\pi r^2$$
 

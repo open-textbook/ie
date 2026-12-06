@@ -14,8 +14,8 @@ kind: problems
 
 Work independently. The questions and answers are shown together at the end.
 
-The two sphere formulas are in the Formulae and Tables booklet. Halve any diameter before
-you start, and write the exact answer with $\pi$ before you round.
+Halve any diameter before you start, and write the exact answer with $\pi$ before you
+round.
 
 :::problems chapter-03-practice-3.7
 

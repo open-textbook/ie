@@ -7,38 +7,25 @@
 # fall outside the book's chapters.
 #
 # This file restates results in this book's own wording and notation. It is not a
-# copy of any examination booklet. The examination-room booklet is the State
-# Examinations Commission's single document for Mathematics, Physics, Chemistry and
-# Applied Mathematics, issued to every candidate. The physics half of that
-# document is `books/ie-lc-physics/booklet/`; the two files are separate because a
-# book is self-contained and `scaffold` copies per book.
+# copy of any examination booklet. The physics results are in
+# `books/ie-lc-physics/booklet/`; the two files are separate because a book is
+# self-contained and `scaffold` copies per book.
 #
 # `textbook.verify` fails a record that plays an item this file does not hold, so
 # every id a problem plays must stay here.
 meta:
   title: Leaving Certificate Applied Mathematics — formulae and constants
   year: state examinations
-  note: The State Examinations Commission publishes one booklet for the state examinations, and it is
-    the same for Foundation, Ordinary and Higher level. The superintendent issues it at the start of the
-    examination and collects it at the end; a candidate may not bring their own copy. Everything listed
-    here is therefore given to you, which is why every item is in the `given` group.
+  note: The results this book uses, written in its own wording and notation.
   provenance:
-    sec: Foirmlí agus Táblaí / Formulae and Tables, approved for use in the state examinations. Coimisiún
-      na Scrúduithe Stáit / State Examinations Commission, SEC567/14-V5-Dec2014, ISBN 978 1 4064 2862
-      9.
-  basis: The State Examinations Commission issues a formulae and tables booklet to every candidate. This
-    file restates the physics results the Leaving Certificate syllabus requires, in this book's own wording
-    and notation — the constants, particle physics, mechanics, collisions, motion in a circle, centres
-    of gravity, moments of inertia, rotating bodies, simple harmonic motion, energy and work, gravitation,
-    forces and materials, heat and temperature, light and sound, geometric optics, electricity and radioactivity.
-    It is not a copy of the Commission's booklet, and the booklet itself is what to use in the examination
-    room. The mathematics material is carried by the Mathematics book.
+    sec: Written for this book, in its own wording and notation.
+  basis: The mechanics results the Leaving Certificate Applied Mathematics syllabus requires, restated in this book's own wording and notation — motion, forces and energy, momentum and collisions, circular motion, oscillation and gravitation.
   boards:
     sec:
       name: SEC
       code: State Examinations Commission
   groups:
-    given: Supplied to every candidate in the examination.
+    given: Listed here.
   tiered: false
   item_label: formulae
   strands:
@@ -546,6 +533,20 @@ sections:
     - elastic
     - modulus
     - string
+  - id: elastic-string-tension
+    name: Tension in an elastic string
+    latex: T = \frac{\lambda x}{L}
+    note: The tension is proportional to the extension $x$ and inversely proportional to the natural length
+      $L$; $\lambda$ is the modulus of elasticity.
+    provision:
+      sec: given
+    keywords:
+    - elastic string
+    - tension
+    - modulus of elasticity
+    - lambda
+    - natural length
+    - extension
   - id: shm-acceleration
     name: SHM acceleration
     note: Proportional to the displacement from the centre and directed towards it. This is the test for
